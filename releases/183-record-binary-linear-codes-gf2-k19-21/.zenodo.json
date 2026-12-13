@@ -1,0 +1,30 @@
+{
+  "title": "Twenty-Nine New Best-Known Binary Linear Codes over GF(2) (k = 19, 20, 21; n = 203..231)",
+  "upload_type": "software",
+  "description": "Explicit generator matrices, coordinate puncturing specifications from the known 8-divisible [240, 21, 104]_2 binary Goppa parent and its canonical shortenings [239, 20, 104]_2 and [238, 19, 104]_2, and exhaustive 2^k - 1 verifiers for 29 new binary linear codes strictly improving live codetables.de lower bounds across k in {19, 20, 21} and n in [203, 231], including a +2 minimum-distance gain on [212, 19, 86]_2.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.9.0",
+  "keywords": [
+    "coding theory",
+    "binary linear codes",
+    "GF(2)",
+    "Goppa codes",
+    "8-divisible codes",
+    "codetables",
+    "minimum distance"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-binary-linear-codes-gf2-k19-21/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

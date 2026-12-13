@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Twenty-Nine New Best-Known Binary Linear Codes over GF(2) (k = 19, 20, 21; n = 203..231)"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.9.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/verifyhash/boolean-circuits"
+doi: "10.5281/zenodo.25163860"

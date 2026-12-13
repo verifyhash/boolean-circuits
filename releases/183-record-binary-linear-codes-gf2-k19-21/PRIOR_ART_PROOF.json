@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-13T18:48:42Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Live codetables.de lower bounds on 2026-12-13. Samples I fetched: [212,19] is 84–94 (quasi-cyclic subcode), [203,21] is 78–88 (permutation code), and [231,21] is 95–102 (the Goppa code of arXiv:2010.07278, Carrasquillo-López et al., https://arxiv.org/abs/2010.07278, punctured). The release's codes beat each listed lower bound by +1, or +2 for [212,19,86]. The closest recent work, arXiv:2609.37056 and arXiv:2612.07889, has no entries at k in {19,20,21} with n in [203,231].",
+  "sources_checked": [
+    "https://arxiv.org/abs/2010.07278 (Carrasquillo-López, Gómez-Flores, Soto, Piñero, 'Introducing Three Best Known Goppa Codes', 2020: original source of the [240,21,104] Goppa parent; README credits it correctly)",
+    "https://arxiv.org/pdf/2609.37056 (Seddas, Shashkov, Viazovska, Abbe, LLM-guided search, 2026: 22 improved entries at lengths 171–201, including [200,21,77] punctured from the same parent; none falls in n=203..231)",
+    "https://arxiv.org/html/2612.07889 (Duplichan, 666 improved binary linear codes, Dec 2026: Section 6 gives dimensions 36–147, so none at k in {19,20,21})",
+    "https://arxiv.org/abs/2412.15551 (Yu et al., group codes, 2024: cited in README; improvements for k<=24 lie at n<=111)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=2&n=212&k=19 (lower–upper bound 84–94, from a quasi-cyclic subcode last modified 2001; matches the README baseline)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=2&n=203&k=21 (78–88, from a permutation code of SmallGroup(205,1); matches the README)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=2&n=231&k=21 (95–102, from the punctured [240,21,104] Goppa code; matches the README)",
+    "https://arxiv.org/pdf/2610.11609 (Three Improved Lower Bounds: nonlinear codes at n<=25, not comparable)",
+    "https://arxiv.org/abs/2512.13370 (Machine learning champion codes: toric codes over F8, not comparable)"
+  ]
+}
