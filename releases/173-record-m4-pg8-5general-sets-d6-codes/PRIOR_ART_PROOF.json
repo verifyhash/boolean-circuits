@@ -1,0 +1,21 @@
+{
+  "verified_at_utc": "2026-12-13T14:26:38Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Grassl codetables.de (accessed 2026-12-13): the longest known codes with redundancy 9 and d=6 are [67,58,6]_7 (Gra, 2006-12-22), [73,64,6]_8 (DaH cyclic code, 2007-07-31) and [89,80,6]_9 (Gra, 2006-05-02). The tables give d in 5–7 for [68..75]_7, [74..80]_8 and [90..93]_9. None of the literature I searched (arXiv 2611.14433, 1212.5197, the 4-general-set papers, Bierbrauer–Edel BCH extensions) has longer [n,n-9,6]_q codes for q=7,8,9.",
+  "sources_checked": [
+    "https://www.codetables.de/BKLC/BKLC.php?q=7&n=67&k=58 (LB 6, Gra, 2006-12-22)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=7&n=68&k=59 (LB 5, UB 7)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=7&n=75&k=66 (LB 5, UB 7)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=8&n=73&k=64 (LB 6, DaH cyclic [73,64,6], 2007-07-31)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=8&n=74&k=65 (LB 5, UB 7)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=8&n=80&k=71 (LB 5, UB 7)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=9&n=89&k=80 (LB 6, Gra, 2006-05-02)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=9&n=90&k=81 (LB 5, UB 7)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=9&n=93&k=84 (LB 5, UB 7; Edel 'Extending and lengthening BCH-codes')",
+    "https://arxiv.org/pdf/2611.14433 (Cochinescu 2026, new GF(7/8/9) codes; only low-dimension, not r=9 d=6)",
+    "https://arxiv.org/pdf/2305.13838 (On 4-general sets in finite projective spaces)",
+    "https://arxiv.org/pdf/1212.5197 (Brown–Kasprzyk, seven new champion codes over F_8)",
+    "https://link.springer.com/article/10.1023/A:1025100305167 (Daskalov–Hristov, New quasi-cyclic degenerate linear codes over GF(8), 2003)",
+    "https://mathi.uni-heidelberg.de/~yves/Papers/BSE.pdf (Bierbrauer–Edel coding constructions for OAs/nets)"
+  ]
+}

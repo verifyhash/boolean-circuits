@@ -1,0 +1,30 @@
+{
+  "title": "Explicit 5-General Sets in PG(8, 7), PG(8, 8), and PG(8, 9): New Distance-6 Linear Codes and Strength-5 Orthogonal Arrays",
+  "upload_type": "software",
+  "description": "Explicit 9 x n projective parity-check matrices establishing 5-general sets of size 75 in PG(8, 7) ([75, 66, 6]_7; codetables.de LB 67 -> 75, +8), size 80 in PG(8, 8) ([80, 71, 6]_8; codetables.de LB 73 -> 80, +7), and size 93 in PG(8, 9) ([93, 84, 6]_9; codetables.de LB 89 -> 93, +4), improving 19 live codetables.de entries together with equivalent linear strength-5 orthogonal arrays and independent zero-dependency Python and Magma verifiers.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.2.0",
+  "keywords": [
+    "finite projective geometry",
+    "5-general sets",
+    "linear codes",
+    "minimum distance 6",
+    "orthogonal arrays",
+    "strength 5",
+    "codetables"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-m4-pg8-5general-sets-d6-codes/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

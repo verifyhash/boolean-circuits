@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Explicit 5-General Sets in PG(8, 7), PG(8, 8), and PG(8, 9): New Distance-6 Linear Codes and Strength-5 Orthogonal Arrays"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.2.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/verifyhash/boolean-circuits"
+doi: "10.5281/zenodo.25157037"

@@ -7,5 +7,6 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.2.0` | `2026-12-13T14:26:38Z` | **Explicit 5-General Sets in PG(8, 7), PG(8, 8), and PG(8, 9): New Distance-6 Linear Codes and Strength-5 Orthogonal Arrays** | [`10.5281/zenodo.25157037`](https://doi.org/10.5281/zenodo.25157037) | [`releases/173-record-m4-pg8-5general-sets-d6-codes/`](releases/173-record-m4-pg8-5general-sets-d6-codes/) |
 | `v1.1.0` | `2026-12-13T13:00:56Z` | **A 2-colouring of {1..745559} with no monochromatic 12-term arithmetic progression: W(2,12) > 745559** | [`10.5281/zenodo.25154942`](https://doi.org/10.5281/zenodo.25154942) | [`releases/168-vdw-2-colour-12-term-lower-bound/`](releases/168-vdw-2-colour-12-term-lower-bound/) |
 | `v1.0.0` | `2026-12-13T11:38:42Z` | **NIST FN-DSA (Falcon, q=12289) Pure-{AND,XOR} Masked Boolean Circuits** | [`10.5281/zenodo.25152629`](https://doi.org/10.5281/zenodo.25152629) | [`releases/164-pqc-falcon-q12289-masked-circuits/`](releases/164-pqc-falcon-q12289-masked-circuits/) |

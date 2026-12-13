@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "release_id": "173",
+  "slug": "record-m4-pg8-5general-sets-d6-codes",
+  "codetables_snapshot_date": "2026-12-13",
+  "total_codetables_entries_improved": 19,
+  "constructions": [
+    {
+      "key": "pg8_7_n75",
+      "file": "codes/pg8_7_n75.json",
+      "space": "PG(8, 7)",
+      "code_parameters": "[75, 66, 6]_7",
+      "oa_parameters": "OA(7^9, 75, 7, 5)",
+      "N": 8,
+      "q": 7,
+      "n": 75,
+      "k": 66,
+      "r": 9,
+      "d": 6,
+      "projective_space_size": 6725601,
+      "quintuples_certified": 17259390,
+      "secant_points_distinct": 16650,
+      "plane_combinations_verified": 2430900,
+      "codetables_prev_n": 67,
+      "codetables_live_d_at_n": "5-7",
+      "rao_ub_n": 567,
+      "delta_over_codetables": 8,
+      "codetables_prev_ref": "M. Grassl (Gra, last modified 2006-12-22) in Grassl codetables.de",
+      "shortened_codes": [
+        {
+          "n": 74,
+          "k": 65,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7
+        },
+        {
+          "n": 73,
+          "k": 64,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7
+        },
+        {
+          "n": 72,
+          "k": 63,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7
+        },
+        {
+          "n": 71,
+          "k": 62,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7
+        },
+        {
+          "n": 70,
+          "k": 61,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7
+        },
+        {
+          "n": 69,
+          "k": 60,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7
+        },
+        {
+          "n": 68,
+          "k": 59,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7
+        }
+      ]
+    },
+    {
+      "key": "pg8_8_n80",
+      "file": "codes/pg8_8_n80.json",
+      "space": "PG(8, 8)",
+      "code_parameters": "[80, 71, 6]_8",
+      "oa_parameters": "OA(8^9, 80, 8, 5)",
+      "N": 8,
+      "q": 8,
+      "n": 80,
+      "k": 71,
+      "r": 9,
+      "d": 6,
+      "projective_space_size": 19173961,
+      "quintuples_certified": 24040016,
+      "secant_points_distinct": 22120,
+      "plane_combinations_verified": 4025840,
+      "codetables_prev_n": 73,
+      "codetables_live_d_at_n": "5-7",
+      "rao_ub_n": 828,
+      "delta_over_codetables": 7,
+      "codetables_prev_ref": "R. Daskalov and P. Hristov (DaH, last modified 2007-07-31) in Grassl codetables.de",
+      "shortened_codes": [
+        {
+          "n": 79,
+          "k": 70,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7
+        },
+        {
+          "n": 78,
+          "k": 69,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7
+        },
+        {
+          "n": 77,
+          "k": 68,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7
+        },
+        {
+          "n": 76,
+          "k": 67,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7
+        },
+        {
+          "n": 75,
+          "k": 66,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7
+        },
+        {
+          "n": 74,
+          "k": 65,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7
+        }
+      ]
+    },
+    {
+      "key": "pg8_9_n93",
+      "file": "codes/pg8_9_n93.json",
+      "space": "PG(8, 9)",
+      "code_parameters": "[93, 84, 6]_9",
+      "oa_parameters": "OA(9^9, 93, 9, 5)",
+      "N": 8,
+      "q": 9,
+      "n": 93,
+      "k": 84,
+      "r": 9,
+      "d": 6,
+      "projective_space_size": 48427561,
+      "quintuples_certified": 51971283,
+      "secant_points_distinct": 34224,
+      "plane_combinations_verified": 8305024,
+      "codetables_prev_n": 89,
+      "codetables_live_d_at_n": "5-7",
+      "rao_ub_n": 1161,
+      "delta_over_codetables": 4,
+      "codetables_prev_ref": "M. Grassl (Gra, last modified 2006-05-02) in Grassl codetables.de",
+      "shortened_codes": [
+        {
+          "n": 92,
+          "k": 83,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7
+        },
+        {
+          "n": 91,
+          "k": 82,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7
+        },
+        {
+          "n": 90,
+          "k": 81,
+          "d": 6,
+          "codetables_lb": 5,
+          "codetables_ub": 7
+        }
+      ]
+    }
+  ]
+}
