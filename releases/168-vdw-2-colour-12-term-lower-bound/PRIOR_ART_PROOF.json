@@ -1,0 +1,13 @@
+{
+  "verified_at_utc": "2026-12-13T13:00:56Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "W(2,12) > 638,727, from a cyclic zipper on p = 29033 with modulus 58066. Source: J. Rabung & M. Lotts, 'Improving the Use of Cyclic Zippers in Finding Lower Bounds for van der Waerden Numbers', Electron. J. Combin. 19(2) (2012) #P35, DOI 10.37236/2363. The same value appears in D. Monroe, arXiv:1603.03301, Table 1, and is quoted unchanged by S. Kim, arXiv:2610.32000 (2026), §4.",
+  "sources_checked": [
+    "https://www.combinatorics.org/ojs/index.php/eljc/article/view/v19i2p35 (Rabung & Lotts 2012, EJC 19(2) #P35; table: W(2,12) > 638727 from (29033)Z)",
+    "https://arxiv.org/abs/1603.03301 (Monroe, Table 1: 2 colours, length 12, >638,727; Table 2: 29,033Z)",
+    "https://arxiv.org/abs/2610.32000 (Seonbin Kim 2026, Sec. 4: zipped base p=29033 for k=12 giving length 638,727; 'We do not claim any new two-colour records')",
+    "https://arxiv.org/abs/2608.20824 (Campos, Fox, Schildkraut 2026: asymptotic w(k) >= (1-o(1))k2^{k-1}, which is about 24,576 for k=12, so it does not compete)",
+    "https://en.wikipedia.org/wiki/Van_der_Waerden_number (2-colour table only lists k=3..11)",
+    "https://arxiv.org/abs/2102.01543 and https://arxiv.org/abs/1705.09673 (other van der Waerden lower-bound papers; no 2-colour k=12 value above 638,727 found)"
+  ]
+}

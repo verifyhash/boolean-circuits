@@ -1,0 +1,18 @@
+{
+  "title": "A 2-colouring of {1..745559} with no monochromatic 12-term arithmetic progression: W(2,12) > 745559",
+  "upload_type": "dataset",
+  "description": "Explicit 2-colouring of the integers 1..745559 without a monochromatic 12-term arithmetic progression, proving the van der Waerden lower bound W(2,12) > 745559, with an exact zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.1.0",
+  "license": "MIT",
+  "keywords": [
+    "van der Waerden numbers",
+    "arithmetic progressions",
+    "Ramsey theory",
+    "lower bound"
+  ]
+}

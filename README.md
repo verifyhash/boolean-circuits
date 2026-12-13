@@ -7,4 +7,5 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.1.0` | `2026-12-13T13:00:56Z` | **A 2-colouring of {1..745559} with no monochromatic 12-term arithmetic progression: W(2,12) > 745559** | [`10.5281/zenodo.25154942`](https://doi.org/10.5281/zenodo.25154942) | [`releases/168-vdw-2-colour-12-term-lower-bound/`](releases/168-vdw-2-colour-12-term-lower-bound/) |
 | `v1.0.0` | `2026-12-13T11:38:42Z` | **NIST FN-DSA (Falcon, q=12289) Pure-{AND,XOR} Masked Boolean Circuits** | [`10.5281/zenodo.25152629`](https://doi.org/10.5281/zenodo.25152629) | [`releases/164-pqc-falcon-q12289-masked-circuits/`](releases/164-pqc-falcon-q12289-masked-circuits/) |
