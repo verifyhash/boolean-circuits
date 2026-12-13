@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-13T15:59:32Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The strongest prior results are the live entries in Grassl's codetables.de table of [[n,k]]_4 codes over GF(2^4). I spot-checked five of them and they match the README exactly: [[24,14]]_4 d=4–5, [[21,3]]_4 d=7–9, [[56,36]]_4 d=6–10, [[18,6]]_4 d=5–7, [[25,9]]_4 d=6–8. These tables already include the earlier quaternary quasi-twisted codes of Lv–Li–Wang (QIP 2020, arXiv:1912.05142) and the record codes of Ezerman–Grassl–Ling–Özbudak–Özkaya (IEEE TIT 71(1), 2025, arXiv:2405.15057). None of the literature I searched reports any of the 13 primary parameters or the 11 derived ones.",
+  "sources_checked": [
+    "https://www.codetables.de/QECC/QECC.php?q=16&n=24&k=14 (live: 4–5)",
+    "https://www.codetables.de/QECC/QECC.php?q=16&n=21&k=3 (live: 7–9)",
+    "https://www.codetables.de/QECC/QECC.php?q=16&n=56&k=36 (live: 6–10)",
+    "https://www.codetables.de/QECC/QECC.php?q=16&n=18&k=6 (live: 5–7)",
+    "https://www.codetables.de/QECC/QECC.php?q=16&n=25&k=9 (live: 6–8)",
+    "https://arxiv.org/abs/2405.15057 (Ezerman, Grassl, Ling, Özbudak, Özkaya, nearly self-orthogonal QT codes, IEEE TIT 2025)",
+    "https://arxiv.org/abs/1912.05142 (Lv, Li, Wang, Constructions of quasi-twisted quantum codes, QIP 2020; quaternary QT codes over GF(16))",
+    "https://arxiv.org/abs/2511.02813 (Bastos, Álvarez, Williams, self-orthogonal QC codes, v4 2026)",
+    "https://arxiv.org/abs/2410.17754 (Gundersen et al., Puncturing quantum stabilizer codes)",
+    "https://arxiv.org/abs/quant-ph/0508070 (Ketkar, Klappenecker, Kumar, Sarvepalli 2006)"
+  ]
+}
