@@ -1,0 +1,31 @@
+{
+  "title": "New Quinary Quantum Stabilizer Codes [[n, k, d]]_5 from Explicit GF(25)-Linear Hermitian Self-Orthogonal Codes",
+  "upload_type": "software",
+  "description": "Nine explicit GF(25)-linear Hermitian self-orthogonal quasi-cyclic and quasi-negacyclic codes yielding nine pure quinary quantum stabilizer codes ([[18,4,7]]_5, [[21,9,6]]_5, [[21,7,7]]_5, [[24,12,6]]_5, [[27,11,7]]_5, [[30,14,7]]_5, [[32,16,7]]_5, [[70,50,7]]_5, [[72,52,7]]_5) plus six single-step propagation corollaries, strictly raising 15 open lower bounds in Markus Grassl's live codetables.de (q=5) database.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.6.0",
+  "keywords": [
+    "quantum error-correcting codes",
+    "quinary quantum codes",
+    "Hermitian self-orthogonal codes",
+    "GF(25)",
+    "quasi-cyclic codes",
+    "quasi-negacyclic codes",
+    "stabilizer codes",
+    "codetables"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-quinary-quantum-gf25-hso/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

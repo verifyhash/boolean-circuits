@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-13T16:42:36Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Markus Grassl's codetables.de (q=5, entries last changed 10.06.2024) gives d=6 for [[18,4]]_5 (from a stored generator matrix, 2014) and for [[72,52]]_5 ([[70,52,6]] extended by 2, 2024). The README's other live ranges are consistent with these. No paper from 2024–2026 found (Ezerman et al., arXiv:2405.15057; Bag–Dinh–Panario, arXiv:2412.13613; Lu et al., arXiv:2607.12242; IEICE E108.A 2025) reports any of the 15 claimed q=5 parameters, or anything that ties or beats them.",
+  "sources_checked": [
+    "https://codetables.de/QECC.php?q=25&n=18&k=4 (live: [[18,4]]_5 lower bound 6, upper bound 8, footer Last change 10.06.2024)",
+    "https://codetables.de/QECC.php?q=25&n=72&k=52 (live: [[72,52]]_5 lower bound 6, upper bound 10, footer Last change 10.06.2024)",
+    "https://arxiv.org/abs/2405.15057 (Ezerman, Grassl, Ling, Özbudak, Özkaya: nearly self-orthogonal quasi-twisted codes, records for q in {2,3,4,5,7,8}; cited in README)",
+    "https://arxiv.org/pdf/2412.13613 (Bag, Dinh, Panario: quasi-twisted codes with scalar and matrix twists; cited in README)",
+    "https://arxiv.org/abs/2607.12242 (Lu et al. 2026, Hermitian hulls / Grassl-table improvements: only q=2 and q=3 codes found, no q=5 overlap; about 60% of the text read word for word)",
+    "https://arxiv.org/pdf/2210.08716 (dual-containing QC codes, Hermitian F_25 tables from 2022; predates the 2024 codetables state)",
+    "https://www.jstage.jst.go.jp/article/transfun/E108.A/2/E108.A_2024EAP1055/_article/-char/en (IEICE 2025, quasi-twisted Hermitian codes; ternary only)",
+    "https://arxiv.org/pdf/2611.08744 and https://arxiv.org/pdf/2610.36700 (2026 Grassl-table improvements; qubit only)"
+  ]
+}
