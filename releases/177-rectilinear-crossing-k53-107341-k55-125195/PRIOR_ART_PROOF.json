@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-13T15:32:30Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "n=53: 107343 crossings and n=55: 125199 crossings, from R. Chappell, 'Improved upper bounds for the rectilinear crossing number of K_n', GitHub rhyschappell/rcn-records (2026-08-04), also listed on Leaps in Bounds. Before that: 107347 for n=53 (Fabila-Monroy & López 2014, arXiv:1403.1288) and 125207 for n=55 (Aichholzer table, 2015). Lower bounds are 107251 and 125087 (Ábrego et al., DCG 2012). No public source found with a value of 107341 or less for n=53, or 125195 or less for n=55.",
+  "sources_checked": [
+    "https://leapsinbounds.org/constants/rectilinear-crossing-53 (best UB 107343, R. Chappell rcn-records 2026-08-04; LB 107251 Ábrego et al. 2012)",
+    "https://leapsinbounds.org/constants/rectilinear-crossing-55 (best UB 125199, Chappell 2026-08-04; LB 125087)",
+    "https://raw.githubusercontent.com/rhyschappell/rcn-records/main/records/TABLE.md (rows: 53 | 107251 | 107347 | 107343; 55 | 125087 | 125207 | 125199)",
+    "https://arxiv.org/abs/1403.1288 (Fabila-Monroy & López 2014, JGAA 18(3): n=53 UB 107347, superseded)",
+    "https://arxiv.org/abs/1102.5065 (Ábrego, Cetina, Fernández-Merchant, Leaños, Salazar, DCG 48 (2012): lower bounds)",
+    "https://arxiv.org/pdf/1609.00867 (Updating the number of crossings in rectilinear drawings of K_n)",
+    "https://www.ist.tugraz.at/staff/aichholzer/research/rp/triangulations/crossing/ (Aichholzer table; timed out, values relayed via LiB/TABLE.md: 107355 for n=53 (2007), 125207 for n=55 (2015))"
+  ]
+}

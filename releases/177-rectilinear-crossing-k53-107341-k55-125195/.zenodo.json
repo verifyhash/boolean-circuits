@@ -1,0 +1,18 @@
+{
+  "title": "Rectilinear drawings of K_53 with 107341 crossings and K_55 with 125195 crossings",
+  "upload_type": "dataset",
+  "description": "Explicit integer point sets in general position whose straight-line drawings of the complete graphs K_53 and K_55 have 107341 and 125195 crossings, below the best published upper bounds 107343 and 125199, with an exact zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.3.0",
+  "license": "MIT",
+  "keywords": [
+    "rectilinear crossing number",
+    "complete graph",
+    "point sets",
+    "discrete geometry"
+  ]
+}
