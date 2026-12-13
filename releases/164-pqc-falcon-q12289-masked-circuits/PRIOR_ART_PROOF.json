@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-13T11:38:42Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "C. Abou Haidar & C. Hoffmann, 'Knuth–Yao masked (Gaussian) sampling', IACR ePrint 2026/2287 (TCHES 2027): masked KY evaluation using L-2 masked AND gadgets, L = total Hamming weight of the probability expansions. Independently computed L = 460 for Falcon's 72-bit RCDT table, so 458 ANDs; no AND-depth reported in the listing. For the q=12289 modular arithmetic and NTT butterflies, no published gate-level AND/XOR netlist with exact AND counts was found; the only baseline is the authors' own VerifyHash #055 release.",
+  "sources_checked": [
+    "https://eprint.iacr.org/2026/2287 (Abou Haidar & Hoffmann, Knuth-Yao masked (Gaussian) sampling, TCHES 2027) - L-2 masked AND gadgets, L = total Hamming weight of probabilities",
+    "https://ia.cr/2019/267 (Karmakar et al., DAC 2019, constant-time KY for Falcon, cycles only)",
+    "https://eprint.iacr.org/2026/988 (Maskaglia, masked Gaussian sampling for HAWK, <5 ANDs/sample amortized - different distribution)",
+    "https://eprint.iacr.org/2026/728 (MAGNET, TCHES 2026 masked table-less Gaussian sampler - different distribution, no Falcon 72-bit RCDT netlist)",
+    "https://eprint.iacr.org/2026/2170 (Lin-Tibouchi-Yu, Falcon sign leakage mitigation)",
+    "https://cic.iacr.org/p/1/4/9/pdf (masked floor function for Falcon)",
+    "https://ches.iacr.org/2024/papers-issue-4/4_71.pdf (masking Falcon floating-point multiplication)",
+    "https://eprint.iacr.org/2024/066.pdf (masked central reduction, other moduli)",
+    "https://nigelsmart.github.io/MPC-Circuits (Bristol Fashion circuits - no mod 12289)",
+    "https://arxiv.org/pdf/2604.24670 (masked Barrett reduction, no AND counts)"
+  ]
+}

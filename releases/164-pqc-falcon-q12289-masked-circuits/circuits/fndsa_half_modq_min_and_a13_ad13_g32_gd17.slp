@@ -1,0 +1,36 @@
+# fndsa_half_modq_min_and | NIST FN-DSA (Falcon, q=12289) Pure-{AND,XOR} Masked Circuit
+# AND=13 AD=13 XOR=19 XNOR=0 NOT=0 G=32 GD=17
+Inputs: x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13
+Outputs: y0 y1 y2 y3 y4 y5 y6 y7 y8 y9 y10 y11 y12 y13
+AND t0 x0 x1
+AND t1 x2 t0
+AND t2 x3 t1
+AND t3 x4 t2
+AND t4 x5 t3
+AND t5 x6 t4
+AND t6 x7 t5
+AND t7 x8 t6
+AND t8 x9 t7
+AND t9 x10 t8
+AND t10 x11 t9
+XOR y0 x0 x1
+XOR y1 x2 t0
+XOR y2 x3 t1
+XOR y3 x4 t2
+XOR y4 x5 t3
+XOR y5 x6 t4
+XOR y6 x7 t5
+XOR y7 x8 t6
+XOR y8 x9 t7
+XOR y9 x10 t8
+XOR y10 x11 t9
+XOR t11 x0 t10
+AND t12 x12 t11
+XOR t13 t10 t12
+XOR t14 x0 x12
+XOR y11 t10 t14
+XOR t15 x0 x13
+XOR y12 t13 t15
+XOR t16 x0 t13
+AND t17 x13 t16
+XOR y13 t13 t17

@@ -1,0 +1,33 @@
+{
+  "title": "NIST FN-DSA (Falcon, q=12289) Pure-{AND,XOR} Masked Boolean Circuits",
+  "upload_type": "software",
+  "description": "22 pure-{AND,XOR} (0 XNOR, 0 NOT) masked Boolean circuits for NIST FIPS 206 FN-DSA (Falcon, q=12289=3*2^12+1) modular arithmetic, NTT butterflies, exact 28-bit 3-quotient modular reduction, and an affine-subspace leaf-packed 72-bit Knuth-Yao BaseSampler achieving 375 ANDs (-18.1% vs L-2=458 in ePrint 2026/2287) and AD=7.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "FN-DSA",
+    "Falcon",
+    "NIST FIPS 206",
+    "post-quantum cryptography",
+    "Boolean circuits",
+    "side-channel masking",
+    "NTT butterfly",
+    "Knuth-Yao",
+    "discrete Gaussian sampler",
+    "q=12289"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/pqc-falcon-q12289-masked-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
