@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-13T18:45:30Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The strongest prior lower bounds are on Grassl's codetables.de as of 2026-12-13: [207,21] LB 80, [211,21] LB 82 (the [240,21,104] Goppa code punctured to [210,21,82], then extended), [227,21] LB 92 (punctured to [226,21,92], then extended), [206,20] LB 80 and [227,20] LB 93 (the latter from a quasi-cyclic [238,20,102], punctured). The parent Goppa code [240,21,104] = Γ(L,(x^16+x)^6) is from Carrasquillo-López et al., arXiv:2010.07278, which the README credits. All of these are one less than the new codes' d. Neither arXiv:2609.37056 nor arXiv:2612.07889 covers k∈{20,21} with n∈[206,228].",
+  "sources_checked": [
+    "https://arxiv.org/abs/2010.07278 (Carrasquillo-López, Gómez-Flores, Soto, Piñero, 'Introducing Three Best Known Goppa Codes', parent [240,21,104] Goppa code (x^16+x)^6)",
+    "https://arxiv.org/pdf/2609.37056 (Seddas, Shashkov, Viazovska, Abbe, LLM-guided search; [200,21,77] from the same parent, no entries at n=206..228)",
+    "https://arxiv.org/abs/2612.07889 (Duplichan, 'A Database of Binary Cyclic Codes for Constructions, and 666 Improved Binary Linear Codes', Dec 2026; confirmed to exist)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=2&n=207&k=21 (LB 80, UB 90)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=2&n=211&k=21 (LB 82, UB 92; puncture of [240,21,104] to [210,21,82] plus extension)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=2&n=227&k=21 (LB 92, UB 100; puncture of [240,21,104] to [226,21,92] plus extension)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=2&n=206&k=20 (LB 80, UB 90)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=2&n=227&k=20 (LB 93, UB 100)",
+    "https://arxiv.org/pdf/2211.11551 (Carlet et al., evolutionary strategies for binary linear codes; not comparable)",
+    "Exact-parameter web search for '[207, 21, 81]' / '[211, 21, 83]' / '[227, 21, 93]' returned no prior occurrence"
+  ]
+}

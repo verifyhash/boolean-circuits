@@ -1,0 +1,30 @@
+{
+  "title": "Ten New Best-Known Binary Linear Codes over GF(2) (k = 20, 21; n = 206..228)",
+  "upload_type": "software",
+  "description": "Explicit generator matrices, coordinate puncturing specifications from the strictly doubly-even [240, 21, 104]_2 binary Goppa code, and exhaustive 2^k - 1 verifiers for 10 new binary linear codes strictly improving live codetables.de lower bounds: [207,21,81], [208,21,82], [211,21,83], [212,21,84], [227,21,93], [228,21,94], [206,20,81], [207,20,82], [226,20,93], and [227,20,94].",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.8.0",
+  "keywords": [
+    "coding theory",
+    "binary linear codes",
+    "GF(2)",
+    "Goppa codes",
+    "doubly-even codes",
+    "codetables",
+    "minimum distance"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-binary-linear-codes-gf2/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

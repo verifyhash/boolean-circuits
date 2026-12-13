@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.8.0` | `2026-12-13T18:45:30Z` | **Ten New Best-Known Binary Linear Codes over GF(2) (k = 20, 21; n = 206..228)** | [`10.5281/zenodo.25163786`](https://doi.org/10.5281/zenodo.25163786) | [`releases/182-record-binary-linear-codes-gf2/`](releases/182-record-binary-linear-codes-gf2/) |
 | `v1.7.0` | `2026-12-13T17:31:32Z` | **New Record Septenary Quantum Stabilizer Codes [[n, k, d]]_7 from Explicit GF(49)-Linear Hermitian Self-Orthogonal Codes** | [`10.5281/zenodo.25162018`](https://doi.org/10.5281/zenodo.25162018) | [`releases/180-record-septenary-quantum-gf49-hso/`](releases/180-record-septenary-quantum-gf49-hso/) |
 | `v1.6.0` | `2026-12-13T16:42:36Z` | **New Quinary Quantum Stabilizer Codes [[n, k, d]]_5 from Explicit GF(25)-Linear Hermitian Self-Orthogonal Codes** | [`10.5281/zenodo.25160482`](https://doi.org/10.5281/zenodo.25160482) | [`releases/179-record-quinary-quantum-gf25-hso/`](releases/179-record-quinary-quantum-gf25-hso/) |
 | `v1.5.0` | `2026-12-13T16:34:09Z` | **Three New GF(9)-Linear Hermitian Self-Orthogonal Codes Improving Open Ternary Quantum Stabilizer Bounds** | [`10.5281/zenodo.25160261`](https://doi.org/10.5281/zenodo.25160261) | [`releases/175-record-ternary-quantum-gf9-hso/`](releases/175-record-ternary-quantum-gf9-hso/) |
