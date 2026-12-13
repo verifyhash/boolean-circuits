@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-13T17:31:32Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Grassl's codetables.de q=7 tables (snapshot recorded in the bundle; last change 23.05.2024) give lower bounds d=5 for [[13,3]]_7, d=7 for [[21,5]]_7 and [[22,5]]_7, and d=7 for [[33,15]]_7 and [[35,17]]_7. Grassl & Rötteler (ISIT 2015, arXiv:1502.05267) leave the d=6 septenary QMDS lengths n=13, 15 and 17 open. Ball & Vilar (arXiv:2106.10180) give the criterion for Hermitian self-orthogonal truncated GRS codes. A summarized, not verbatim, reading of their Theorem 4.5 implies a minimum length of 16 for q=7, k=5, which would mean no GRS-based [13,5]_49 code. I found no published [[13,3,6]]_7, [[21,5,8]]_7, [[22,5,8]]_7, [[33,15,8]]_7 or [[35,17,8]]_7.",
+  "sources_checked": [
+    "https://arxiv.org/abs/1502.05267 (Grassl & Rötteler, Quantum MDS Codes over Small Fields, ISIT 2015)",
+    "https://arxiv.org/abs/2106.10180 (Ball & Vilar, Determining when a truncated GRS code is Hermitian self-orthogonal, IEEE TIT 2022)",
+    "https://arxiv.org/pdf/1804.08213 (Fang & Fu, Some New Constructions of Quantum MDS Codes)",
+    "https://arxiv.org/pdf/2501.17010 (New Quantum MDS Codes with Flexible Parameters from Hermitian Self-Orthogonal GRS Codes)",
+    "https://arxiv.org/pdf/2302.06169 (Wan & Zhu, New QMDS codes from Hermitian self-orthogonal GRS codes)",
+    "https://arxiv.org/pdf/2210.08716 (dual-containing quasi-cyclic quantum codes; tables only over F9/F16/F25)",
+    "https://arxiv.org/pdf/2008.07037 (Good classical and quantum codes from multi-twisted codes; q=7 entries, no overlap)",
+    "https://codetables.de/QECC/Tables_color.php?q=49&n0=1&n1=100&k0=0&k1=100 (snapshot recorded in PRIOR_ART_PROOF.json: [[13,3]]_7 5–6, [[21,5]]_7 7–9, [[22,5]]_7 7–9, [[33,15]]_7 7–10, [[35,17]]_7 7–10)"
+  ]
+}

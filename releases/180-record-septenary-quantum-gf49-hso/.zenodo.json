@@ -1,0 +1,30 @@
+{
+  "title": "New Record Septenary Quantum Stabilizer Codes [[n, k, d]]_7 from Explicit GF(49)-Linear Hermitian Self-Orthogonal Codes",
+  "upload_type": "software",
+  "description": "4 explicit GF(49)-linear Hermitian self-orthogonal bordered 2-quasi-cyclic codes yielding 4 pure septenary quantum stabilizer codes [[13,3,6]]_7 (quantum MDS upper-bound closure), [[21,5,8]]_7, [[33,15,8]]_7, and [[35,17,8]]_7 plus 1 single-step corollary [[22,5,>=8]]_7, strictly improving 5 open entries on live codetables.de (q=7).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.7.0",
+  "keywords": [
+    "quantum error-correcting codes",
+    "septenary quantum codes",
+    "GF(49)",
+    "Hermitian self-orthogonal codes",
+    "quantum MDS codes",
+    "bordered quasi-cyclic codes",
+    "codetables"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-septenary-quantum-gf49-hso/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

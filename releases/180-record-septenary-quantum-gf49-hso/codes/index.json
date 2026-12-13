@@ -1,0 +1,192 @@
+{
+  "release_id": "180",
+  "slug": "record-septenary-quantum-gf49-hso",
+  "field": "GF(49) = F_7[w]/(w^2 + 6w + 3)",
+  "q": 7,
+  "direct_count": 4,
+  "corollary_count": 1,
+  "total_improved_entries": 5,
+  "ub_closures": 1,
+  "codes": [
+    {
+      "id": "q7_13_3_d6",
+      "field": "GF(49) = F_7[w]/(w^2 + 6w + 3), element index a0 + 7*a1",
+      "q": 7,
+      "n": 13,
+      "k_hso": 5,
+      "k_quant": 3,
+      "d_perp": 6,
+      "pure": true,
+      "quantum_mds": true,
+      "closes_codetables_ub": true,
+      "structure": "Bordered 2-quasi-cyclic (m=6, ell=2, border=1)",
+      "m": 6,
+      "ell": 2,
+      "border": 1,
+      "codetables_live_lb": 5,
+      "codetables_live_ub": 6,
+      "delta_lb": 1,
+      "dual_witness": {
+        "weight": 6,
+        "support": [
+          0,
+          1,
+          3,
+          4,
+          8,
+          10
+        ],
+        "values": [
+          23,
+          19,
+          11,
+          44,
+          10,
+          1
+        ]
+      },
+      "file": "codes/q7_13_3_d6.json"
+    },
+    {
+      "id": "q7_21_5_d8",
+      "field": "GF(49) = F_7[w]/(w^2 + 6w + 3), element index a0 + 7*a1",
+      "q": 7,
+      "n": 21,
+      "k_hso": 8,
+      "k_quant": 5,
+      "d_perp": 8,
+      "pure": true,
+      "quantum_mds": false,
+      "closes_codetables_ub": false,
+      "structure": "Bordered 2-quasi-cyclic (m=10, ell=2, border=1)",
+      "m": 10,
+      "ell": 2,
+      "border": 1,
+      "codetables_live_lb": 7,
+      "codetables_live_ub": 9,
+      "delta_lb": 1,
+      "dual_witness": {
+        "weight": 8,
+        "support": [
+          1,
+          3,
+          6,
+          8,
+          11,
+          14,
+          16,
+          19
+        ],
+        "values": [
+          14,
+          29,
+          35,
+          27,
+          29,
+          6,
+          27,
+          1
+        ]
+      },
+      "file": "codes/q7_21_5_d8.json"
+    },
+    {
+      "id": "q7_33_15_d8",
+      "field": "GF(49) = F_7[w]/(w^2 + 6w + 3), element index a0 + 7*a1",
+      "q": 7,
+      "n": 33,
+      "k_hso": 9,
+      "k_quant": 15,
+      "d_perp": 8,
+      "pure": true,
+      "quantum_mds": false,
+      "closes_codetables_ub": false,
+      "structure": "Bordered 2-quasi-cyclic (m=16, ell=2, border=1)",
+      "m": 16,
+      "ell": 2,
+      "border": 1,
+      "codetables_live_lb": 7,
+      "codetables_live_ub": 10,
+      "delta_lb": 1,
+      "dual_witness": {
+        "weight": 8,
+        "support": [
+          5,
+          17,
+          19,
+          26,
+          27,
+          29,
+          30,
+          31
+        ],
+        "values": [
+          3,
+          33,
+          4,
+          14,
+          11,
+          18,
+          35,
+          1
+        ]
+      },
+      "file": "codes/q7_33_15_d8.json"
+    },
+    {
+      "id": "q7_35_17_d8",
+      "field": "GF(49) = F_7[w]/(w^2 + 6w + 3), element index a0 + 7*a1",
+      "q": 7,
+      "n": 35,
+      "k_hso": 9,
+      "k_quant": 17,
+      "d_perp": 8,
+      "pure": true,
+      "quantum_mds": false,
+      "closes_codetables_ub": false,
+      "structure": "Bordered 2-quasi-cyclic (m=17, ell=2, border=1)",
+      "m": 17,
+      "ell": 2,
+      "border": 1,
+      "codetables_live_lb": 7,
+      "codetables_live_ub": 10,
+      "delta_lb": 1,
+      "dual_witness": {
+        "weight": 8,
+        "support": [
+          1,
+          13,
+          15,
+          16,
+          17,
+          20,
+          26,
+          28
+        ],
+        "values": [
+          22,
+          13,
+          26,
+          1,
+          22,
+          11,
+          16,
+          1
+        ]
+      },
+      "file": "codes/q7_35_17_d8.json"
+    }
+  ],
+  "corollaries": [
+    {
+      "n": 22,
+      "k_quant": 5,
+      "d_min": 8,
+      "parent": "q7_21_5_d8",
+      "rule": "Lengthening: [[n, k, d]]_7 -> [[n+1, k, >=d]]_7 (k >= 1; Ketkar et al. 2006, Theorem 6(b))",
+      "codetables_live_lb": 7,
+      "codetables_live_ub": 9,
+      "delta_lb": 1
+    }
+  ]
+}
