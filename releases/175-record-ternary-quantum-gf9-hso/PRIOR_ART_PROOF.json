@@ -1,0 +1,19 @@
+{
+  "verified_at_utc": "2026-12-13T16:34:09Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Markus Grassl's codetables.de qutrit table, checked live 2026-12-13: [[25,5,7]]_3 (upper bound 10), [[31,9,7]]_3 (upper bound 11), [[42,22,6]]_3 (upper bound 9) and [[43,22,6]]_3 (upper bound 10). All four are stored-generator-matrix codes from 2008. The nearest recent literature is Li et al., IEICE Trans. Fundamentals E108-A(2), 2025 (ternary codes from Hermitian self-orthogonal 1-generator QT codes). Its Table 2 lists [[30,8,8]], [[40,20,7]], [[42,26,5]], [[46,22,8]], [[52,28,7]] and similar codes. None of these ties or beats (25,5,8), (31,9,8), (42,22,7) or (43,22,7), either directly or through the standard propagation rules. The other papers listed (2405.15057, 2412.13613, 2312.12288) work at other parameter points and do not reach these.",
+  "sources_checked": [
+    "https://codetables.de/QECC.php?q=9&n=25&k=5 (live: lower 7, upper 10)",
+    "https://codetables.de/QECC.php?q=9&n=31&k=9 (live: lower 7, upper 11)",
+    "https://codetables.de/QECC.php?q=9&n=42&k=22 (live: lower 6, upper 9)",
+    "https://codetables.de/QECC.php?q=9&n=43&k=22 (live: lower 6, upper 10)",
+    "https://codetables.de/QECC/Tables_color.php?q=9&n0=1&n1=100&k0=0&k1=100 (footer Last change: 23.05.2024)",
+    "https://www.jstage.jst.go.jp/article/transfun/E108.A/2/E108.A_2024EAP1055/_article/-char/en (Z. Li, R. Li, C. Guan, L. Lu, H. Song, Q. Fu, Ternary Quantum Codes Constructed from a Class of Quasi-Twisted Codes, IEICE Trans. Fundamentals E108-A(2):117-122, 2025; Table 2 OCR-checked)",
+    "https://arxiv.org/abs/2405.15057 (Ezerman-Grassl-Ling-Ozbudak-Ozkaya, nearly self-orthogonal QT codes)",
+    "https://arxiv.org/pdf/2412.13613 (New nonbinary quantum codes from QT codes with scalar and matrix twists)",
+    "https://arxiv.org/pdf/2312.12288 (New qutrit codes from pure and bordered multidimensional circulant construction, n=51..57)",
+    "https://arxiv.org/pdf/1912.05142 (Constructions of quasi-twisted quantum codes)",
+    "https://ar5iv.arxiv.org/html/1906.04964 (Good stabilizer codes from QC codes over F4 and F9)",
+    "https://arxiv.org/pdf/2511.02813v3 (self-orthogonal QC codes, Euclidean/Hermitian)"
+  ]
+}

@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.5.0` | `2026-12-13T16:34:09Z` | **Three New GF(9)-Linear Hermitian Self-Orthogonal Codes Improving Open Ternary Quantum Stabilizer Bounds** | [`10.5281/zenodo.25160261`](https://doi.org/10.5281/zenodo.25160261) | [`releases/175-record-ternary-quantum-gf9-hso/`](releases/175-record-ternary-quantum-gf9-hso/) |
 | `v1.4.0` | `2026-12-13T15:59:32Z` | **Thirteen New GF(16)-Linear Hermitian Self-Orthogonal Codes Improving Open Quaternary Quantum Stabilizer Bounds** | [`10.5281/zenodo.25159331`](https://doi.org/10.5281/zenodo.25159331) | [`releases/178-record-quaternary-quantum-gf16-hso/`](releases/178-record-quaternary-quantum-gf16-hso/) |
 | `v1.3.0` | `2026-12-13T15:32:30Z` | **Rectilinear drawings of K_53 with 107341 crossings and K_55 with 125195 crossings** | pending | [`releases/177-rectilinear-crossing-k53-107341-k55-125195/`](releases/177-rectilinear-crossing-k53-107341-k55-125195/) |
 | `v1.2.0` | `2026-12-13T14:26:38Z` | **Explicit 5-General Sets in PG(8, 7), PG(8, 8), and PG(8, 9): New Distance-6 Linear Codes and Strength-5 Orthogonal Arrays** | [`10.5281/zenodo.25157037`](https://doi.org/10.5281/zenodo.25157037) | [`releases/173-record-m4-pg8-5general-sets-d6-codes/`](releases/173-record-m4-pg8-5general-sets-d6-codes/) |

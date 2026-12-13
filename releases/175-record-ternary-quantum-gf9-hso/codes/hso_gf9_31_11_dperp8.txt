@@ -1,0 +1,17 @@
+# hso_gf9_31_11_dperp8 : GF(9)-linear Hermitian self-orthogonal [31, 11]_9 code
+# Field: GF(9) = F_3[i]/(i^2 + 1), encoding 0..8 as a + 3*b for a + b*i (a, b in {0, 1, 2})
+# Hermitian conjugation: conj(a + b*i) = a - b*i (Frobenius x -> x^3)
+# Structure: 1-generator bordered-row quasi-cyclic over GF(9) (l=3, m0=10, twist=1, border_rows=1, border_cols=1)
+# Exact Hermitian dual minimum distance: d(C^{perp_H}) = 8
+# Pure ternary stabilizer corollary: [[31, 9, 8]]_3
+1 0 0 0 0 0 0 0 0 0 2 0 4 7 8 2 2 5 0 6 4 2 1 7 0 1 5 5 5 0 1
+0 1 0 0 0 0 0 0 0 0 6 2 0 4 7 8 2 2 5 0 0 4 2 1 7 0 1 5 5 5 1
+0 0 1 0 0 0 0 0 0 0 0 6 2 0 4 7 8 2 2 5 5 0 4 2 1 7 0 1 5 5 1
+0 0 0 1 0 0 0 0 0 0 5 0 6 2 0 4 7 8 2 2 5 5 0 4 2 1 7 0 1 5 1
+0 0 0 0 1 0 0 0 0 0 2 5 0 6 2 0 4 7 8 2 5 5 5 0 4 2 1 7 0 1 1
+0 0 0 0 0 1 0 0 0 0 2 2 5 0 6 2 0 4 7 8 1 5 5 5 0 4 2 1 7 0 1
+0 0 0 0 0 0 1 0 0 0 8 2 2 5 0 6 2 0 4 7 0 1 5 5 5 0 4 2 1 7 1
+0 0 0 0 0 0 0 1 0 0 7 8 2 2 5 0 6 2 0 4 7 0 1 5 5 5 0 4 2 1 1
+0 0 0 0 0 0 0 0 1 0 4 7 8 2 2 5 0 6 2 0 1 7 0 1 5 5 5 0 4 2 1
+0 0 0 0 0 0 0 0 0 1 0 4 7 8 2 2 5 0 6 2 2 1 7 0 1 5 5 5 0 4 1
+3 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1 0

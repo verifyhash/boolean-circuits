@@ -1,0 +1,554 @@
+{
+  "schema_version": "1.0",
+  "field": {
+    "name": "GF(9)",
+    "definition": "F_3[i]/(i^2 + 1)",
+    "encoding": {
+      "0": "0",
+      "1": "1",
+      "2": "2",
+      "3": "i",
+      "4": "1+i",
+      "5": "2+i",
+      "6": "2i",
+      "7": "1+2i",
+      "8": "2+2i"
+    },
+    "frobenius_conjugation": {
+      "0": 0,
+      "1": 1,
+      "2": 2,
+      "3": 6,
+      "4": 7,
+      "5": 8,
+      "6": 3,
+      "7": 4,
+      "8": 5
+    }
+  },
+  "prior_art_baseline": {
+    "source": "Markus Grassl, Bounds on the minimum distance of linear codes and quantum codes (codetables.de, q=3)",
+    "url": "https://codetables.de/QECC/",
+    "table_footer": "Last change: 23.05.2024",
+    "accessed": "2026-12-13"
+  },
+  "codes": [
+    {
+      "id": "hso_gf9_25_10_dperp8",
+      "file": "codes/hso_gf9_25_10_dperp8.txt",
+      "field": "GF(9) = F_3[i]/(i^2 + 1)",
+      "n": 25,
+      "k_hso": 10,
+      "k_dual": 15,
+      "k_quantum": 5,
+      "d_dual": 8,
+      "pure_stabilizer": "[[25, 5, 8]]_3",
+      "prior_codetables": {
+        "lower": 7,
+        "upper": 10,
+        "gain": 1
+      },
+      "structure": "2-generator negacyclic quasi-twisted over GF(9) (l=5, m0=5, twist=2, border_rows=0, border_cols=0)",
+      "algebra": {
+        "n_generators": 2,
+        "m0": 5,
+        "l": 5,
+        "twist": 2,
+        "border_rows": 0,
+        "border_cols": 0,
+        "generator_polys_int": [
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              8,
+              2,
+              0
+            ],
+            [
+              1,
+              1,
+              8,
+              3,
+              2
+            ],
+            [
+              2,
+              7,
+              4,
+              8,
+              8
+            ],
+            [
+              0,
+              4,
+              7,
+              4,
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              3,
+              4,
+              6,
+              8
+            ],
+            [
+              1,
+              4,
+              4,
+              4,
+              4
+            ],
+            [
+              3,
+              5,
+              3,
+              2,
+              3
+            ]
+          ]
+        ],
+        "generator_polys_expr": [
+          [
+            "1",
+            "1 + (2+2i)*x^2 + 2*x^3",
+            "1 + x + (2+2i)*x^2 + i*x^3 + 2*x^4",
+            "2 + (1+2i)*x + (1+i)*x^2 + (2+2i)*x^3 + (2+2i)*x^4",
+            "(1+i)*x + (1+2i)*x^2 + (1+i)*x^3 + i*x^4"
+          ],
+          [
+            "0",
+            "1",
+            "2+i + i*x + (1+i)*x^2 + 2i*x^3 + (2+2i)*x^4",
+            "1 + (1+i)*x + (1+i)*x^2 + (1+i)*x^3 + (1+i)*x^4",
+            "i + (2+i)*x + i*x^2 + 2*x^3 + i*x^4"
+          ]
+        ],
+        "generator_border_col_scalars": [
+          [],
+          []
+        ],
+        "border_row_specs": []
+      },
+      "dual_witness_vstar": {
+        "weight": 8,
+        "nonzero_entries": [
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            20,
+            3
+          ],
+          [
+            24,
+            2
+          ]
+        ],
+        "in_C": false
+      }
+    },
+    {
+      "id": "hso_gf9_31_11_dperp8",
+      "file": "codes/hso_gf9_31_11_dperp8.txt",
+      "field": "GF(9) = F_3[i]/(i^2 + 1)",
+      "n": 31,
+      "k_hso": 11,
+      "k_dual": 20,
+      "k_quantum": 9,
+      "d_dual": 8,
+      "pure_stabilizer": "[[31, 9, 8]]_3",
+      "prior_codetables": {
+        "lower": 7,
+        "upper": 11,
+        "gain": 1
+      },
+      "structure": "1-generator bordered-row quasi-cyclic over GF(9) (l=3, m0=10, twist=1, border_rows=1, border_cols=1)",
+      "algebra": {
+        "n_generators": 1,
+        "m0": 10,
+        "l": 3,
+        "twist": 1,
+        "border_rows": 1,
+        "border_cols": 1,
+        "generator_polys_int": [
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              4,
+              7,
+              8,
+              2,
+              2,
+              5,
+              0,
+              6
+            ],
+            [
+              4,
+              2,
+              1,
+              7,
+              0,
+              1,
+              5,
+              5,
+              5,
+              0
+            ]
+          ]
+        ],
+        "generator_polys_expr": [
+          [
+            "1",
+            "2 + (1+i)*x^2 + (1+2i)*x^3 + (2+2i)*x^4 + 2*x^5 + 2*x^6 + (2+i)*x^7 + 2i*x^9",
+            "1+i + 2*x + x^2 + (1+2i)*x^3 + x^5 + (2+i)*x^6 + (2+i)*x^7 + (2+i)*x^8"
+          ]
+        ],
+        "generator_border_col_scalars": [
+          [
+            1
+          ]
+        ],
+        "border_row_specs": [
+          {
+            "row_index": 10,
+            "character": "1",
+            "block_scalars": [
+              3,
+              2,
+              1
+            ],
+            "border_col_scalars": [
+              0
+            ]
+          }
+        ]
+      },
+      "dual_witness_vstar": {
+        "weight": 8,
+        "nonzero_entries": [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            17,
+            5
+          ],
+          [
+            19,
+            8
+          ]
+        ],
+        "in_C": false
+      }
+    },
+    {
+      "id": "hso_gf9_42_10_dperp7",
+      "file": "codes/hso_gf9_42_10_dperp7.txt",
+      "field": "GF(9) = F_3[i]/(i^2 + 1)",
+      "n": 42,
+      "k_hso": 10,
+      "k_dual": 32,
+      "k_quantum": 22,
+      "d_dual": 7,
+      "pure_stabilizer": "[[42, 22, 7]]_3",
+      "prior_codetables": {
+        "lower": 6,
+        "upper": 9,
+        "gain": 1
+      },
+      "structure": "2-generator doubly-bordered quasi-cyclic over GF(9) (l=8, m0=5, twist=1, border_rows=0, border_cols=2)",
+      "algebra": {
+        "n_generators": 2,
+        "m0": 5,
+        "l": 8,
+        "twist": 1,
+        "border_rows": 0,
+        "border_cols": 2,
+        "generator_polys_int": [
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              1,
+              8,
+              4,
+              8
+            ],
+            [
+              3,
+              0,
+              3,
+              5,
+              5
+            ],
+            [
+              8,
+              8,
+              7,
+              6,
+              1
+            ],
+            [
+              7,
+              4,
+              6,
+              0,
+              5
+            ],
+            [
+              4,
+              7,
+              0,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              4,
+              2,
+              8
+            ],
+            [
+              8,
+              6,
+              7,
+              5,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              2,
+              6,
+              4
+            ],
+            [
+              6,
+              1,
+              6,
+              8,
+              7
+            ],
+            [
+              0,
+              0,
+              1,
+              6,
+              8
+            ],
+            [
+              6,
+              5,
+              2,
+              8,
+              6
+            ],
+            [
+              1,
+              2,
+              1,
+              1,
+              6
+            ],
+            [
+              0,
+              5,
+              2,
+              4,
+              6
+            ]
+          ]
+        ],
+        "generator_polys_expr": [
+          [
+            "1",
+            "2+i + x + (2+2i)*x^2 + (1+i)*x^3 + (2+2i)*x^4",
+            "i + i*x^2 + (2+i)*x^3 + (2+i)*x^4",
+            "2+2i + (2+2i)*x + (1+2i)*x^2 + 2i*x^3 + x^4",
+            "1+2i + (1+i)*x + 2i*x^2 + (2+i)*x^4",
+            "1+i + (1+2i)*x + 2*x^3 + 2*x^4",
+            "1 + 2*x + (1+i)*x^2 + 2*x^3 + (2+2i)*x^4",
+            "2+2i + 2i*x + (1+2i)*x^2 + (2+i)*x^3 + x^4"
+          ],
+          [
+            "0",
+            "1",
+            "2i + 2*x^2 + 2i*x^3 + (1+i)*x^4",
+            "2i + x + 2i*x^2 + (2+2i)*x^3 + (1+2i)*x^4",
+            "x^2 + 2i*x^3 + (2+2i)*x^4",
+            "2i + (2+i)*x + 2*x^2 + (2+2i)*x^3 + 2i*x^4",
+            "1 + 2*x + x^2 + x^3 + 2i*x^4",
+            "(2+i)*x + 2*x^2 + (1+i)*x^3 + 2i*x^4"
+          ]
+        ],
+        "generator_border_col_scalars": [
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "border_row_specs": []
+      },
+      "dual_witness_vstar": {
+        "weight": 7,
+        "nonzero_entries": [
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            40,
+            1
+          ],
+          [
+            41,
+            1
+          ]
+        ],
+        "in_C": false
+      }
+    }
+  ],
+  "propagation_corollaries": [
+    {
+      "parameters": "[[43, 22, >=7]]_3",
+      "n": 43,
+      "k": 22,
+      "d_lower": 7,
+      "parent": "hso_gf9_42_10_dperp7",
+      "rule": "Stabilizer lengthening [[n, k, d]]_3 -> [[n+1, k, >=d]]_3 (Ketkar-Klappenecker-Kumar-Sarvepalli 2006, Corollary 19 / Rains 1999)",
+      "prior_codetables_lower": 6,
+      "prior_codetables_upper": 10,
+      "gain": 1
+    }
+  ],
+  "totals": {
+    "explicit_codes": 3,
+    "propagation_corollaries": 1,
+    "total_open_entries_raised": 4
+  }
+}

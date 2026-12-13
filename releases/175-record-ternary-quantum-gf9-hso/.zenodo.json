@@ -1,0 +1,30 @@
+{
+  "title": "Three New GF(9)-Linear Hermitian Self-Orthogonal Codes Improving Open Ternary Quantum Stabilizer Bounds",
+  "upload_type": "software",
+  "description": "Three explicit GF(9)-linear Hermitian self-orthogonal quasi-twisted and bordered-row codes ([25, 10]_9 with exact Hermitian dual distance 8, [31, 11]_9 with exact Hermitian dual distance 8, and [42, 10]_9 with exact Hermitian dual distance 7) yielding pure ternary quantum stabilizer codes [[25, 5, 8]]_3, [[31, 9, 8]]_3, and [[42, 22, 7]]_3 that strictly improve Markus Grassl's live codetables.de qutrit bounds and 2024-2026 literature, raising four open entries including the lengthening corollary [[43, 22, >=7]]_3.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.5.0",
+  "keywords": [
+    "ternary quantum codes",
+    "qutrit stabilizer codes",
+    "Hermitian self-orthogonal codes",
+    "GF(9)",
+    "quasi-twisted codes",
+    "bordered quasi-cyclic codes",
+    "coding theory"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-ternary-quantum-gf9-hso/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
