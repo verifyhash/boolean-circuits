@@ -1,0 +1,24 @@
+# haetae_decompose_z1_a8_ad8_g17_gd9
+# Specification: HAETAE DecomposeZ1 (alpha=256): 16-bit signed r -> (9-bit signed hb, 8-bit signed lb)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 17 gates (8 AND, 9 XOR) | AND-Depth: 8 | Gate-Depth: 9
+# Inputs (16, LSB-first): r0, r1, r2, r3, r4, r5, r6, r7, r8, r9, r10, r11, r12, r13, r14, r15
+# Outputs (17, LSB-first): hb0, hb1, hb2, hb3, hb4, hb5, hb6, hb7, hb8, r0, r1, r2, r3, r4, r5, r6, r7
+
+hb0 = XOR(r7, r8)
+t0 = AND(r7, r8)
+hb1 = XOR(r9, t0)
+t1 = AND(r9, t0)
+hb2 = XOR(r10, t1)
+t2 = AND(r10, t1)
+hb3 = XOR(r11, t2)
+t3 = AND(r11, t2)
+hb4 = XOR(r12, t3)
+t4 = AND(r12, t3)
+hb5 = XOR(r13, t4)
+t5 = AND(r13, t4)
+hb6 = XOR(r14, t5)
+t6 = AND(r14, t5)
+hb7 = XOR(r15, t6)
+t7 = AND(r15, t6)
+hb8 = XOR(r15, t7)

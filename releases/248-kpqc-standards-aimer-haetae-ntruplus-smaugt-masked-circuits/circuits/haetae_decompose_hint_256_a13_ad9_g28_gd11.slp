@@ -1,0 +1,35 @@
+# haetae_decompose_hint_256_a13_ad9_g28_gd11
+# Specification: HAETAE-260 (alpha_h=256) DecomposeHint: upper bits r[7..16] of r in [0, 2q-1] -> hb in [0, 503]
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 28 gates (13 AND, 15 XOR) | AND-Depth: 9 | Gate-Depth: 11
+# Inputs (10, LSB-first): r7, r8, r9, r10, r11, r12, r13, r14, r15, r16
+# Outputs (9, LSB-first): hb0, hb1, hb2, hb3, hb4, hb5, hb6, hb7, hb8
+
+hb0 = XOR(r7, r8)
+t0 = AND(r7, r8)
+hb1 = XOR(r9, t0)
+t1 = AND(r9, t0)
+hb2 = XOR(r10, t1)
+t2 = AND(r10, t1)
+t3 = XOR(r11, t2)
+t4 = AND(r11, t2)
+t5 = XOR(r12, t4)
+t6 = AND(r12, t4)
+t7 = XOR(r13, t6)
+t8 = AND(r13, t6)
+t9 = XOR(r14, t8)
+t10 = AND(r14, t8)
+t11 = XOR(r15, t10)
+t12 = AND(r15, t10)
+t13 = XOR(r16, t12)
+t14 = AND(t3, t5)
+t15 = AND(t7, t14)
+t16 = AND(t9, t15)
+t17 = AND(t11, t16)
+t18 = AND(t13, t17)
+hb3 = XOR(t3, t18)
+hb4 = XOR(t5, t18)
+hb5 = XOR(t7, t18)
+hb6 = XOR(t9, t18)
+hb7 = XOR(t11, t18)
+hb8 = XOR(t13, t18)

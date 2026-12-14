@@ -1,0 +1,22 @@
+# smaugt_round_q10_p8_a7_ad7_g15_gd8
+# Specification: SMAUG-T Round1 (Mode 1/T, q=1024->p=256): a[1..9] -> ((a+2)>>2) mod 256
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 15 gates (7 AND, 8 XOR) | AND-Depth: 7 | Gate-Depth: 8
+# Inputs (9, LSB-first): a1, a2, a3, a4, a5, a6, a7, a8, a9
+# Outputs (8, LSB-first): r0, r1, r2, r3, r4, r5, r6, r7
+
+r0 = XOR(a1, a2)
+t0 = AND(a1, a2)
+r1 = XOR(a3, t0)
+t1 = AND(a3, t0)
+r2 = XOR(a4, t1)
+t2 = AND(a4, t1)
+r3 = XOR(a5, t2)
+t3 = AND(a5, t2)
+r4 = XOR(a6, t3)
+t4 = AND(a6, t3)
+r5 = XOR(a7, t4)
+t5 = AND(a7, t4)
+r6 = XOR(a8, t5)
+t6 = AND(a8, t5)
+r7 = XOR(a9, t6)

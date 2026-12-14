@@ -1,0 +1,22 @@
+{
+  "verified_at_utc": "2026-12-14T13:51:54Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "No published gate-level {AND,XOR} netlists or exact (AND, AND-depth) counts for any AIMer/AIM3, HAETAE, NTRU+ or SMAUG-T gadget were found. Closest: Kim–Han–Han–Seo, ePrint 2026/2779 (https://eprint.iacr.org/2026/2779): AIM2 (not AIM3) S-boxes via Frobenius-shifted addition chains, 9/10 field muls, 1st-order masked Cortex-M4 software, no Boolean netlists. For F_{2^128} bilinear multiplication, the general tensor-rank literature (Barbulescu et al. ePrint 2012/110 for rank-24 F_{2^8}/rank-15 F_{2^6}; Ballet–Pieltant / Randriambololona Chudnovsky bounds) gives no explicit F_{2^128}/F_{2^192}/F_{2^256} bound below 744/945/1512 that I could locate; the tower bound mu_2(8)*mu_256(16)=24*31=744 is what the artifact realizes.",
+  "sources_checked": [
+    "https://eprint.iacr.org/2026/2779 (Kim, Han, Han, Seo – Optimizations and First-Order Masking of AIMer on Cortex-M4; AIM2 addition chains 24/23 -> 9/10 muls, no .slp netlists) – exists, correctly cited",
+    "https://eprint.iacr.org/2026/442 (Hyoung et al. – Memory-Efficient Implementation of SMAUG-T and HAETAE) – exists, correctly cited",
+    "https://eprint.iacr.org/2026/2169 (SIMD AIMer v3 / AIM3 implementation, no masking/netlists)",
+    "https://aimer-signature.org/docs/AIMer-specification-v3 (Eng).pdf (AIM3 enhanced Mersenne S-box x^(2^e-1)+x^(-1))",
+    "https://eprint.iacr.org/2023/624 (HAETAE, TCHES 2024)",
+    "https://eprint.iacr.org/2022/1695 (NTRU+)",
+    "https://hmchoe0528.github.io/assets/manuscripts/SMAUG_T_spec_Oct24_v4.0.pdf (SMAUG-T spec)",
+    "https://www.cse.iitk.ac.in/users/angshuman/assets/pdf/GAUSSIAN_TC_2018.pdf (Karmakar et al., IEEE TC 2018)",
+    "https://arxiv.org/pdf/1305.5166 (Ballet–Pieltant, tensor-rank upper bounds over F2 extensions)",
+    "https://perso.telecom-paris.fr/randriam/maths/ChCh+.pdf (Randriambololona, Chudnovsky–Chudnovsky bilinear complexity)",
+    "https://tches.iacr.org/index.php/TCHES/article/view/10281 (Coron et al., High-order masking of NTRU – plain NTRU, not NTRU+)",
+    "https://eprint.iacr.org/2026/728 (MAGNET masked Boolean Gaussian sampler – different sampler)",
+    "https://csrc.nist.gov/projects/circuit-complexity and https://github.com/usnistgov/Circuits (no KpqC or GF(2^128/192/256) circuits)",
+    "https://nigelsmart.github.io/MPC-Circuits/ (no KpqC circuits)",
+    "https://github.com/CryptoLabInc/SMAUG-T (repo only ships SMAUG-T.zip; dg.c not inspected)"
+  ]
+}

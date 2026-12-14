@@ -1,0 +1,13 @@
+# smaugt_sp_cbd2_a4_ad2_g6_gd3
+# Specification: SMAUG-T spCBD2 (Mode 5): 4-bit x -> 2-bit signed ternary in {-1, 0, +1} (p(0)=5/8)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 6 gates (4 AND, 2 XOR) | AND-Depth: 2 | Gate-Depth: 3
+# Inputs (4, LSB-first): x0, x1, x2, x3
+# Outputs (2, LSB-first): c0, c1
+
+t0 = AND(x0, x1)
+t1 = XOR(x0, x1)
+t2 = XOR(t0, t1)
+c0 = AND(x2, t2)
+t3 = AND(x2, x3)
+c1 = AND(t2, t3)

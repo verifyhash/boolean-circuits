@@ -1,0 +1,33 @@
+{
+  "title": "Pure-{AND, XOR} Masked Boolean Circuits for Korean PQC National Standards (AIMer, HAETAE, NTRU+, SMAUG-T)",
+  "upload_type": "software",
+  "description": "49 verified pure-{AND, XOR} Boolean circuits (0 NOT, 0 XNOR, 0 dead gates) and 10 optimal AIM3 addition chains for all four finalized Korean PQC national standards (KpqC): AD=1 subfield-tower multipliers for AIMer GF(2^128) (744 AND), GF(2^192) (945 AND), and GF(2^256) (1512 AND) with full 7440-AND AIM3-128 S-boxes; HAETAE mod-64513 Solinas arithmetic and zero-AND hint decomposition; NTRU+ mod-3457 arithmetic and 18-AND/AD=5 SOTP decode; and SMAUG-T 14-AND/AD=4 discrete Gaussian sampler (-75.4% vs 57 nonlinear gates in official dg.c) and 19-AND TiMER D2 lattice decoder.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.30.0",
+  "keywords": [
+    "KpqC",
+    "AIMer",
+    "HAETAE",
+    "NTRU+",
+    "SMAUG-T",
+    "post-quantum cryptography",
+    "Boolean circuits",
+    "masking",
+    "multiplicative complexity",
+    "AND-depth"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/kpqc-standards-aimer-haetae-ntruplus-smaugt-masked-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
