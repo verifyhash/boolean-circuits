@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-14T07:47:07Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The only directly comparable published gate-level netlists are K. Mandal's (with G. Gong) UNB CBMC-GC Bristol circuits for NIST LWC Round-2 AE cores (https://www.cs.unb.ca/~kmandal/nistlwc/lwc_circuit.html). These are the README's cited baseline. They tie our AND counts for Keccak-f[200], Gimli, Clyde and KNOT, but have more total gates, NOT gates and greater gate depth. For Spongent, Saturnin and Subterranean they also have more AND gates and/or greater AND-depth. I found no published gate list or exact MC/AND-depth result for the Saturnin, Spongent, KNOT or Clyde-inverse 4-bit S-boxes that ties these, and no other comparable full-primitive netlists. NIST Circuits and Bristol Fashion do not cover these primitives.",
+  "sources_checked": [
+    "https://www.cs.unb.ca/~kmandal/nistlwc/lwc_circuit.html (UNB Bristol circuits for NIST LWC AE cores, CBMC-GC; it hosts spongent160/176, keccak200, gimli, subterranean, saturnin, clydetbc128 enc/dec, and knot256 circuit files and lists no gate counts)",
+    "https://nigelsmart.github.io/MPC-Circuits/ (Bristol Fashion: has no Elephant/Gimli/Saturnin/Clyde/KNOT circuits)",
+    "https://csrc.nist.gov/Projects/circuit-complexity and https://github.com/usnistgov/Circuits (has no circuits for these primitives)",
+    "https://eprint.iacr.org/2016/198 (Stoffelen FSE 2016, SAT-optimal MC/AND-depth for 4-bit S-boxes; Saturnin postdates it)",
+    "https://eprint.iacr.org/2023/1721 (Zhang-Huang, revisited SAT S-box optimization)",
+    "https://eprint.iacr.org/2016/557 (Goudarzi-Rivain CHES 2016, multiplicative complexity of S-boxes for bitsliced masking)",
+    "https://eprint.iacr.org/2023/1426 (MPC arithmetic circuits for SKINNY/PHOTON S-boxes; cites the Mandal-Gong LWC Boolean circuits)",
+    "https://csrc.nist.gov/csrc/media/Projects/Lightweight-Cryptography/documents/round-1/spec-doc/SATURNIN-spec.pdf (Saturnin spec, bitsliced S-box with 6 nonlinear ops)"
+  ]
+}

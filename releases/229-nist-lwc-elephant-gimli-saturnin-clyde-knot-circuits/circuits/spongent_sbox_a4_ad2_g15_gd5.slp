@@ -1,0 +1,21 @@
+# spongent_sbox_a4_ad2_g15_gd5 | Elephant (Spongent) (CHES 2011 / NIST LWC Finalist)
+# Role: Spongent 4-bit S-box (4 AND, AD=2, 15 gates, GD=5, 0 NOT)
+# Basis: {AND, XOR, XNOR} (0 NOT, 0 dead gates) | Bit order: LSB-first nibble (x0=LSB..x3=MSB)
+# Metrics: inputs=4, outputs=4, total=15 (AND=4, XOR=8, XNOR=3, NOT=0), GD=5, AD=2
+INPUTS x0 x1 x2 x3
+t0 = XOR x1 x2
+t1 = AND x1 x2
+t2 = AND t0 x3
+t3 = XOR x0 x3
+t4 = XOR x0 t1
+t5 = XOR x1 x3
+t6 = XOR t2 t5
+t7 = AND t3 t6
+t8 = AND x3 t4
+t9 = XOR t4 t5
+t10 = XNOR t0 t8
+t11 = XNOR x2 t2
+t12 = XOR t7 t11
+t13 = XNOR t2 t4
+t14 = XOR t8 t13
+OUTPUTS t9 t14 t10 t12

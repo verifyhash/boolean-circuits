@@ -1,0 +1,17 @@
+# clyde128_inv_sbox_a4_ad2_g11_gd6 | Spook (Clyde-128) (ToSC 2020 / NIST LWC Round 2)
+# Role: Clyde-128 inverse 4-bit S-box (Min-AD: 4 AND, AD=2, 11 gates, GD=6, 0 NOT)
+# Basis: {AND, XOR, XNOR} (0 NOT, 0 dead gates) | Bit order: LSB-first bitslice (x0=s0..x3=s3)
+# Metrics: inputs=4, outputs=4, total=11 (AND=4, XOR=7, XNOR=0, NOT=0), GD=6, AD=2
+INPUTS x0 x1 x2 x3
+t0 = XOR x0 x2
+t1 = AND x0 x1
+t2 = AND x1 t0
+t3 = XOR x2 t1
+t4 = XOR x3 t2
+t5 = AND x3 t3
+t6 = AND x0 t4
+t7 = XOR t2 t5
+t8 = XOR x0 t7
+t9 = XOR x1 t6
+t10 = XOR t7 t9
+OUTPUTS t4 t8 t10 t3

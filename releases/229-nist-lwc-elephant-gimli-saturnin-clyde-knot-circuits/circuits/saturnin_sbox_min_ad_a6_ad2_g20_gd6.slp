@@ -1,0 +1,26 @@
+# saturnin_sbox_min_ad_a6_ad2_g20_gd6 | Saturnin (ToSC 2020 / NIST LWC Round 2)
+# Role: Saturnin core 4-bit S-box (Min-AD: 6 AND, AD=2, 20 gates, GD=6, 0 NOT)
+# Basis: {AND, XOR, XNOR} (0 NOT, 0 dead gates) | Bit order: LSB-first bitslice (x0=a, x1=b, x2=c, x3=d)
+# Metrics: inputs=4, outputs=4, total=20 (AND=6, XOR=14, XNOR=0, NOT=0), GD=6, AD=2
+INPUTS x0 x1 x2 x3
+t0 = AND x1 x2
+t1 = AND x0 x3
+t2 = XOR x0 x1
+t3 = XOR t0 t1
+t4 = XOR x1 t0
+t5 = XOR x0 x3
+t6 = XOR t1 t5
+t7 = XOR x2 t6
+t8 = AND t2 t7
+t9 = AND t2 t3
+t10 = AND x3 t4
+t11 = AND x2 t6
+t12 = XOR x3 t4
+t13 = XOR t7 t12
+t14 = XOR t10 t13
+t15 = XOR t11 t13
+t16 = XOR t7 t8
+t17 = XOR t0 t16
+t18 = XOR x1 t9
+t19 = XOR t16 t18
+OUTPUTS t19 t17 t14 t15

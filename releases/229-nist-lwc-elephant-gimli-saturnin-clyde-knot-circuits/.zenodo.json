@@ -1,0 +1,39 @@
+{
+  "title": "Zero-NOT Low-AND & Low-Depth Boolean Circuits for NIST LWC Permutations & Tweakable Ciphers (Elephant, Gimli, Subterranean 2.0, Saturnin, Clyde-128, KNOT-256)",
+  "upload_type": "software",
+  "description": "16 independently verified zero-NOT {AND, XOR, XNOR} Boolean circuits (.slp, 0 NOT, 0 dead gates) for eight NIST LWC permutations and tweakable block ciphers absent from NIST Circuits and Bristol Fashion: Elephant (Spongent-pi[160], Spongent-pi[176], Keccak-f[200]), Gimli-384, Subterranean 2.0, Saturnin-256 (Min-AND 6,400A/AD=60 and Min-AD 7,680A/AD=40), Spook Clyde-128 (Enc, Dec Min-AD AD=24, Dec Min-Gates), KNOT-256, and five standalone 4-bit S-boxes, strictly beating UNB NIST LWC baselines.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.21.0",
+  "keywords": [
+    "NIST LWC",
+    "Elephant",
+    "Spongent",
+    "Keccak-f[200]",
+    "Gimli",
+    "Subterranean 2.0",
+    "Saturnin",
+    "Clyde-128",
+    "Spook",
+    "KNOT-256",
+    "Boolean circuits",
+    "multiplicative complexity",
+    "AND-depth",
+    "MPC",
+    "FHE",
+    "zero-NOT"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/nist-lwc-elephant-gimli-saturnin-clyde-knot-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
