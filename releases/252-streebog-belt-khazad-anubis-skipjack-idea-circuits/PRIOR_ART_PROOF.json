@@ -1,0 +1,19 @@
+{
+  "verified_at_utc": "2026-12-14T14:59:53Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Searches found no published gate-level {AND,XOR} netlist or exact AND-count/AND-depth figure for the BelT H S-box, the Skipjack F-table, the tweaked Khazad/Anubis S-box, the IDEA mod-65537 multiplier, the Streebog 64×64 L matrix, or any of the full-round circuits for Streebog g_N, BelT-256, Khazad, Anubis, Skipjack or IDEA. The closest comparable prior results are the standalone linear MDS matrices in Xiang, Zeng, Lin, Bao & Zhang, \"Optimizing Implementations of Linear Layers\", ToSC 2020(2) (Khazad 366 XOR, Anubis 98 XOR; listed in NIST usnistgov/Circuits), and the jeckside/crypto-circuit-records Khazad matrix (340 XOR). The README cites these and explicitly claims no record for them. The non-netlist prior work is also cited: Biryukov–Perrin–Udovenko's TU-decomposition of π (EUROCRYPT 2016) and Stoffelen's 4-bit S-box multiplicative complexity (FSE 2016). Hardware papers on modulo 2^n+1 IDEA multipliers use unit-gate area/delay, which cannot be compared with AND counts.",
+  "sources_checked": [
+    "https://csrc.nist.gov/projects/circuit-complexity/list-of-circuits (NIST circuit list: only Khazad/Anubis linear MDS matrices, cited in README)",
+    "https://github.com/usnistgov/Circuits",
+    "https://eprint.iacr.org/2023/1721 (SAT-based S-box optimisation for MC/BGC/GC/depth; no BelT/Skipjack/Khazad results)",
+    "https://eprint.iacr.org/2010/152 (Brumley, constant-time/bitsliced Anubis & Khazad software; no AND counts)",
+    "https://eprint.iacr.org/2016/071 (Biryukov-Perrin-Udovenko, Streebog/Kuznyechik pi TU-decomposition, cited as [13])",
+    "https://tosc.iacr.org/index.php/ToSC/article/view/7405/7450 (Perrin-Udovenko, On the S-Box of Streebog and Kuznyechik)",
+    "https://eprint.iacr.org/2020/903 and ToSC 2020(2) Xiang et al. Optimizing Implementations of Linear Layers (Khazad 366 / Anubis 98 XOR, cited)",
+    "https://eprint.iacr.org/2016/198 (Stoffelen, 4-bit S-box MC; cited for P/Q mini-boxes)",
+    "https://joss.theoj.org/papers/10.21105/joss.02946.pdf (sboxgates; no published BelT/Skipjack results)",
+    "https://www.cs.yale.edu/homes/peralta/CircuitStuff/CMT.html",
+    "https://dl.acm.org/doi/10.1145/2483028.2483106 (modulo 2^n+1 Booth multiplier for IDEA; unit-gate hardware metric, no AND counts)",
+    "https://nigelsmart.github.io/MPC-Circuits/ (Bristol Fashion: none of these primitives)"
+  ]
+}
