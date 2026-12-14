@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-14T16:31:31Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The closest published comparable results are the bilinear-complexity bounds μ2(4)=9 and μ2(8)≤24 (Cenk & Özbudak, J. Complexity 26(2), 2010). The Biscuit GF(16)/GF(256) single multipliers only MATCH these bounds (9 and 24 AND at AD=1), and README says so honestly. For GF(2^m) with m=79/83/97/127, the nearest published explicit bound found is μ2^sym(163) ≤ 906 (≈5.56n; Ballet et al., arXiv:1303.7082, Table 3). It is for a different n, so it is not directly comparable. No published μ2/M2 value was found for n=79, 83, 97 or 127 that ties or beats 402/426/510/690. No published gate-level circuits were found for BAT q=257/769/64513 arithmetic, the HuFu 72-bit RCDT samplers, gadget decomposition or norm checks, the Biscuit shared-U/W batches, or the ROLLO/RQC multipliers. The masked CDT work (Eid et al. TCHES 2026, ePrint 2025/1308; Abou Haidar et al. TCHES 2026, ePrint 2026/1363) targets FrodoKEM's 16-bit CDT, and README cites it.",
+  "sources_checked": [
+    "https://arxiv.org/pdf/1303.7082 (Ballet et al., elliptic Chudnovsky-type multiplication; Table 3: mu2^sym(163) <= 906, no entries for n=79/83/97/127)",
+    "https://arxiv.org/pdf/1003.1864 (Ballet & Pieltant, tensor rank of multiplication in extensions of F2 — asymptotic only)",
+    "https://eprint.iacr.org/2018/091 (De Piccoli, Visconti, Rizzo — bit-operation bounds for binary polynomial multiplication; host returned 403, abstract only via search)",
+    "https://eprint.iacr.org/2015/094 (Cenk & Hasan, new results on binary polynomial multiplication — bit-op counts, not AD=1 AND counts)",
+    "https://avesis.metu.edu.tr/yayin/63e384f5-3564-4a3b-9d7b-ee90b7c85c85/improved-polynomial-multiplication-formulas-over-f-2-using-chinese-remainder-theorem (Cenk & Özbudak IEEE TC 2009, CRT method — record only)",
+    "https://eprint.iacr.org/2026/1363 (Abou Haidar et al., masked FrodoKEM CDT, cited in README)",
+    "https://eprint.iacr.org/2026/728 (MAGNET masked Gaussian sampler — different sampler, not HuFu 72-bit RCDT)",
+    "https://tches.iacr.org/index.php/TCHES/article/view/10281 (High-order masking of NTRU — mod 2^k/3, not BAT q=257/769)",
+    "https://csrc.nist.gov/csrc/media/Projects/pqc-dig-sig/documents/round-1/spec-files/HuFu-spec-web.pdf (HuFu spec)",
+    "https://github.com/usnistgov/Circuits (README claim of no BAT/HuFu/Biscuit/ROLLO/RQC circuits; not independently fetched)"
+  ]
+}

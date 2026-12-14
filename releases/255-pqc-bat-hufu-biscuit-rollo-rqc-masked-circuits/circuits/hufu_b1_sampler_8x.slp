@@ -1,0 +1,46 @@
+# Circuit: hufu_b1_sampler_8x (HuFu-I/III/V)
+# Description: 8-lane parallel B_1 secret sampler (8 AND, AD=1)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: AND=8 XOR=16 Total=24 AD=1 GD=2
+INPUTS a0 b0 a1 b1 a2 b2 a3 b3 a4 b4 a5 b5 a6 b6 a7 b7
+OUTPUTS s0_0 s0_1 s1_0 s1_1 s2_0 s2_1 s3_0 s3_1 s4_0 s4_1 s5_0 s5_1 s6_0 s6_1 s7_0 s7_1
+t0 = a0 ^ b0
+t1 = a0 & b0
+t2 = b0 ^ t1
+t3 = a1 ^ b1
+t4 = a1 & b1
+t5 = b1 ^ t4
+t6 = a2 ^ b2
+t7 = a2 & b2
+t8 = b2 ^ t7
+t9 = a3 ^ b3
+t10 = a3 & b3
+t11 = b3 ^ t10
+t12 = a4 ^ b4
+t13 = a4 & b4
+t14 = b4 ^ t13
+t15 = a5 ^ b5
+t16 = a5 & b5
+t17 = b5 ^ t16
+t18 = a6 ^ b6
+t19 = a6 & b6
+t20 = b6 ^ t19
+t21 = a7 ^ b7
+t22 = a7 & b7
+t23 = b7 ^ t22
+OUT s0_0 = t0
+OUT s0_1 = t2
+OUT s1_0 = t3
+OUT s1_1 = t5
+OUT s2_0 = t6
+OUT s2_1 = t8
+OUT s3_0 = t9
+OUT s3_1 = t11
+OUT s4_0 = t12
+OUT s4_1 = t14
+OUT s5_0 = t15
+OUT s5_1 = t17
+OUT s6_0 = t18
+OUT s6_1 = t20
+OUT s7_0 = t21
+OUT s7_1 = t23

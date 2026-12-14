@@ -1,0 +1,45 @@
+# Circuit: biscuit_gf16_mul (Biscuit-v1 GF(16))
+# Description: GF(2^4) mul mod x^4+x+1 (0x13), 9 AND, AD=1
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: AND=9 XOR=26 Total=35 AD=1 GD=7
+INPUTS a0 a1 a2 a3 b0 b1 b2 b3
+OUTPUTS c0 c1 c2 c3
+t0 = a1 ^ a2
+t1 = a2 ^ a3
+t2 = a0 ^ a1
+t3 = a3 ^ t2
+t4 = a0 ^ t1
+t5 = a1 ^ t1
+t6 = a0 ^ t5
+t7 = b1 ^ b2
+t8 = b2 ^ b3
+t9 = b0 ^ b1
+t10 = b3 ^ t9
+t11 = b0 ^ t8
+t12 = b1 ^ t8
+t13 = b0 ^ t12
+t14 = a0 & b0
+t15 = t1 & t8
+t16 = t4 & t11
+t17 = t5 & t12
+t18 = a3 & b3
+t19 = t0 & t7
+t20 = t6 & t13
+t21 = a2 & b2
+t22 = t3 & t10
+t23 = t14 ^ t16
+t24 = t15 ^ t16
+t25 = t14 ^ t15
+t26 = t17 ^ t25
+t27 = t18 ^ t19
+t28 = t20 ^ t27
+t29 = t21 ^ t28
+t30 = t19 ^ t26
+t31 = t24 ^ t29
+t32 = t22 ^ t28
+t33 = t20 ^ t22
+t34 = t23 ^ t33
+OUT c0 = t30
+OUT c1 = t31
+OUT c2 = t32
+OUT c3 = t34

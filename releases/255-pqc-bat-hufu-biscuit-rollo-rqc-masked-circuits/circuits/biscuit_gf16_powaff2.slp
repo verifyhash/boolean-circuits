@@ -1,0 +1,49 @@
+# Circuit: biscuit_gf16_powaff2 (Biscuit-v1 GF(16))
+# Description: PowAff2 gate u ^ (v*w) in GF(16) (0x13), 9 AND, AD=1
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: AND=9 XOR=30 Total=39 AD=1 GD=8
+INPUTS u0 u1 u2 u3 v0 v1 v2 v3 w0 w1 w2 w3
+OUTPUTS z0 z1 z2 z3
+t0 = v1 ^ v2
+t1 = v2 ^ v3
+t2 = v0 ^ v1
+t3 = v3 ^ t2
+t4 = v0 ^ t1
+t5 = v1 ^ t1
+t6 = v0 ^ t5
+t7 = w1 ^ w2
+t8 = w2 ^ w3
+t9 = w0 ^ w1
+t10 = w3 ^ t9
+t11 = w0 ^ t8
+t12 = w1 ^ t8
+t13 = w0 ^ t12
+t14 = v0 & w0
+t15 = t1 & t8
+t16 = t4 & t11
+t17 = t5 & t12
+t18 = v3 & w3
+t19 = t0 & t7
+t20 = t6 & t13
+t21 = v2 & w2
+t22 = t3 & t10
+t23 = t14 ^ t16
+t24 = t15 ^ t16
+t25 = t14 ^ t15
+t26 = t17 ^ t25
+t27 = t18 ^ t19
+t28 = t20 ^ t27
+t29 = t21 ^ t28
+t30 = t19 ^ t26
+t31 = t24 ^ t29
+t32 = t22 ^ t28
+t33 = t20 ^ t22
+t34 = t23 ^ t33
+t35 = u0 ^ t30
+t36 = u1 ^ t31
+t37 = u2 ^ t32
+t38 = u3 ^ t34
+OUT z0 = t35
+OUT z1 = t36
+OUT z2 = t37
+OUT z3 = t38

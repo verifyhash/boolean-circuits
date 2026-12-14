@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.35.0` | `2026-12-14T16:31:31Z` | **Pure-{AND, XOR} Masked Boolean Arithmetic & Sampler Circuits for BAT, HuFu, Biscuit, ROLLO, and RQC** | [`10.5281/zenodo.25202462`](https://doi.org/10.5281/zenodo.25202462) | [`releases/255-pqc-bat-hufu-biscuit-rollo-rqc-masked-circuits/`](releases/255-pqc-bat-hufu-biscuit-rollo-rqc-masked-circuits/) |
 | `v1.34.0` | `2026-12-14T15:08:38Z` | **Masking-Friendly Pure-{AND, XOR} Boolean Circuits for Saber, Raccoon, Aigis-Enc/Aigis-Sig, and LAC** | [`10.5281/zenodo.25199263`](https://doi.org/10.5281/zenodo.25199263) | [`releases/253-pqc-saber-raccoon-aigis-lac-masked-circuits/`](releases/253-pqc-saber-raccoon-aigis-lac-masked-circuits/) |
 | `v1.33.0` | `2026-12-14T14:59:53Z` | **Low-AND & Low-Depth Zero-NOT Boolean Circuits for Streebog, BelT-256, Khazad-64, Anubis-128, Skipjack-64, and IDEA-128** | [`10.5281/zenodo.25198845`](https://doi.org/10.5281/zenodo.25198845) | [`releases/252-streebog-belt-khazad-anubis-skipjack-idea-circuits/`](releases/252-streebog-belt-khazad-anubis-skipjack-idea-circuits/) |
 | `v1.32.0` | `2026-12-14T14:56:44Z` | **Masking-Friendly Pure-{AND, XOR} Boolean Circuits for MEDS, HAWK, NTRU-HPS/HRSS, and Wave** | [`10.5281/zenodo.25198725`](https://doi.org/10.5281/zenodo.25198725) | [`releases/249-pqc-r2-meds-hawk-ntru-wave-masked-circuits/`](releases/249-pqc-r2-meds-hawk-ntru-wave-masked-circuits/) |

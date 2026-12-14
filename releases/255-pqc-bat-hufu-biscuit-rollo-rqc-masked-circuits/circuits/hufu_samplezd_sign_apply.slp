@@ -1,0 +1,26 @@
+# Circuit: hufu_samplezd_sign_apply (HuFu-I/III/V)
+# Description: Algorithm 11 conditional negation z = -z_h if flip else z_h
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: AND=5 XOR=10 Total=15 AD=3 GD=5
+INPUTS z0 z1 z2 z3 z4 flip
+OUTPUTS o0 o1 o2 o3 o4
+t0 = z0 ^ flip
+t1 = z1 ^ flip
+t2 = z2 ^ flip
+t3 = z3 ^ flip
+t4 = z4 ^ flip
+t5 = flip & t0
+t6 = t1 & t2
+t7 = t1 & t5
+t8 = t5 & t6
+t9 = t3 & t8
+t10 = flip ^ t0
+t11 = t1 ^ t5
+t12 = t2 ^ t7
+t13 = t3 ^ t8
+t14 = t4 ^ t9
+OUT o0 = t10
+OUT o1 = t11
+OUT o2 = t12
+OUT o3 = t13
+OUT o4 = t14

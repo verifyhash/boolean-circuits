@@ -1,0 +1,35 @@
+# Circuit: hufu_samplezd_coset_fold (HuFu-I/III/V)
+# Description: Algorithm 11 coset symmetry fold (c -> h in [0..8], flip=[c>8])
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: AND=7 XOR=17 Total=24 AD=3 GD=10
+INPUTS c0 c1 c2 c3
+OUTPUTS h0 h1 h2 h3 flip
+t0 = c0 & c1
+t1 = c0 ^ t0
+t2 = c1 ^ t1
+t3 = c1 ^ t0
+t4 = c0 ^ t3
+t5 = c2 & c3
+t6 = c3 ^ t5
+t7 = t2 & t6
+t8 = t5 ^ t7
+t9 = c2 & t4
+t10 = c2 ^ t9
+t11 = t4 ^ t10
+t12 = c0 ^ c1
+t13 = c2 ^ t4
+t14 = c3 ^ t11
+t15 = c1 ^ t12
+t16 = t8 & t15
+t17 = c1 ^ t16
+t18 = c2 ^ t13
+t19 = t8 & t18
+t20 = c2 ^ t19
+t21 = c3 ^ t14
+t22 = t8 & t21
+t23 = c3 ^ t22
+OUT h0 = c0
+OUT h1 = t17
+OUT h2 = t20
+OUT h3 = t23
+OUT flip = t8

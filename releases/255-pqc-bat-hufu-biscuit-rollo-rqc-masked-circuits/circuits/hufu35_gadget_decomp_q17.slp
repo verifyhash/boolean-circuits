@@ -1,0 +1,31 @@
+# Circuit: hufu35_gadget_decomp_q17 (HuFu-III/V (Q=2^17))
+# Description: Compact gadget centered decomposition (e=cmod(v,2^13), v'=(v-e)/2^13 mod 16)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: AND=4 XOR=4 Total=8 AD=2 GD=3
+INPUTS v0 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16
+OUTPUTS e0 e1 e2 e3 e4 e5 e6 e7 e8 e9 e10 e11 e12 vp0 vp1 vp2 vp3
+t0 = v12 & v13
+t1 = v14 & v15
+t2 = v14 & t0
+t3 = t0 & t1
+t4 = v12 ^ v13
+t5 = v14 ^ t0
+t6 = v15 ^ t2
+t7 = v16 ^ t3
+OUT e0 = v0
+OUT e1 = v1
+OUT e2 = v2
+OUT e3 = v3
+OUT e4 = v4
+OUT e5 = v5
+OUT e6 = v6
+OUT e7 = v7
+OUT e8 = v8
+OUT e9 = v9
+OUT e10 = v10
+OUT e11 = v11
+OUT e12 = v12
+OUT vp0 = t4
+OUT vp1 = t5
+OUT vp2 = t6
+OUT vp3 = t7

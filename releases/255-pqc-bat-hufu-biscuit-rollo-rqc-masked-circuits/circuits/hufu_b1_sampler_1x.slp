@@ -1,0 +1,11 @@
+# Circuit: hufu_b1_sampler_1x (HuFu-I/III/V)
+# Description: Secret distribution chi=B_1 (a-b in {-1,0,+1}, 2-bit signed)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: AND=1 XOR=2 Total=3 AD=1 GD=2
+INPUTS a0 b0
+OUTPUTS s0_0 s0_1
+t0 = a0 ^ b0
+t1 = a0 & b0
+t2 = b0 ^ t1
+OUT s0_0 = t0
+OUT s0_1 = t2

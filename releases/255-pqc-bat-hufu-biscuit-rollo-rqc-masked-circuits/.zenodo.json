@@ -1,0 +1,34 @@
+{
+  "title": "Pure-{AND, XOR} Masked Boolean Arithmetic & Sampler Circuits for BAT, HuFu, Biscuit, ROLLO, and RQC",
+  "upload_type": "software",
+  "description": "64 verified pure-{AND, XOR} (0 NOT, 0 XNOR, 0 dead gates) Boolean SLP circuits for four untouched PQC families: BAT (q=257/769/64513), HuFu (Q=2^16/2^17 gadget decomposition, B_1, 72-bit RCDT samplers, L2 norm checks), Biscuit (GF(16) 0x13 and GF(256) 0x11d mul/PowAff2/shared-W dot/shared-U broadcast), and ROLLO/RQC (AD=1 F_2[x]-CRT-inf multipliers over GF(2^79/83/97/127) at 402/426/510/690 ANDs plus shared-W 2-way rank-syndrome dot products).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.35.0",
+  "keywords": [
+    "post-quantum cryptography",
+    "boolean circuits",
+    "masking",
+    "BAT",
+    "HuFu",
+    "Biscuit",
+    "ROLLO",
+    "RQC",
+    "finite fields",
+    "CDT sampler",
+    "multiplicative complexity"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/pqc-bat-hufu-biscuit-rollo-rqc-masked-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+# Circuit: hufu_norm_check_B62521_minand (HuFu-I)
+# Description: Signature L2 norm rejection [sn > 62521^2 = 3908875441] (32-bit, 1 dead trailing 1s pruned)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: AND=30 XOR=26 Total=56 AD=30 GD=56
+INPUTS sn1 sn2 sn3 sn4 sn5 sn6 sn7 sn8 sn9 sn10 sn11 sn12 sn13 sn14 sn15 sn16 sn17 sn18 sn19 sn20 sn21 sn22 sn23 sn24 sn25 sn26 sn27 sn28 sn29 sn30 sn31
+OUTPUTS reject
+t0 = sn1 & sn2
+t1 = sn2 ^ t0
+t2 = sn1 ^ t1
+t3 = sn3 & t2
+t4 = sn3 ^ t3
+t5 = t2 ^ t4
+t6 = sn4 & t5
+t7 = sn5 & t6
+t8 = sn6 & t7
+t9 = sn6 ^ t8
+t10 = t7 ^ t9
+t11 = sn7 & t10
+t12 = sn8 & t11
+t13 = sn8 ^ t12
+t14 = t11 ^ t13
+t15 = sn9 & t14
+t16 = sn9 ^ t15
+t17 = t14 ^ t16
+t18 = sn10 & t17
+t19 = sn11 & t18
+t20 = sn11 ^ t19
+t21 = t18 ^ t20
+t22 = sn12 & t21
+t23 = sn13 & t22
+t24 = sn14 & t23
+t25 = sn14 ^ t24
+t26 = t23 ^ t25
+t27 = sn15 & t26
+t28 = sn16 & t27
+t29 = sn16 ^ t28
+t30 = t27 ^ t29
+t31 = sn17 & t30
+t32 = sn17 ^ t31
+t33 = t30 ^ t32
+t34 = sn18 & t33
+t35 = sn19 & t34
+t36 = sn20 & t35
+t37 = sn21 & t36
+t38 = sn22 & t37
+t39 = sn23 & t38
+t40 = sn24 & t39
+t41 = sn24 ^ t40
+t42 = t39 ^ t41
+t43 = sn25 & t42
+t44 = sn25 ^ t43
+t45 = t42 ^ t44
+t46 = sn26 & t45
+t47 = sn26 ^ t46
+t48 = t45 ^ t47
+t49 = sn27 & t48
+t50 = sn28 & t49
+t51 = sn28 ^ t50
+t52 = t49 ^ t51
+t53 = sn29 & t52
+t54 = sn30 & t53
+t55 = sn31 & t54
+OUT reject = t55
