@@ -1,0 +1,19 @@
+{
+  "verified_at_utc": "2026-12-14T13:18:43Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The strongest directly comparable prior art is usnistgov/Circuits data/slp/aes/aes-sbox. Its 0x11B AES S-box circuits are affine-equivalent to GF(2^8) inversion: aes-sbox-a28-ad4-g134-gd20 (28 AND, AD=4; other 28-AND/AD=4 files go as low as 131 gates) and aes-sbox-a35-ad3-g139-gd27 (35 AND, AD=3). The bundle's 0x11D inversions tie these on (AND, AD) at more total gates (188 and 200), and the README states this openly as a tie. For GF(2^8) multiplication, the published comparator is usnistgov gf256-84310-mult.slp at 48 AND, and the 24-multiplication bilinear bound is credited to Barbulescu et al. (WAIFI 2012). The bundle ties the 24 bound and halves the 48-AND netlist. The SNOVA M_l(GF16) multipliers tie the 9R tensor-product bounds (Strassen 7, Laderman 23, AlphaTensor 47, Moosbauer–Poole 93), and the README says so. I found no published standalone gate-level AND/XOR netlists or exact AND/AD counts for: the HQC RM abs/argmax nodes, the HQC threshold comparators, the SNOVA joint inv+nz pivot, M4(GF16) squaring, ML-KEM Compress/Decompress/submod3329, or ML-DSA Decompose/MakeHint/UseHint. The masking papers that exist (Bos et al. 2021/483, Bronchain–Cassiers 2022/158, Azouaoui et al. 2022/1406, Coron et al. 2023/896, Goy et al. 2025/1344, Norga et al. 2024/1777) report implementation-level costs only, and the README cites them.",
+  "sources_checked": [
+    "https://github.com/usnistgov/Circuits/tree/master/data/slp/aes/aes-sbox (confirmed aes-sbox-a28-ad4-g134-gd20-xx106-41.circ.txt and aes-sbox-a35-ad3-g139-gd27-xx104-38.circ.txt exist; there are also 28-AND/AD4 files at 131 gates)",
+    "https://github.com/usnistgov/Circuits/tree/master/data/slp/gf (gf256-84310-mult.slp: 48 AND for 0x11B; no 0x11D, HQC, SNOVA, ML-KEM or ML-DSA files)",
+    "https://csrc.nist.gov/projects/circuit-complexity/list-of-circuits (2026 AES S-box entries at A28/AD4 and A35/AD3; the 2026 A<=27 target is listed as a goal, and no listed circuit reaches it)",
+    "https://eprint.iacr.org/2025/1344 (Goy et al., fully masked HQC, software level)",
+    "https://eprint.iacr.org/2026/071 (HQC RM side-channel, no gadget netlists)",
+    "https://eprint.iacr.org/2021/483 (Bos et al., masked Kyber compression)",
+    "https://eprint.iacr.org/2023/1340 (Ozeren-Yayla, masked Kyber compression)",
+    "https://eprint.iacr.org/2022/158 (Bronchain-Cassiers bitsliced A2B/B2A)",
+    "https://eprint.iacr.org/2024/1149 (high-order masked ML-DSA generation)",
+    "https://eprint.iacr.org/2023/896 (Coron et al., masked Dilithium gadgets)",
+    "https://eprint.iacr.org/2024/1777 (Norga et al., masked Gaussian elimination incl. SNOVA)",
+    "https://eprint.iacr.org/2026/711 (masked ML-DSA modular reduction, Caliptra)"
+  ]
+}

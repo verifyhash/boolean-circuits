@@ -1,0 +1,33 @@
+{
+  "title": "Pure-{AND, XOR} Masked Boolean Circuits for NIST-Selected KEM HQC, NIST Round-2 SNOVA, and FIPS 203/204 Gadgets",
+  "upload_type": "software",
+  "description": "53 verified pure-{AND, XOR} (0 NOT, 0 XNOR, 0 dead gates) Boolean circuits targeting masked implementations of NIST-selected KEM HQC (28-AND AD=4 and 35-AND AD=3 GF(2^8) 0x11D inversion matching the (AND, AD) metrics of affine-equivalent 0x11B AES S-box circuits in usnistgov/Circuits via field-isomorphism conjugation, 24-AND AD=1 GF(2^8) multiplication tying the Barbulescu et al. bilinear bound and halving the 48-AND 0x11B multiplier in usnistgov/Circuits, RM(1,7) abs/argmax, and AD=4 threshold comparators), NIST Round-2 SNOVA (6-AND AD=3 and 7-AND AD=2 joint GF(16) inversion+nonzero pivot, explicit AD=1 M_{l x l}(GF(16)) multipliers for l=2..5 realizing published 9R_l bounds, and 378-AND M_4x4 squaring), and NIST FIPS 203/204 gadgets (ML-KEM Compress_10/11 at 80 ANDs AD=27 / 186-187 ANDs AD=9, Decompress_4/5/10/11, modular subtraction (x-r) mod 3329 at 23 ANDs AD=23 / 82 ANDs AD=6, ML-DSA Decompose44 at 95 ANDs AD=37 / 190 ANDs AD=18, MakeHint44/65 at 39/33 ANDs, and UseHint65/44 at 46/104 ANDs).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.26.0",
+  "keywords": [
+    "post-quantum cryptography",
+    "boolean circuits",
+    "masking",
+    "HQC",
+    "SNOVA",
+    "ML-KEM",
+    "ML-DSA",
+    "FIPS 203",
+    "FIPS 204",
+    "multiplicative complexity"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/pqc-hqc-snova-fips203-204-masked-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

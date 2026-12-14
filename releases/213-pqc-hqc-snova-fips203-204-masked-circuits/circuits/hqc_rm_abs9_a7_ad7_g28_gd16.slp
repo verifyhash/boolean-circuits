@@ -1,0 +1,35 @@
+# hqc_rm_abs9_a7_ad7_g28_gd16
+# Specification: HQC RM(1,7) 9-bit signed Hadamard absolute value |x| for x in [-(2^8-1), 2^8-1]
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 28 gates (7 AND, 21 XOR) | AND-Depth: 7 | Gate-Depth: 16
+# Inputs (9, LSB-first): x0, x1, x2, x3, x4, x5, x6, x7, x8
+# Outputs (8, LSB-first): x0, y1, y2, y3, y4, y5, y6, y7
+
+t0 = AND(x0, x8)
+t1 = XOR(t0, x8)
+t2 = AND(t1, x1)
+t3 = XOR(t1, t2)
+t4 = AND(t3, x2)
+t5 = XOR(t3, t4)
+t6 = AND(t5, x3)
+t7 = XOR(t5, t6)
+t8 = AND(t7, x4)
+t9 = XOR(t7, t8)
+t10 = AND(t9, x5)
+t11 = XOR(t10, t9)
+t12 = AND(t11, x6)
+t13 = XOR(t11, t12)
+t14 = XOR(t1, x8)
+y1 = XOR(t14, x1)
+t15 = XOR(t3, x8)
+y2 = XOR(t15, x2)
+t16 = XOR(t5, x8)
+y3 = XOR(t16, x3)
+t17 = XOR(t7, x8)
+y4 = XOR(t17, x4)
+t18 = XOR(t9, x8)
+y5 = XOR(t18, x5)
+t19 = XOR(t11, x8)
+y6 = XOR(t19, x6)
+t20 = XOR(t13, x8)
+y7 = XOR(t20, x7)

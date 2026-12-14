@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Pure-{AND, XOR} Masked Boolean Circuits for NIST-Selected KEM HQC, NIST Round-2 SNOVA, and FIPS 203/204 Gadgets"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.26.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/verifyhash/boolean-circuits"
+doi: "10.5281/zenodo.25193973"
