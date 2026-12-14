@@ -1,0 +1,36 @@
+{
+  "title": "Low-AND and Low-Depth Zero-NOT Boolean Circuits for NIST PQC Round-2 CROSS Arithmetic and Restriction-Lift Exponentiation",
+  "upload_type": "software",
+  "description": "Machine-verified zero-NOT straight-line Boolean circuits over {AND, XOR} and {AND, XOR, XNOR} for NIST PQC Round-2 CROSS v2.2 R-SDP (p=127, z=7, g=2) and R-SDP(G) (p=509, z=127, g=16): restriction-lift exponentiation Exp509 (53 AND at AD 12 and 67 AND at exact degree-minimum AD 3 vs 120-AND 7-bit monomial basis, enabling O(d^2) arbitrary-order masking vs O(d^3) chained ISW in ePrint 2026/2278), Exp127 (4 AND, AD 2), MulExp127 (21 AND, AD 3), pure-{AND, XOR} AddMod7 (5 AND / AD 2), AddMod127 (13 AND / AD 3), AddMod509 (24 AND at AD 12 / 75 AND at AD 5), MulMod127 (97 AND / AD 8), and MulMod509 (192 AND / AD 12). All 17 circuits are 100% exhaustively verified on every valid input.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.11.0",
+  "keywords": [
+    "CROSS",
+    "NIST PQC",
+    "post-quantum cryptography",
+    "code-based signatures",
+    "R-SDP",
+    "R-SDP(G)",
+    "Boolean circuit",
+    "multiplicative complexity",
+    "AND-depth",
+    "masking",
+    "side-channel countermeasures",
+    "F_509",
+    "F_127"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/cross-pqc-masked-arithmetic-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

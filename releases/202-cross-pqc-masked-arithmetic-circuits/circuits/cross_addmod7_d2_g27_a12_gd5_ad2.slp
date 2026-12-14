@@ -1,0 +1,33 @@
+# NIST PQC Round-2 CROSS v2.2 Boolean Circuit: cross_addmod7_d2
+# Function: (a + b) mod 7 (all 49 pairs)
+# Basis: {AND, XOR} (0 NOT, 0 dead gates)
+# Inputs (6): a0 a1 a2 b0 b1 b2
+# Outputs (3): y0 y1 y2
+# Metrics: total=27 AND=12 XOR=15 XNOR=0 NOT=0 GD=5 AD=2
+t0 = a0 XOR b0
+t1 = a1 XOR b1
+t2 = a2 XOR b2
+t3 = a0 AND b0
+t4 = a1 AND b1
+t5 = a2 AND b2
+t6 = t1 AND t2
+t7 = t0 AND t2
+t8 = t0 AND t1
+t9 = t2 AND t4
+t10 = t0 XOR t3
+t11 = t6 AND t10
+t12 = t5 XOR t9
+t13 = t11 XOR t12
+y0 = t0 XOR t13
+t14 = t0 AND t5
+t15 = t1 XOR t4
+t16 = t7 AND t15
+t17 = t3 XOR t14
+t18 = t16 XOR t17
+y1 = t1 XOR t18
+t19 = t1 AND t3
+t20 = t2 XOR t5
+t21 = t8 AND t20
+t22 = t4 XOR t19
+t23 = t21 XOR t22
+y2 = t2 XOR t23

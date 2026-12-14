@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.11.0` | `2026-12-14T01:57:50Z` | **Low-AND and Low-Depth Zero-NOT Boolean Circuits for NIST PQC Round-2 CROSS Arithmetic and Restriction-Lift Exponentiation** | [`10.5281/zenodo.25173242`](https://doi.org/10.5281/zenodo.25173242) | [`releases/202-cross-pqc-masked-arithmetic-circuits/`](releases/202-cross-pqc-masked-arithmetic-circuits/) |
 | `v1.10.0` | `2026-12-14T01:42:41Z` | **Low-AND and Low-Depth Zero-NOT Boolean Circuits for Kuznyechik / Streebog S-box (Pi, Pi^-1) and Kuznyechik-128** | [`10.5281/zenodo.25172914`](https://doi.org/10.5281/zenodo.25172914) | [`releases/200-kuznyechik-streebog-low-and-circuits/`](releases/200-kuznyechik-streebog-low-and-circuits/) |
 | `v1.9.0` | `2026-12-13T18:48:42Z` | **Twenty-Nine New Best-Known Binary Linear Codes over GF(2) (k = 19, 20, 21; n = 203..231)** | [`10.5281/zenodo.25163860`](https://doi.org/10.5281/zenodo.25163860) | [`releases/183-record-binary-linear-codes-gf2-k19-21/`](releases/183-record-binary-linear-codes-gf2-k19-21/) |
 | `v1.8.0` | `2026-12-13T18:45:30Z` | **Ten New Best-Known Binary Linear Codes over GF(2) (k = 20, 21; n = 206..228)** | [`10.5281/zenodo.25163786`](https://doi.org/10.5281/zenodo.25163786) | [`releases/182-record-binary-linear-codes-gf2/`](releases/182-record-binary-linear-codes-gf2/) |

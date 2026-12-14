@@ -1,0 +1,21 @@
+{
+  "verified_at_utc": "2026-12-14T01:57:50Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "No published gate-level Boolean circuit, netlist or exact AND/AND-depth metric was found for any of the CROSS primitives (Exp509, Exp127, MulExp127, AddMod 7/127/509, MulMod 127/509). The closest prior work is: (1) Mengwi et al., ePrint 2026/2278, which masks the restriction-lift exponentiation by table lookup, share-serial conversion and chained ISW multiplications with O(d^3) cost for gadgets G3/G7 and gives no Boolean circuit; (2) the generic SecAddModp three-adder construction of Bronchain & Cassiers (TCHES 2022(4), ePrint 2022/158), which the README instantiates as 3k-2 AND at AD 2k-1, i.e. 7/19/25 AND for k=3/7/9; (3) Rosenbaum, ePrint 2026/3158, exact multiplicative complexity of addition modulo 2^n only, not comparable to prime moduli. The textbook end-around-carry adder for 2^k-1 also costs 2k-1 AND but outputs a non-canonical double zero, so it is not the same function.",
+  "sources_checked": [
+    "https://eprint.iacr.org/2026/2278 (Mengwi, Mondal, Tchahou Tchendjeu, Fouotsa, Kundu, Masked CROSS; abstract and search snippets only, PDF fetch returned 403)",
+    "https://eprint.iacr.org/2022/158 and https://tches.iacr.org/index.php/TCHES/article/view/9831 (Bronchain & Cassiers, TCHES 2022(4), SecAddModp; metadata and snippets only, PDF fetch returned 403)",
+    "https://arxiv.org/pdf/2305.16596 (Automated Verification of Correctness for Masked Arithmetic Programs; snippet confirms sec_add_modp calls sec_add three times, two at width k+1)",
+    "https://eprint.iacr.org/2026/3158 (Rosenbaum, Exact multiplicative complexity of multi-operand addition and bit heaps; modulo 2^n only)",
+    "https://eprint.iacr.org/2024/1929.pdf (constant-time CROSS on Cortex-M4; no Boolean netlists)",
+    "https://eprint.iacr.org/2025/116 (Schupp & Sigl, side-channel attack on CROSS)",
+    "https://eprint.iacr.org/2025/1161 (AVX2-optimised CROSS; word-level, no gate netlists)",
+    "https://artifacts.iacr.org/tches/2026/a30 (Lightening CROSS artifact; software, no netlists)",
+    "https://www.cross-crypto.com/CROSS_Specification_v2.2.pdf (CROSS v2.2 specification)",
+    "https://cic.iacr.org/p/1/2/9/pdf (Assael & Elbaz-Vincent, CiC 2024, hardware gadget for Boolean-share addition modulo arbitrary integer; no AND-count netlist for 7/127/509)",
+    "https://eprint.iacr.org/2024/114.pdf (higher-order secure addition for power-of-two moduli)",
+    "https://arxiv.org/pdf/1407.6169 (Multiplicative Complexity of Vector Valued Boolean Functions)",
+    "https://www.nist.gov/publications/exact-multiplicative-complexity-hamming-weight-function (Boyar & Peralta)",
+    "Search for usnistgov/Circuits and GitHub netlists for mod 127 / mod 509 / CROSS arithmetic: no hits"
+  ]
+}

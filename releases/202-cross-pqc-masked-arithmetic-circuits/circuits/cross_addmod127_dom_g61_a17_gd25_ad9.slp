@@ -1,0 +1,67 @@
+# NIST PQC Round-2 CROSS v2.2 Boolean Circuit: cross_addmod127_dom
+# Function: (a + b) mod 127 (all 16,129 pairs)
+# Basis: {AND, XOR} (0 NOT, 0 dead gates)
+# Inputs (14): a0 a1 a2 a3 a4 a5 a6 b0 b1 b2 b3 b4 b5 b6
+# Outputs (7): y0 y1 y2 y3 y4 y5 y6
+# Metrics: total=61 AND=17 XOR=44 XNOR=0 NOT=0 GD=25 AD=9
+t0 = a0 XOR b0
+t1 = a0 AND b0
+t2 = t0 XOR t1
+t3 = a1 XOR t2
+t4 = b1 XOR t2
+t5 = b1 XOR t3
+t6 = t3 AND t4
+t7 = t2 XOR t6
+t8 = a2 XOR t7
+t9 = b2 XOR t7
+t10 = b2 XOR t8
+t11 = t8 AND t9
+t12 = t7 XOR t11
+t13 = a3 XOR t12
+t14 = b3 XOR t12
+t15 = b3 XOR t13
+t16 = t13 AND t14
+t17 = t12 XOR t16
+t18 = a4 XOR t17
+t19 = b4 XOR t17
+t20 = b4 XOR t18
+t21 = t18 AND t19
+t22 = t17 XOR t21
+t23 = a5 XOR t22
+t24 = b5 XOR t22
+t25 = b5 XOR t23
+t26 = t23 AND t24
+t27 = t22 XOR t26
+t28 = a6 XOR t27
+t29 = b6 XOR t27
+t30 = b6 XOR t28
+t31 = t28 AND t29
+t32 = t27 XOR t31
+t33 = t0 AND t5
+t34 = t0 XOR t33
+t35 = t10 AND t34
+t36 = t34 XOR t35
+t37 = t15 AND t36
+t38 = t36 XOR t37
+t39 = t20 AND t25
+t40 = t20 XOR t25
+t41 = t39 XOR t40
+t42 = t0 AND t32
+t43 = t0 XOR t42
+t44 = t32 AND t34
+t45 = t34 XOR t44
+t46 = t32 AND t36
+t47 = t36 XOR t46
+t48 = t32 AND t38
+t49 = t38 XOR t48
+t50 = t20 AND t49
+t51 = t49 XOR t50
+t52 = t41 AND t49
+t53 = t49 XOR t52
+y0 = t0 XOR t32
+y1 = t5 XOR t43
+y2 = t10 XOR t45
+y3 = t15 XOR t47
+y4 = t20 XOR t49
+y5 = t25 XOR t51
+y6 = t30 XOR t53

@@ -1,0 +1,22 @@
+# NIST PQC Round-2 CROSS v2.2 Boolean Circuit: cross_exp127_d2
+# Function: 2^(e mod 7) mod 127 (all 8 3-bit inputs)
+# Basis: {AND, XOR, XNOR} (0 NOT, 0 dead gates)
+# Inputs (3): e0 e1 e2
+# Outputs (7): y0 y1 y2 y3 y4 y5 y6
+# Metrics: total=16 AND=4 XOR=11 XNOR=1 NOT=0 GD=4 AD=2
+t0 = e0 AND e1
+t1 = e0 AND e2
+t2 = e1 AND e2
+t3 = e2 AND t0
+y3 = t0 XOR t3
+t4 = e0 XOR t1
+t5 = e1 XOR t2
+y5 = t1 XOR t3
+t6 = e2 XOR t0
+t7 = t4 XOR t5
+y1 = y3 XOR t4
+y2 = y3 XOR t5
+t8 = e2 XOR t2
+y4 = y5 XOR t8
+y6 = t2 XOR t3
+y0 = t6 XNOR t7
