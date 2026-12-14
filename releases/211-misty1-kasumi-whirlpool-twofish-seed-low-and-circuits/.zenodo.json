@@ -1,0 +1,35 @@
+{
+  "title": "Low-AND and Low-Depth Zero-NOT Boolean Circuits for MISTY1, KASUMI, Whirlpool, Twofish, and SEED S-Boxes",
+  "upload_type": "software",
+  "description": "22 explicit 0-NOT, 0-OR, 0-dead-gate {AND, XOR, XNOR} Boolean straight-line circuits for 10 standard cryptographic S-boxes: MISTY1 & KASUMI S9 (18 AND, exact AD=1) and S7 (33 AND, exact AD=2), Whirlpool forward/inverse S-box (25-30 AND, AD=9..6), Twofish q0 (18-21 AND, AD=6..4) and q1 (17-21 AND, AD=6..4), and SEED S1/S2 (28 AND AD=4 and 35 AND AD=3), verified 100% exhaustively with all 5 official cipher/hash KATs.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.15.0",
+  "keywords": [
+    "MISTY1",
+    "KASUMI",
+    "Whirlpool",
+    "Twofish",
+    "SEED",
+    "S-box",
+    "multiplicative complexity",
+    "AND depth",
+    "Boolean circuits",
+    "zero-NOT",
+    "masking",
+    "MPC"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/misty1-kasumi-whirlpool-twofish-seed-low-and-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

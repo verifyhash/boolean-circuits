@@ -1,0 +1,22 @@
+{
+  "verified_at_utc": "2026-12-14T03:16:38Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "No directly comparable published {AND,XOR,XNOR} netlist with exact AND-count / AND-depth metrics was found for any of the 10 S-boxes (MISTY1/KASUMI S7 and S9, Whirlpool S and S^-1, Twofish q0/q1, SEED S1/S2). Closest prior results: (1) Barreto-Rijmen, 'The WHIRLPOOL Hashing Function' (rev. 2003) hardware section - reported by a secondary search snippet as about 17 logic gates per 4-bit mini-box and 101 gates for the whole S-box, over a general logic-gate basis; the nonlinear-gate count and depth could not be read (paper fetch failed), so it is not a verified comparable AND/AD metric, and my own check shows each mini-box needs >= 5 ANDs, so a mini-box decomposition cannot go below the bundle's 25 AND. (2) NIST Circuit Complexity Project: GF(2^7) mod x^7+x^3+1 multiplier at 40 AND (two calls = 80 AND vs the bundle's 33 for S7), and AES S-box inversion cores at 28 AND/AD4 and 35 AND/AD3, which the SEED circuits reuse with attribution. (3) Montgomery 2005 7-term Karatsuba-like formula, 22 multiplications (2 x 22 = 44 AND vs 33). (4) Official RFC 2994 / 3GPP TS 35.202 ANF equations: 89 / 86 ANDs unshared for S9, 104 for S7 (recomputed and confirmed).",
+  "sources_checked": [
+    "https://csrc.nist.gov/projects/circuit-complexity/list-of-circuits (NIST Circuit Complexity list: GF(2^7) mod x^7+x^3+1 multiplier at 40 AND / 45 XOR / depth 5 confirmed; Whirlpool-Maelstrom entry is the 64x64 linear map only; AES S-box A35/AD3 entry present; no MISTY1/KASUMI/Whirlpool/Twofish/SEED S-box circuits found)",
+    "https://github.com/usnistgov/Circuits (repo referenced by the NIST list; exact file names cited in README ref [8] could not be confirmed from search snippets)",
+    "https://eprint.iacr.org/2023/1721.pdf (SAT-based S-box optimisation for MC / bitslice gate count / depth; does not cover these S-boxes)",
+    "https://eprint.iacr.org/2026/726 (SLICE: low-depth AES/Ascon/Dillon APN and x^3 cube S-box circuits; no MISTY/KASUMI/Whirlpool/Twofish/SEED netlists seen in the result)",
+    "https://eprint.iacr.org/2016/557 (Goudarzi-Rivain, multiplicative complexity for bitsliced higher-order masking; generic method)",
+    "https://eprint.iacr.org/2021/1041 (Sonmez Turan-Peralta, multiplicative complexity of cubic Boolean functions; generic bounds)",
+    "https://arxiv.org/pdf/1407.6169 (Find-Boyar, multiplicative complexity of vector-valued Boolean functions; generic bounds)",
+    "https://www.iacr.org/archive/fse2012/75490370/75490370.pdf (Carlet et al., Higher-Order Masking Schemes for S-Boxes; counts field multiplications, not bit-level ANDs)",
+    "https://www.iacr.org/archive/ches2012/74280070/74280070.pdf (CHES 2012 quadratic decomposition for threshold implementations; no KASUMI/MISTY S-box netlist)",
+    "https://rd.springer.com/content/pdf/10.1007/978-3-540-85053-3_20.pdf (CHES 2008 compact MISTY1/KASUMI ASIC hardware; gate-equivalent area, not AND count / AND depth)",
+    "https://koreascience.or.kr/article/JAKO200427542979747.page?lang=en (Hwang 2004, composite-field SEED S-box hardware; no AND-count netlist found in the abstract)",
+    "https://www.aoki.ecei.tohoku.ac.jp/crypto/pdf/JWIS2007_sugawara.pdf (Sugawara et al. JWIS 2007, ISO cipher ASIC comparison incl. SEED composite-field S-box; area figures only)",
+    "https://www.schneier.com/wp-content/uploads/2015/12/paper-twofish-fpga.pdf (Chodowiec-Gaj Twofish FPGA; q-permutations from 4-bit t-boxes, LUT-based, no AND/XOR netlist)",
+    "https://www.researchgate.net/publication/228610491_The_Whirlpool_hashing_function (Barreto-Rijmen Whirlpool paper; search snippet reports ~17 logic gates per mini-box and 101 gates for the S-box; full text could not be fetched - 403)",
+    "https://www.cs.rit.edu/~spr/PUBL/paper60.pdf (Pramstaller-Rechberger-Rijmen compact Whirlpool hardware; mini-box vs LUT vs Boolean-expression S-box, FPGA metrics)"
+  ]
+}
