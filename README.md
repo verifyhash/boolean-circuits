@@ -1,7 +1,7 @@
-# VerifyHash — Constructive Cryptographic, PQC, ZK & Arithmetic Boolean Circuit Records
+# VerifyHash — Best-Known Public Bounds for Cryptographic, PQC, ZK & Arithmetic Boolean Circuits
 
 Independently verified constructive mathematical & cryptographic releases by [VerifyHash](https://verifyhash.com).
-Each subdirectory under `releases/` is **100% self-contained and immutable**, carrying its own standalone verifier, `PRIOR_ART_PROOF.json`, `SHA256SUMS`, and independent Bitcoin mainnet OpenTimestamps (`SHA256SUMS.ots`) proof.
+Each subdirectory under `releases/` is **100% self-contained and immutable**, carrying its own standalone verifier, `PRIOR_ART_PROOF.json`, `SHA256SUMS`, exact-second RFC-3161 (`SHA256SUMS.tsr`) timestamp (from `#181` onward), and independent Bitcoin mainnet OpenTimestamps (`SHA256SUMS.ots`) proof.
 
 ## Releases
 
