@@ -1,0 +1,29 @@
+# uov_gf256_is_nonzero_a7_ad3_g21_gd6
+# Family: UOV
+# Specification: Standalone [a != 0] over GF(2^8) (7A @ AD=3)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates, f(0) = 0)
+# Metrics: 21 gates (7 AND, 14 XOR) | AND-Depth: 3 | Gate-Depth: 6
+# Inputs (8, LSB-first): x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs (1, LSB-first): nz
+
+t0 = XOR(x0, x1)
+t1 = AND(x0, x1)
+t2 = XOR(t0, t1)
+t3 = XOR(x2, x3)
+t4 = AND(x2, x3)
+t5 = XOR(t3, t4)
+t6 = XOR(x4, x5)
+t7 = AND(x4, x5)
+t8 = XOR(t6, t7)
+t9 = XOR(x6, x7)
+t10 = AND(x6, x7)
+t11 = XOR(t10, t9)
+t12 = XOR(t2, t5)
+t13 = AND(t2, t5)
+t14 = XOR(t12, t13)
+t15 = XOR(t11, t8)
+t16 = AND(t11, t8)
+t17 = XOR(t15, t16)
+t18 = XOR(t14, t17)
+t19 = AND(t14, t17)
+nz = XOR(t18, t19)

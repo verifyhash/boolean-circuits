@@ -1,0 +1,34 @@
+# mayo_gf16_inv_a6_ad2_g26_gd6
+# Family: MAYO
+# Specification: GF(16) inversion a^14 (0->0) mod 0x13 (Min-AD, 6A @ AD=2 proven min)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates, f(0) = 0)
+# Metrics: 26 gates (6 AND, 20 XOR) | AND-Depth: 2 | Gate-Depth: 6
+# Inputs (4, LSB-first): x0, x1, x2, x3
+# Outputs (4, LSB-first): y0, y1, y2, y3
+
+t0 = XOR(x0, x1)
+t1 = XOR(x1, x2)
+t2 = XOR(x2, x3)
+t3 = XOR(t0, x2)
+t4 = XOR(t0, x3)
+t5 = AND(x0, x1)
+t6 = AND(x2, x3)
+t7 = XOR(t2, t6)
+t8 = AND(t7, x0)
+t9 = XOR(t0, t5)
+t10 = XOR(t6, t9)
+t11 = AND(t1, t10)
+t12 = XOR(t4, t5)
+t13 = AND(t12, t3)
+t14 = XOR(t1, t5)
+t15 = AND(t14, t4)
+t16 = XOR(t7, x0)
+y0 = XOR(t11, t16)
+t17 = XOR(x1, x3)
+t18 = XOR(t15, t6)
+y1 = XOR(t17, t18)
+t19 = XOR(t5, t8)
+y2 = XOR(t2, t19)
+t20 = XOR(t0, t7)
+t21 = XOR(t11, t13)
+y3 = XOR(t20, t21)

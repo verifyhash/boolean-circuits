@@ -1,0 +1,35 @@
+{
+  "title": "Pure-{AND, XOR} Masked Boolean Circuits for NIST PQC Round-3 Finalists SDitH, UOV, and MAYO",
+  "upload_type": "software",
+  "description": "39 verified pure-{AND, XOR} (0 NOT, 0 XNOR, 0 dead gates, f(0)=0) Boolean circuits for NIST PQC Round-3 signature finalists SDitH (F_251 inv in 60A / 91A@AD3, inv_nz in 61A / 93A@AD3, sq in 55A / 91A@AD3, add/sub/mul/dot4, and Round-3 RSD rejection comparators), UOV (GF(256) 0x11B inv in 28A@AD4 / 35A@AD3, joint pivot inv_nz in 29A@AD4 / 36A@AD3 via 1-AND norm projection, and vinegar/polar kernels), and MAYO (GF(16) 0x13 inv in 5A@AD3 / 6A@AD2, fused pivot-scale4, batched MAC/dot, and whipped Karatsuba polar forms).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.19.0",
+  "keywords": [
+    "post-quantum cryptography",
+    "SDitH",
+    "UOV",
+    "MAYO",
+    "NIST PQC Round 3",
+    "Boolean circuits",
+    "multiplicative complexity",
+    "Boolean masking",
+    "finite fields",
+    "GF(251)",
+    "GF(256)",
+    "GF(16)"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/pqc-r3-sdith-mayo-uov-masked-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

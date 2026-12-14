@@ -1,0 +1,13 @@
+# sdith_rsd_rej_ge252_a5_ad3_g5_gd3
+# Family: SDitH
+# Specification: SDitH R3 CAT3 RSD rejection comparator [x >= 252] on [0, 255] (AD=3 proven min)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates, f(0) = 0)
+# Metrics: 5 gates (5 AND, 0 XOR) | AND-Depth: 3 | Gate-Depth: 3
+# Inputs (8, LSB-first): x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs (1, LSB-first): y0
+
+t0 = AND(x2, x3)
+t1 = AND(x4, x5)
+t2 = AND(x6, x7)
+t3 = AND(t0, t1)
+y0 = AND(t2, t3)

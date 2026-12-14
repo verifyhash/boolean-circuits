@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-14T06:47:29Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "For the headline GF(2^8) inversion: Boyar–Peralta (SEA 2010, ePrint 2009/191), 32 AND gates, still described as the best-known multiplicative-complexity upper bound for the AES S-box/inversion (CHES 2016 Çalık–Turan–Peralta; RUB 2021 thesis). I found no published result below 32. For AND-depth 3: the best I found is ePrint 2026/2488 with 42 AND at AD=3. The bundle's 35 AND at AD=3 is lower. For the GF(16) inversion: Boyar–Peralta MC=5, which the bundle ties and labels as a tie. I found no published gate-level circuits for GF(251) SDitH arithmetic, the RSD comparators, the UOV/MAYO fused pivots or the polar-form kernels, so those parts are greenfield.",
+  "sources_checked": [
+    "J. Boyar, R. Peralta, A New Combinational Logic Minimization Technique with Applications to Cryptology, SEA 2010 / IACR ePrint 2009/191 (32-AND AES S-box / GF(2^8) inversion) https://eprint.iacr.org/2009/191",
+    "J. Boyar, R. Peralta, A depth-16 circuit for the AES S-box, ePrint 2011/332 https://eprint.iacr.org/2011/332",
+    "Ç. Çalık, M. S. Turan, R. Peralta, On the Multiplicative Complexity of Boolean Functions and Bitsliced Higher-Order Masking, CHES 2016 / ePrint 2016/557 (states the 32-AND AES S-box is the best known MC) https://eprint.iacr.org/2016/557.pdf",
+    "B. Bilgin, L. De Meyer, S. Duval, I. Levi, F.-X. Standaert, Low AND Depth and Efficient Inverses: a Guide on S-boxes for Low-latency Masking, ToSC 2020(1) https://www.doi.org/10.46586/TOSC.V2020.I1.144-184",
+    "J. Boyar, M. Find, R. Peralta, Small low-depth circuits for cryptographic applications, Cryptogr. Commun. 11 (2019) https://link.springer.com/10.1007/s12095-018-0296-3",
+    "IACR ePrint 2026/2488 (AND-depth-3 AES-equivalent S-box / inverse in 42 AND) https://eprint.iacr.org/2026/2488",
+    "Norga et al., Masking Gaussian Elimination at Arbitrary Order, ePrint 2024/1777 https://eprint.iacr.org/2024/1777",
+    "Coron/Gérard/Zhang / COSIC masked GE arXiv:2411.00067 https://arxiv.org/abs/2411.00067",
+    "A compact QUBO encoding of computational logic formulae (cites BP 5-AND GF(16) inverse) https://arxiv.org/pdf/2409.07501",
+    "RUB thesis 'Alternative Techniques to Implement the AES S-box in Hardware' (32 AND as best-known upper bound) https://informatik.rub.de/wp-content/uploads/2021/11/MA_Wegener.pdf",
+    "usnistgov/Circuits https://github.com/usnistgov/Circuits"
+  ]
+}
