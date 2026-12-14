@@ -1,0 +1,32 @@
+{
+  "title": "Pure-{AND, XOR} Masked Boolean Circuits for NIST PQC Round-3 Candidates QR-UOV and MQOM v2.1/v3",
+  "upload_type": "software",
+  "description": "44 verified pure-{AND, XOR} (0 NOT, 0 XNOR, 0 dead gates, f(0)=0) Boolean circuits for NIST PQC Round-3 signature candidates QR-UOV (0-AND F_7 inversion, 10-AND AD=2 F_31 inversion, 44-AND AD=3 F_127 inversion, complete Mersenne prime-field arithmetic, and all five official quotient-ring multipliers) and MQOM v2.1/v3 (explicit native-basis AD=1 netlists: 60-AND GF(2^16), 18-AND GF(16)xGF(256), 36-AND GF(16)xGF(2^16), 48-AND GF(256)xGF(2^16), and batched shared-U/shared-W kernels).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.20.0",
+  "keywords": [
+    "post-quantum cryptography",
+    "MQOM",
+    "QR-UOV",
+    "NIST PQC Round 3",
+    "Boolean circuits",
+    "multiplicative complexity",
+    "Boolean masking",
+    "finite fields",
+    "quotient rings"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/pqc-r3-mqom-qruov-masked-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-14T07:02:34Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "No published gate-level {AND,XOR} netlists turned up for QR-UOV Mersenne-prime inversion/add/sub/mul or for the quotient-ring multipliers. The masking papers (Norga et al. CT-RSA 2025 / ePrint 2024/1777; Kundu et al. ePrint 2024/1875; Coron–Gérard–Zhang TCHES 2026 / ePrint 2026/048) work only at the algebraic-gadget level, and the README cites all three. For MQOM, the strongest prior results are bilinear-rank bounds that this release ties and says it ties: μ2(4)=9; μ2(8)≤24 (Barbulescu et al., ePrint 2012/110); μ2(16)≤3·μ4(8)=60 (Ballet–Bonnecaze–Pacifico, arXiv 2007.16082; Ballet et al. survey). The MQOM masking papers (ePrint 2026/138, 2026/769) contain no explicit native-basis netlists for GF(2^16) or for mixed-field multiplication with fewer ANDs. Searches found no source giving a tensor-rank bound below 60 for μ2(16).",
+  "sources_checked": [
+    "https://eprint.iacr.org/2026/138 (Sarde–Debande–Goubin, Masking Gadgets for MQOM)",
+    "https://eprint.iacr.org/2026/769 (Hung–Chen–Chen–Yang, High-Order Masking for MQOM v2.1)",
+    "https://eprint.iacr.org/2024/1777 / https://arxiv.org/abs/2411.00067 (Norga et al., Masking Gaussian Elimination incl. QR-UOV)",
+    "https://eprint.iacr.org/2026/048 (Coron–Gérard–Zhang, masked linear solving for UOV, TCHES 2026)",
+    "https://arxiv.org/abs/2007.16082 and https://www.wcc2022.uni-rostock.de/storages/uni-rostock/Tagungen/WCC2022/Papers/WCC_2022_paper_65.pdf (Ballet–Bonnecaze–Pacifico, Chudnovsky-type on the projective line)",
+    "https://arxiv.org/pdf/1003.1864 and https://arxiv.org/html/1107.1184 (Ballet et al., tensor rank in extensions of F_2)",
+    "https://aperta.ulakbim.gov.tr/records/25333 (Cenk–Özbudak, On multiplication in finite fields, J. Complexity 2010)",
+    "https://arxiv.org/pdf/2611.28687 (QUISA QR-UOV coprocessor)",
+    "https://csrc.nist.gov/Projects/Circuit-Complexity (NIST circuit complexity / usnistgov/Circuits)",
+    "https://eprint.iacr.org/2012/110 (Barbulescu–Detrey–Estibals–Zimmermann)"
+  ]
+}

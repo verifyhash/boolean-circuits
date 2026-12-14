@@ -1,0 +1,37 @@
+# Circuit: qruov_gf31_add_a13_ad9_g32_gd19
+# Description: QR-UOV F_31 modular addition (min_and)
+# Metrics: IN=10 OUT=5 GATES=32 AND=13 XOR=19 XNOR=0 NOT=0 GD=19 AD=9
+IN 10
+OUT 37 38 39 40 41
+10 = AND 0 5
+11 = AND 1 6
+12 = AND 2 7
+13 = AND 3 8
+14 = AND 4 9
+15 = XOR 0 5
+16 = XOR 1 6
+17 = XOR 2 7
+18 = XOR 3 8
+19 = XOR 4 9
+20 = XOR 10 15
+21 = AND 16 20
+22 = XOR 11 21
+23 = AND 17 22
+24 = XOR 12 23
+25 = AND 18 24
+26 = XOR 13 25
+27 = AND 19 26
+28 = XOR 14 27
+29 = AND 15 28
+30 = XOR 10 29
+31 = AND 16 30
+32 = XOR 11 31
+33 = AND 17 32
+34 = XOR 12 33
+35 = AND 18 34
+36 = XOR 13 35
+37 = XOR 15 28
+38 = XOR 16 30
+39 = XOR 17 32
+40 = XOR 18 34
+41 = XOR 19 36

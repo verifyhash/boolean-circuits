@@ -1,0 +1,40 @@
+# Circuit: mqom_gf16_mul_a9_ad1_g35_gd6
+# Description: MQOM GF(16) = F_2[rho]/(rho^4+rho+1) multiplication
+# Metrics: IN=8 OUT=4 GATES=35 AND=9 XOR=26 XNOR=0 NOT=0 GD=6 AD=1
+IN 8
+OUT 34 37 39 42
+8 = XOR 2 3
+9 = XOR 0 1
+10 = XOR 1 8
+11 = XOR 1 2
+12 = XOR 0 8
+13 = XOR 8 9
+14 = XOR 3 9
+15 = XOR 6 7
+16 = XOR 4 5
+17 = XOR 5 15
+18 = XOR 5 6
+19 = XOR 4 15
+20 = XOR 15 16
+21 = XOR 7 16
+22 = AND 10 17
+23 = AND 3 7
+24 = AND 11 18
+25 = AND 0 4
+26 = AND 8 15
+27 = AND 12 19
+28 = AND 13 20
+29 = AND 2 6
+30 = AND 14 21
+31 = XOR 24 26
+32 = XOR 23 28
+33 = XOR 22 25
+34 = XOR 31 33
+35 = XOR 27 29
+36 = XOR 31 32
+37 = XOR 35 36
+38 = XOR 24 30
+39 = XOR 32 38
+40 = XOR 25 27
+41 = XOR 28 30
+42 = XOR 40 41

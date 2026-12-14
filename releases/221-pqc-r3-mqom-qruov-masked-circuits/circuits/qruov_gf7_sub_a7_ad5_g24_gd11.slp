@@ -1,0 +1,29 @@
+# Circuit: qruov_gf7_sub_a7_ad5_g24_gd11
+# Description: QR-UOV F_7 modular subtraction (min_and)
+# Metrics: IN=6 OUT=3 GATES=24 AND=7 XOR=17 XNOR=0 NOT=0 GD=11 AD=5
+IN 6
+OUT 27 28 29
+6 = XOR 0 3
+7 = XOR 1 4
+8 = XOR 2 5
+9 = AND 0 3
+10 = XOR 3 9
+11 = AND 1 4
+12 = XOR 4 11
+13 = AND 2 5
+14 = XOR 5 13
+15 = XOR 10 12
+16 = AND 7 10
+17 = XOR 15 16
+18 = XOR 14 17
+19 = AND 8 17
+20 = XOR 18 19
+21 = XOR 10 20
+22 = AND 6 20
+23 = XOR 21 22
+24 = XOR 12 23
+25 = AND 7 23
+26 = XOR 24 25
+27 = XOR 6 20
+28 = XOR 7 23
+29 = XOR 8 26

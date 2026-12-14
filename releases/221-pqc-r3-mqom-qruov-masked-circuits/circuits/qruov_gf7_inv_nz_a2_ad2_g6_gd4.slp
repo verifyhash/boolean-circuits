@@ -1,0 +1,11 @@
+# Circuit: qruov_gf7_inv_nz_a2_ad2_g6_gd4
+# Description: QR-UOV F_7 joint Gaussian-elimination pivot (a^-1 mod 7, [a!=0]) [0 ANDs for inv!]
+# Metrics: IN=3 OUT=4 GATES=6 AND=2 XOR=4 XNOR=0 NOT=0 GD=4 AD=2
+IN 3
+OUT 0 2 1 8
+3 = XOR 0 1
+4 = AND 0 1
+5 = XOR 3 4
+6 = XOR 2 5
+7 = AND 2 5
+8 = XOR 6 7
