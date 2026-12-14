@@ -1,0 +1,38 @@
+# mlkem_compress1_a10_ad8_g31_gd23
+# Specification: ML-KEM Compress_1(x) = floor((2*x + 1664)/3329) mod 2 = [833 <= x <= 2496] for x in [0, 3328]
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 31 gates (10 AND, 21 XOR) | AND-Depth: 8 | Gate-Depth: 23
+# Inputs (12, LSB-first): x0, x1, x2, x3, x4, x5, x6, x7, x8, x9, x10, x11
+# Outputs (1, LSB-first): y0
+
+t0 = AND(x0, x1)
+t1 = XOR(t0, x0)
+t2 = XOR(t1, x1)
+t3 = AND(x2, x3)
+t4 = XOR(t3, x2)
+t5 = XOR(t4, x3)
+t6 = AND(x4, x5)
+t7 = XOR(t6, x4)
+t8 = XOR(t7, x5)
+t9 = AND(t2, t5)
+t10 = XOR(t2, t9)
+t11 = XOR(t10, t5)
+t12 = AND(t11, t8)
+t13 = XOR(t11, t12)
+t14 = XOR(t13, t8)
+t15 = AND(t14, x6)
+t16 = XOR(x11, x7)
+t17 = XOR(t15, x11)
+t18 = AND(t16, t17)
+t19 = XOR(t16, t18)
+t20 = XOR(t17, t19)
+t21 = XOR(t20, x11)
+t22 = AND(t21, x8)
+t23 = XOR(t22, x11)
+t24 = XOR(x11, x9)
+t25 = AND(t23, t24)
+t26 = XOR(t25, x11)
+t27 = AND(t26, x10)
+t28 = XOR(t27, x10)
+t29 = XOR(t26, t28)
+y0 = XOR(t29, x11)

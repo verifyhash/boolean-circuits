@@ -1,0 +1,25 @@
+# mlkem_cbd3_signed_a4_ad2_g18_gd7
+# Specification: ML-KEM CBD_3 signed two's-complement sampler: HW(a0,a1,a2) - HW(b0,b1,b2) in [-3, 3] (6-bit input -> 3-bit signed output)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 18 gates (4 AND, 14 XOR) | AND-Depth: 2 | Gate-Depth: 7
+# Inputs (6, LSB-first): a0, a1, a2, b0, b1, b2
+# Outputs (3, LSB-first): y0, y1, y2
+
+t0 = XOR(a0, a1)
+t1 = XOR(a0, a2)
+t2 = XOR(a2, t0)
+t3 = AND(t0, t1)
+t4 = XOR(a0, t3)
+t5 = XOR(b0, b1)
+t6 = XOR(b0, b2)
+t7 = XOR(b2, t5)
+t8 = AND(t5, t6)
+t9 = XOR(b0, t8)
+t10 = AND(t2, t7)
+t11 = XOR(t10, t7)
+y0 = XOR(t2, t7)
+t12 = XOR(t4, t9)
+y1 = XOR(t11, t12)
+t13 = XOR(t11, t9)
+t14 = AND(t12, t13)
+y2 = XOR(t11, t14)

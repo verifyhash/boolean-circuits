@@ -1,0 +1,19 @@
+{
+  "verified_at_utc": "2026-12-14T02:40:31Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The only directly comparable published gate-level object found is the bitsliced masked_cbd in simple-crypto/pqm4_masked (Bronchain & Cassiers, TCHES 2022, https://eprint.iacr.org/2022/158, commit cc1af2a). I fetched the source and counted: eta=2 uses 3 secfulladd (1 AND + 4 XOR each) plus 2 complements = 3 AND / 12 XOR / 2 NOT / 17 gates, AD 2, for the unsigned shifted output in [0,4]; eta=3 uses 4 secfulladd plus 3 complements = 4 AND / 16 XOR / 3 NOT / 23 gates, AD 2. This matches the README baseline rows exactly. It ties the bundle's CBD circuits on AND count and AND-depth (README says so explicitly); the bundle has fewer total gates (13 vs 17, 18 vs 23), zero NOT, and a signed output, but gate depth 7 vs 6. For Compress_1/4/5, Power2Round, HighBits and Decompose, no published explicit {AND,XOR} netlist or exact AND/AND-depth figure on canonical Boolean inputs was found; prior work (Bos et al. 2021/483, Coron et al. 2021/1615 and 2023/896, Fritzmann et al. TCHES 2022, Azouaoui et al. 2022/1406, Özeren & Yayla 2023/1340) gives masked algorithms that combine A2B conversion with rounding, not comparable gate lists.",
+  "sources_checked": [
+    "https://eprint.iacr.org/2022/158 (Bronchain & Cassiers, TCHES 2022, bitsliced A2B/B2A, masked Kyber768)",
+    "https://raw.githubusercontent.com/simple-crypto/pqm4_masked/cc1af2ad79ea139f7fe72a2d897d2a07e31640c5/crypto_kem/kyber768/m4fspeed_masked/gadgets.c (masked_cbd / secfulladd source at the pinned commit, fetched and counted)",
+    "https://eprint.iacr.org/2021/483 (Bos et al., Masking Kyber, TCHES 2021: bit-sliced binary-search Compress_1)",
+    "https://eprint.iacr.org/2019/910 (Schneider et al., Efficiently Masking Binomial Sampling at Arbitrary Orders)",
+    "https://eprint.iacr.org/2023/1340 (Özeren & Yayla, alternative masked Kyber compression)",
+    "https://eprint.iacr.org/2023/896 (Coron et al., Improved Gadgets for the High-Order Masking of Dilithium, TCHES 2023)",
+    "https://eprint.iacr.org/2024/1149 (Coron et al., masked generation of masking vector / rejection sampling in Dilithium)",
+    "https://eprint.iacr.org/2022/1406 (Azouaoui et al., Leveling Dilithium against Leakage, TCHES 2023)",
+    "https://cic.iacr.org/p/1/2/18/pdf (Inspector Gadget, IACR CiC 2024: gadget comparison incl. Kyber compression)",
+    "https://patents.google.com/patent/US12021985 (NXP, masked decomposition of polynomials)",
+    "https://csrc.nist.gov/Projects/circuit-complexity (NIST circuit complexity project / usnistgov/Circuits: no ML-KEM/ML-DSA gadget circuits surfaced)",
+    "https://eprint.iacr.org/2024/1192 (Towards ML-KEM & ML-DSA on OpenTitan)"
+  ]
+}

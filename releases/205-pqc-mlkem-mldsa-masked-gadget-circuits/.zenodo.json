@@ -1,0 +1,34 @@
+{
+  "title": "Pure-{AND, XOR} Non-Linear Coefficient Gadget Circuits for NIST FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA)",
+  "upload_type": "software",
+  "description": "18 explicit 0-NOT, 0-XNOR, 0-dead-gate pure-{AND, XOR} Boolean straight-line circuits for NIST FIPS 203 (ML-KEM CBD2/CBD3, Compress_1/4/5) and FIPS 204 (ML-DSA Power2Round, HighBits_65/87, Decompose_65/87, HighBits_44), achieving proven exact global optima on CBD2 (3 AND, AD=2), Compress_1 (10 AND and AD=4), Power2Round (21 AND and AD=5), and HighBits_65/87 (AD=5), with 100% exhaustive verification across all 3,329 ML-KEM and 8,380,417 ML-DSA canonical inputs.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.14.0",
+  "keywords": [
+    "post-quantum cryptography",
+    "NIST FIPS 203",
+    "ML-KEM",
+    "NIST FIPS 204",
+    "ML-DSA",
+    "Boolean circuits",
+    "multiplicative complexity",
+    "AND-depth",
+    "side-channel masking",
+    "MPC",
+    "FHE"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/pqc-mlkem-mldsa-masked-gadget-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

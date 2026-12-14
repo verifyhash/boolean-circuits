@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Pure-{AND, XOR} Non-Linear Coefficient Gadget Circuits for NIST FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA)"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.14.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/verifyhash/boolean-circuits"
+doi: "10.5281/zenodo.25174112"
