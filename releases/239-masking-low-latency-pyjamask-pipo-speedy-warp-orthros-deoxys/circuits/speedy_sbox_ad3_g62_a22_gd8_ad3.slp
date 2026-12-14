@@ -1,0 +1,70 @@
+# speedy_sbox_ad3_g62_a22_gd8_ad3
+# Primitive: SPEEDY 6-bit S-box (S6)
+# Profile: Min-AD & Low-AND (22 AND, AD=3, GD=8, 0 NOT)
+# Metrics: G=62 AND=22 XOR=34 XNOR=6 NOT=0 GD=8 AD=3 DEAD=0
+# Bit order: LSB-first (x0..x5 -> y0..y5)
+INPUTS 6 x0..x5
+OUTPUTS 6 y0..y5
+GATES 62
+AND t0 x0 x1
+AND t1 x0 x3
+AND t2 x1 x2
+AND t3 x1 x3
+AND t4 x2 x3
+AND t5 x2 x4
+AND t6 x2 x5
+AND t7 x3 x4
+AND t8 x3 x5
+AND t9 x4 x5
+XOR t10 t1 t3
+XOR t11 x1 x3
+XNOR t12 t3 t11
+AND t13 x3 t2
+AND t14 x5 t1
+XOR t15 x3 t4
+XOR t16 t5 t15
+XOR t17 x0 t10
+XOR t18 t16 t17
+AND t19 x5 t18
+XOR y2 t16 t19
+XOR t20 t4 t17
+XOR t21 t13 t20
+XNOR t22 x0 t11
+XOR t23 t2 t5
+XOR t24 t1 t23
+XOR t25 t22 t24
+AND t26 x5 t25
+XNOR y3 t21 t26
+XOR t27 x4 t9
+XOR t28 t14 t27
+XNOR t29 x1 x4
+XOR t30 t0 t1
+XOR t31 t9 t30
+XOR t32 t29 t31
+AND t33 x2 t32
+XOR y4 t28 t33
+XOR t34 t2 t4
+XOR t35 t13 t34
+AND t36 x4 t12
+XOR t37 t0 t36
+XNOR t38 t35 t37
+AND t39 x5 t38
+XOR y1 t37 t39
+XOR t40 x1 t10
+XOR t41 t6 t40
+AND t42 t6 t40
+XOR t43 t41 t42
+XOR t44 t1 t8
+XOR t45 t14 t44
+XOR t46 t43 t45
+AND t47 x4 t46
+XOR y0 t43 t47
+AND t48 t0 t27
+XOR t49 t9 t48
+XOR t50 x3 t7
+XOR t51 t9 t50
+AND t52 t0 t51
+XOR t53 x0 t9
+XNOR t54 t52 t53
+AND t55 x2 t54
+XOR y5 t49 t55

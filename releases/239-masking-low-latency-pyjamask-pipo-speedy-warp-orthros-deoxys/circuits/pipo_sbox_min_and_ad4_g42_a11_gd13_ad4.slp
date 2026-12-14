@@ -1,0 +1,50 @@
+# pipo_sbox_min_and_ad4_g42_a11_gd13_ad4
+# Primitive: PIPO 8-bit S-box (S8)
+# Profile: Min-AND & Low-AD (11 AND, AD=4 vs spec AD=6, GD=13, 0 NOT)
+# Metrics: G=42 AND=11 XOR=30 XNOR=1 NOT=0 GD=13 AD=4 DEAD=0
+# Bit order: LSB-first (x0..x7 -> y0..y7)
+INPUTS 8 x0..x7
+OUTPUTS 8 y0..y7
+GATES 42
+AND t0 x6 x7
+XOR t1 x5 t0
+AND t2 x3 t1
+XOR t3 x4 t2
+XOR t4 x7 t3
+XOR t5 x3 x6
+XOR t6 x3 x4
+AND t7 x4 t1
+XOR t8 t1 t7
+XOR t9 t6 t8
+XOR t10 t1 t4
+AND t11 t5 t10
+XOR t12 t3 t11
+AND t13 x0 x1
+AND t14 x1 x2
+AND t15 x0 x2
+XOR t16 x0 x2
+XNOR t17 x2 t13
+XOR t18 x1 t16
+XOR t19 t14 t18
+XOR t20 t13 t16
+XOR t21 t14 t15
+XOR t22 t20 t21
+XOR y0 t4 t22
+XOR y6 t9 t17
+XOR y5 t12 t19
+AND t23 t10 y0
+XOR t24 t5 t23
+XOR t25 y0 t24
+XOR t26 t10 y6
+XOR t27 y6 y5
+AND t28 y6 y5
+XOR t29 t24 t28
+XOR y3 t27 t29
+AND t30 y5 t24
+XOR t31 t10 t30
+XOR y4 y3 t31
+AND t32 t25 t26
+XOR t33 y5 t32
+XOR y2 t17 t25
+XOR y7 t22 t33
+XOR y1 t19 t26

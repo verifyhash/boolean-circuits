@@ -1,0 +1,36 @@
+{
+  "title": "Low-AND, Low-AND-Depth, Zero-NOT Boolean Circuits for Pyjamask-96/128, PIPO-64, SPEEDY-6-192, WARP-128, Orthros-128, and Deoxys-BC-256/384",
+  "upload_type": "software",
+  "description": "23 strictly Pareto-non-dominated zero-NOT Boolean circuits over {AND, XOR, XNOR} for 6 untouched masking-native, low-latency, and CAESAR symmetric primitive families (9 full keyed ciphers/PRF + 7 standalone S-boxes), including a self-contained verification of MC(S_Orthros)=5 (consistent with Zajac-Jokay 2014 and Bilgin et al. 2020), 3x AD reduction on Pyjamask-96 (AD=14), 33.3% AD reduction on PIPO-64/128-256 (AD=52/68), AD=36 SPEEDY-6-192, GD=246 WARP-128, and 0-AND STK Deoxys-BC-256/384.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.27.0",
+  "keywords": [
+    "boolean circuits",
+    "multiplicative complexity",
+    "AND depth",
+    "masking",
+    "low latency",
+    "Pyjamask",
+    "PIPO",
+    "SPEEDY",
+    "WARP",
+    "Orthros",
+    "Deoxys-BC",
+    "CAESAR",
+    "NIST LWC"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/masking-low-latency-pyjamask-pipo-speedy-warp-orthros-deoxys/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

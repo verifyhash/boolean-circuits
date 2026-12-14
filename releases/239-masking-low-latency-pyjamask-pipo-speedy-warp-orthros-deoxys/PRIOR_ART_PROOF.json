@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-14T13:31:01Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "For full-cipher netlists I found no published gate-level circuits for Pyjamask-96/128, PIPO-64, SPEEDY-6-192, WARP-128, Orthros-128 or Deoxys-BC-256/384 in NIST usnistgov/Circuits, Bristol MPC-Circuits, the UNB NIST-LWC collection, ePrint or the ToSC/TCHES search results. So these are first-published (greenfield). For the S-box components, the strongest prior work is: the designers' own specifications (Pyjamask S3/S4 sequential AD=3; PIPO S8 with 11 AND and AD=6 in the reference bitslice code; SPEEDY's degree-5 S-box). Bolzer–Duval–Minier, ePrint 2025/1505, give an AD=1 Pyjamask S3; the README credits this, so the release ties that S-box point rather than improving it. Bilgin et al. (ToSC 2020) and Zajac–Jokay (2014) cover 4-bit MC/AD classifications; the README cites both and claims only to match them. I found no published AD=4, 11-AND PIPO S-box circuit.",
+  "sources_checked": [
+    "https://eprint.iacr.org/2025/1505 (Bolzer–Duval–Minier, low-AND-depth S-boxes incl. Pyjamask S3 at AD=1; cited as [11])",
+    "https://doi.org/10.46586/tosc.v2020.i1.144-184 (Bilgin et al., Low AND Depth and Efficient Inverses, ToSC 2020; cited as [10])",
+    "https://www.doi.org/10.1007/978-3-030-68890-5_6 (PIPO, ICISC 2020: 11 nonlinear ops, no AD-4 circuit published)",
+    "https://tches.iacr.org/index.php/TCHES/article/download/9074/8661 (SPEEDY, TCHES 2021)",
+    "https://nigelsmart.github.io/MPC-Circuits (Bristol Fashion: no Deoxys-BC/Pyjamask/PIPO/SPEEDY/WARP/Orthros)",
+    "https://csrc.nist.gov/projects/circuit-complexity/list-of-circuits (NIST circuit complexity list; AES S-box/MixColumns building blocks attributed)",
+    "https://eprint.iacr.org/2023/1600 (COMPRESS masked S-box tool, generic)",
+    "https://eprint.iacr.org/2023/1721.pdf (SAT encodings for 4-bit S-box MC/depth, generic)",
+    "https://arxiv.org/pdf/2601.08368 (quadratic S-boxes at AND-depth 1, generic)",
+    "https://eprint.iacr.org/2023/612 (SPEEDY cryptanalysis; no gate-level netlist)"
+  ]
+}

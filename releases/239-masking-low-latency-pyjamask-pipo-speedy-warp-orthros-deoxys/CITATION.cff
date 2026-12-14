@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Low-AND, Low-AND-Depth, Zero-NOT Boolean Circuits for Pyjamask-96/128, PIPO-64, SPEEDY-6-192, WARP-128, Orthros-128, and Deoxys-BC-256/384"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.27.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/verifyhash/boolean-circuits"
+doi: "10.5281/zenodo.25194584"

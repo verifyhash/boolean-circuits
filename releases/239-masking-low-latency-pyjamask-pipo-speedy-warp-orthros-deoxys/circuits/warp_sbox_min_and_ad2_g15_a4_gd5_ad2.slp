@@ -1,0 +1,23 @@
+# warp_sbox_min_and_ad2_g15_a4_gd5_ad2
+# Primitive: WARP 4-bit S-box (Midori Sb0)
+# Profile: Min-AND & Min-AD (4 AND, AD=2, GD=5, 0 NOT)
+# Metrics: G=15 AND=4 XOR=9 XNOR=2 NOT=0 GD=5 AD=2 DEAD=0
+# Bit order: LSB-first (x0..x3 -> y0..y3)
+INPUTS 4 x0..x3
+OUTPUTS 4 y0..y3
+GATES 15
+XOR t0 x0 x2
+XOR t1 x0 x3
+XOR t2 x1 x3
+XOR t3 x2 t2
+AND t4 x0 x2
+AND t5 x3 t0
+XOR t6 t4 t5
+XOR y1 t0 t6
+AND t7 t3 t6
+XOR y0 x1 t7
+XNOR t8 t1 t4
+XOR y2 t7 t8
+XOR t9 t1 t5
+AND t10 t2 t9
+XNOR y3 x3 t10

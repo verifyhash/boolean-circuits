@@ -1,0 +1,28 @@
+# orthros_sbox_min_and_ad2_g20_a5_gd5_ad2
+# Primitive: Orthros 4-bit S-box
+# Profile: Provably optimal MC=5 AND & AD=2, GD=5, 0 NOT
+# Metrics: G=20 AND=5 XOR=14 XNOR=1 NOT=0 GD=5 AD=2 DEAD=0
+# Bit order: LSB-first (x0..x3 -> y0..y3)
+INPUTS 4 x0..x3
+OUTPUTS 4 y0..y3
+GATES 20
+XOR t0 x0 x2
+XOR t1 x1 x2
+XOR t2 x1 x3
+AND t3 x3 t0
+AND t4 x1 x2
+XOR t5 t1 t4
+XOR t6 t1 t3
+XOR t7 t3 t5
+AND t8 x0 t7
+XOR y1 t5 t8
+XOR t9 x0 t2
+XOR t10 x0 t4
+AND t11 t9 t10
+XOR t12 x0 t3
+XOR y2 t11 t12
+AND t13 t2 t6
+XNOR y0 t11 t13
+XOR t14 x3 t10
+XOR t15 t11 t14
+XOR y3 t8 t15
