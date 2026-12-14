@@ -1,0 +1,33 @@
+{
+  "title": "Masking-Friendly Pure-{AND, XOR} Boolean Circuits for MEDS, HAWK, NTRU-HPS/HRSS, and Wave",
+  "upload_type": "software",
+  "description": "57 verified masking-friendly pure-{AND, XOR} Boolean circuits (0 NOT, 0 XNOR, 0 dead gates) for MEDS (q=4093 & q=2039), HAWK-512/1024 (bit-exact 78-bit dual-coset CDT samplers, SymBreak, L2Norm, q=18433), NTRU-HPS/HRSS (centered Rq_to_S3, Mod3, S3 divstep MAC, int32_MINMAX), and Wave/Wavelet (2-AND bitsliced F_3 arithmetic, 4/8-lane dot products, 5-bit 3-trit sampler).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.32.0",
+  "keywords": [
+    "post-quantum cryptography",
+    "MEDS",
+    "HAWK",
+    "NTRU",
+    "Wave",
+    "masked Boolean circuits",
+    "multiplicative complexity",
+    "AND-depth",
+    "CDT Gaussian sampler",
+    "ternary arithmetic"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/pqc-r2-meds-hawk-ntru-wave-masked-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

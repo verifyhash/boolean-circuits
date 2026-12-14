@@ -1,0 +1,10 @@
+# wave_f3_mul_a2_ad2_g3_gd2
+# Specification: Wave/Wavelet bitsliced F_3 multiplication (a * b) mod 3 in Wavelet {00=0, 10=1, 11=2}
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 3 gates (2 AND, 1 XOR) | AND-Depth: 2 | Gate-Depth: 2
+# Inputs (4, LSB-first): al, ah, bl, bh
+# Outputs (2, LSB-first): cl, ch
+
+cl = AND(al, bl)
+t0 = XOR(ah, bh)
+ch = AND(cl, t0)

@@ -1,0 +1,14 @@
+# wave_f3_sub_a2_ad1_g7_gd4
+# Specification: Wave/Wavelet bitsliced F_3 subtraction (a - b) mod 3 in Wavelet {00=0, 10=1, 11=2}
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 7 gates (2 AND, 5 XOR) | AND-Depth: 1 | Gate-Depth: 4
+# Inputs (4, LSB-first): al, ah, bl, bh
+# Outputs (2, LSB-first): cl, ch
+
+t0 = XOR(ah, bl)
+t1 = XOR(al, bh)
+t2 = XOR(al, t0)
+t3 = XOR(bl, t1)
+ch = AND(t0, t3)
+t4 = AND(t1, t2)
+cl = XOR(ch, t4)

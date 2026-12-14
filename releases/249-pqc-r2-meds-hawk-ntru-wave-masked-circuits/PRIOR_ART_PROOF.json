@@ -1,0 +1,20 @@
+{
+  "verified_at_utc": "2026-12-14T14:56:44Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "I found no published gate-level {AND, XOR} netlist with exact AND count and AND-depth for any of these primitives: MEDS mod 4093 or mod 2039 arithmetic, HAWK's bit-exact 78-bit dual-coset sig_gauss CDT, the HAWK L2 or symbreak checks, add/sub mod 18433, NTRU centered Rq_to_S3, mod3_u8, divstep MAC or int32 minmax, or Wave F3 gadgets. The closest prior work is all non-netlist, and the README cites all of it. Boothby–Bradshaw (arXiv:0901.1413) gives 6-operation bitsliced F3 addition in the same (units, sign) encoding; the README claims only to MATCH its 2 nonlinear gates and does not claim to beat it. Coron et al. (TCHES 2023) give high-order masked NTRU gadgets, but no exact Boolean AND-count netlist for Rq_to_S3. Maskaglia (ePrint 2026/988, <5 masked ANDs per HAWK sample), masked Knuth–Yao (ePrint 2026/2287), Eid et al. (ePrint 2025/1308) and Abou Haidar et al. (ePrint 2026/1363) do distribution-level or FrodoKEM masked Gaussian sampling rather than a bit-exact HAWK CDT. The README discloses these openly as cheaper per sample, so they are a different and incomparable objective.",
+  "sources_checked": [
+    "https://eprint.iacr.org/2026/988 (Maskaglia, Abou Haidar–Espitau–Hoffmann–Tibouchi, CRYPTO 2026)",
+    "https://eprint.iacr.org/2026/2287 (Abou Haidar–Hoffmann, masked Knuth–Yao sampling)",
+    "https://eprint.iacr.org/2025/1308 (Eid et al., masked FrodoKEM CDT sampler, TCHES 2026)",
+    "https://eprint.iacr.org/2026/1363 (Slicing Bits and Cutting Costs in CDT Sampling)",
+    "https://eprint.iacr.org/2024/1248 (Guerreau–Rossi, power analysis of HAWK)",
+    "https://eprint.iacr.org/2026/2288 (Kettle, threshold HAWK)",
+    "https://tches.iacr.org/index.php/TCHES/article/view/10281 (Coron–Gérard–Trannoy–Zeitoun, High-order masking of NTRU, TCHES 2023)",
+    "https://arxiv.org/abs/0901.1413 (Boothby–Bradshaw, bitsliced F3 arithmetic, 6-op addition)",
+    "https://csrc.nist.gov/pubs/ir/8610/final (NIST IR 8610, HAWK in Round 3)",
+    "https://lattix.io/blog/nist-round-3-additional-pqc-signatures-lineage-agility/ and https://4m4.it/posts/withdrawal-of-hawk/ (secondary reports that HAWK was withdrawn on 29 July 2026)",
+    "https://eprint.iacr.org/2022/1559 (MEDS)",
+    "https://eprint.iacr.org/2024/495.pdf (Norga et al., masked Gaussian elimination for UOV; no masked MEDS)",
+    "https://github.com/usnistgov/Circuits"
+  ]
+}

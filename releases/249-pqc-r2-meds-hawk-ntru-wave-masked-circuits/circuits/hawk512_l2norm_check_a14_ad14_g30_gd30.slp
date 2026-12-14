@@ -1,0 +1,37 @@
+# hawk512_l2norm_check_a14_ad14_g30_gd30
+# Specification: HAWK-512 squared L2 norm rejection check [sn > 8317] on 16-bit unsigned sn
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 30 gates (14 AND, 16 XOR) | AND-Depth: 14 | Gate-Depth: 30
+# Inputs (15, LSB-first): sn1, sn2, sn3, sn4, sn5, sn6, sn7, sn8, sn9, sn10, sn11, sn12, sn13, sn14, sn15
+# Outputs (1, LSB-first): reject
+
+t0 = AND(sn1, sn2)
+t1 = AND(sn3, t0)
+t2 = AND(sn4, t1)
+t3 = AND(sn5, t2)
+t4 = AND(sn6, t3)
+t5 = AND(sn7, t4)
+t6 = XOR(sn7, t5)
+t7 = XOR(t4, t6)
+t8 = AND(sn8, t7)
+t9 = XOR(sn8, t8)
+t10 = XOR(t7, t9)
+t11 = AND(sn9, t10)
+t12 = XOR(sn9, t11)
+t13 = XOR(t10, t12)
+t14 = AND(sn10, t13)
+t15 = XOR(sn10, t14)
+t16 = XOR(t13, t15)
+t17 = AND(sn11, t16)
+t18 = XOR(sn11, t17)
+t19 = XOR(t16, t18)
+t20 = AND(sn12, t19)
+t21 = XOR(sn12, t20)
+t22 = XOR(t19, t21)
+t23 = AND(sn13, t22)
+t24 = AND(sn14, t23)
+t25 = XOR(sn14, t24)
+t26 = XOR(t23, t25)
+t27 = AND(sn15, t26)
+t28 = XOR(sn15, t27)
+reject = XOR(t26, t28)

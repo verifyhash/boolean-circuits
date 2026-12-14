@@ -1,0 +1,18 @@
+# wave_f3_mac_a5_ad2_g11_gd6
+# Specification: Wave/Wavelet bitsliced F_3 MAC (a * b + c) mod 3 in Wavelet {00=0, 10=1, 11=2}
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 11 gates (5 AND, 6 XOR) | AND-Depth: 2 | Gate-Depth: 6
+# Inputs (6, LSB-first): al, ah, bl, bh, cl, ch
+# Outputs (2, LSB-first): rl, rh
+
+t0 = AND(al, bl)
+t1 = AND(ah, bl)
+t2 = AND(al, bh)
+t3 = XOR(t1, t2)
+t4 = XOR(cl, t3)
+t5 = XOR(ch, t0)
+t6 = XOR(t0, t4)
+t7 = XOR(cl, t5)
+rh = AND(t4, t5)
+t8 = AND(t6, t7)
+rl = XOR(rh, t8)

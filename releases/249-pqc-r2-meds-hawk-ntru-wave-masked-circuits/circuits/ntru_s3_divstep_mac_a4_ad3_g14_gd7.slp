@@ -1,0 +1,21 @@
+# ntru_s3_divstep_mac_a4_ad3_g14_gd7
+# Specification: NTRU poly_s3_inv divstep inner update (g + sign * f) mod 3 in canonical {00,01,10}
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 14 gates (4 AND, 10 XOR) | AND-Depth: 3 | Gate-Depth: 7
+# Inputs (6, LSB-first): g0, g1, s0, s1, f0, f1
+# Outputs (2, LSB-first): r0, r1
+
+t0 = XOR(s0, s1)
+t1 = XOR(f0, f1)
+t2 = AND(t0, t1)
+t3 = XOR(s1, f1)
+t4 = AND(t2, t3)
+t5 = XOR(t2, t4)
+t6 = XOR(g0, t5)
+t7 = XOR(g1, t4)
+t8 = XOR(g1, t6)
+t9 = XOR(t4, t6)
+r0 = AND(t8, t9)
+t10 = XOR(g0, t7)
+t11 = XOR(t5, t7)
+r1 = AND(t10, t11)
