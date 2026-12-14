@@ -1,0 +1,20 @@
+{
+  "verified_at_utc": "2026-12-14T16:50:15Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "I found no published gate-level {AND,XOR(,XNOR)} netlist, and no exact AND/AND-depth figure, for any full working-mode step or round of ZUC, SNOW 3G, SOSEMANUK, Rabbit, RC6-32/20 or CAST-256. The closest work uses other models: Thunderbird (Wei et al., TCHES 2024) and Coral (ePrint 2026/1917) do TFHE/CMux evaluation; the low-T-depth quantum ZUC-128 paper (SSPMA-2024-0147) and ePrint 2025/1832 and 2025/1664 give T-depth or Toffoli resource estimates. The component prior art is correctly credited in the README: the NIST usnistgov/Circuits AES S-box cores (28A/AD4, 35A/AD3) reused for SNOW 3G S1 and ZUC S1; the 4-bit S-box optima of Stoffelen 2016 and Lin–Wang–Wu 2024 (Serpent S2 at 4A/AD2); the ETSI/SAGE ZUC S0 Feistel design; and the Cenk–Özbudak bound mu_2(8) <= 24.",
+  "sources_checked": [
+    "https://github.com/usnistgov/Circuits (source of the 28-AND/AD4 and 35-AND/AD3 AES S-box cores, credited in the README)",
+    "https://nigelsmart.github.io/MPC-Circuits/ (Bristol circuits; no ZUC/SNOW 3G/SOSEMANUK/Rabbit/RC6/CAST-256)",
+    "https://tches.iacr.org/index.php/TCHES/article/view/11687 (Thunderbird, TCHES 2024: TFHE ZUC/SNOW 3G, a different metric, cited)",
+    "https://www.sciengine.com/doi/10.1360/SSPMA-2024-0147 (low-T-depth quantum ZUC-128, cited)",
+    "https://eprint.iacr.org/2025/1832 (quantum ZUC-128 resource estimates, cited)",
+    "https://eprint.iacr.org/2025/1664 (quantum transpiled-depth synthesis of ZUC S0, cited)",
+    "https://eprint.iacr.org/2026/1917 (Coral: TFHE transciphering including ZUC, a different metric, not cited)",
+    "https://eprint.iacr.org/2016/557 (Goudarzi–Rivain multiplicative complexity / bitsliced masking, general)",
+    "https://doi.org/10.13154/tosc.v2020.i1.144-184 (low-AND-depth S-boxes for low-latency masking, general)",
+    "https://eprint.iacr.org/2016/198 and https://eprint.iacr.org/2024/565 (4-bit S-box optima, cited)",
+    "https://patents.google.com/patent/US9025766 (ZUC S1 hardware logic equations, no AND/AD gate netlist)",
+    "https://www.gsma.com/aboutus/wp-content/uploads/2014/12/snow3gspec.pdf (SNOW 3G SQ/S2 spec)",
+    "https://www.rfc-editor.org/rfc/rfc2612.html (CAST-256 spec)"
+  ]
+}

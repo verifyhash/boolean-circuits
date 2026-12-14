@@ -1,0 +1,36 @@
+{
+  "title": "3GPP Telecom (ZUC-128/256, SNOW 3G), eSTREAM (SOSEMANUK, Rabbit), and AES-Finalist (RC6-32/20, CAST-256) Zero-NOT Boolean Circuits",
+  "upload_type": "software",
+  "description": "47 machine-verified zero-NOT Boolean circuits (min-AND and min-AD Pareto frontiers) for ZUC-128/256, SNOW 3G, SOSEMANUK, Rabbit, RC6-32/20, and CAST-256, realizing the published 3-round Feistel structure of ZUC S0 (13A/AD5, 14A/AD4), cyclic Mersenne 3:2 CSA LFSR (185A / AD8), 16-AND F_4[y]-CRT cubing for SNOW 3G Dickson SQ (80A/AD4), MCM/Dadda CSA for SOSEMANUK, Karatsuba/symmetric half-squaring and unified 256-bit constant counter for Rabbit, 225-AND symmetric truncated squaring for RC6-32/20 (full 20-round 25,684A / AD426), and 154-AND AD=2 degree-4 monomial basis for CAST-256 S1..S4.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.36.0",
+  "keywords": [
+    "boolean-circuits",
+    "multiplicative-complexity",
+    "and-depth",
+    "masking",
+    "mpc",
+    "zuc",
+    "snow-3g",
+    "sosemanuk",
+    "rabbit",
+    "rc6",
+    "cast-256",
+    "3gpp",
+    "estream"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/telecom-3gpp-zuc-snow3g-estream-rc6-cast256-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
