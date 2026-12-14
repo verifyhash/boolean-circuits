@@ -1,0 +1,19 @@
+{
+  "verified_at_utc": "2026-12-14T12:02:26Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Kalyna S-boxes: Goudarzi & Rivain, CHES 2016 (ePrint 2016/557) give 61 ANDs (improved, S-box-dependent) and 77 ANDs (generic) per arbitrary 8x8 S-box, with AND depth unreported. Sovyn et al. give bitsliced Kalyna S-boxes at ~370 total gates (~520 initially) over {AND,OR,XOR,NOT}, with AND count and depth unreported. Both are honestly cited, and the README concedes both dimensions. I found no published depth-bounded (AD≤4/AD≤3) Kalyna S-box netlist, Kalyna MDS SLP, or full Kalyna netlist. ISO ciphers: the prior art is the published 28A@AD4 and 35A@AD3 F_2^8-inversion S-box circuits (usnistgov/Circuits; Volokitin ePrint 2026/3315 / Bachir). The README explicitly states a 0% AND/AD tie with that per-S-box composition baseline and claims only first-published verified full-cipher netlists.",
+  "sources_checked": [
+    "https://eprint.iacr.org/2016/557 (Goudarzi–Rivain CHES 2016, 61A/77A generic 8x8 S-box, AND depth unreported)",
+    "https://link.springer.com/chapter/10.1007/978-3-319-66787-4_8 (Goudarzi–Rivain–Vergnaud–Vivek CHES 2017)",
+    "https://arxiv.org/pdf/2607.22269 (Gewehr et al., Kalyna ASIC design space exploration)",
+    "https://core.ac.uk/download/327690888.pdf (Ukrainian bitsliced Kalyna, ~520 gates per S-box)",
+    "https://ela.kpi.ua/bitstreams/6c2a99b1-c43d-4f75-b403-45b852a97152/download (KPI S-box optimization applied to Kalyna 8-bit S-boxes; no AND-depth figures in snippet)",
+    "https://csrc.nist.gov/projects/circuit-complexity/list-of-circuits (NIST circuit list, no Kalyna/SM4/ARIA/CLEFIA/Camellia full cipher)",
+    "https://eprint.iacr.org/2026/726 (Kim et al. low-depth bitsliced S-box search; AES/Ascon only)",
+    "https://www.doi.org/10.46586/TOSC.V2020.I1.144-184 (Low AND Depth and Efficient Inverses, ToSC 2020)",
+    "https://www.nist.gov/node/1846171 (Wei–Sun–Hu–Wei–Peralta tower-field inverter for AES/Camellia/SM4)",
+    "https://eprint.iacr.org/2023/1721.pdf (SAT-based S-box circuit criteria; Kalyna not covered)",
+    "https://cs.adelaide.edu.au/~yval/pdfs/ChuengsatiansupGYZ22.pdf (Kalyna key-expansion side channel; no circuits)",
+    "https://nigelsmart.github.io/MPC-Circuits/ (Bristol Fashion; no such ciphers)"
+  ]
+}

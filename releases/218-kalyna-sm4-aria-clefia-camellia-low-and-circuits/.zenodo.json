@@ -1,0 +1,35 @@
+{
+  "title": "Low-AND and Low-Depth Zero-NOT Boolean Circuits for Kalyna (DSTU 7624:2014) and Full-Round ISO Block Ciphers (SM4-128, ARIA-128, CLEFIA-128, Camellia-128)",
+  "upload_type": "software",
+  "description": "38 machine-verified zero-NOT, zero-dead-gate straight-line Boolean circuits over {AND, XOR, XNOR}: (1) explicit depth-bounded (AD=4 and AD=3) circuits for Ukrainian standard Kalyna (all 8 forward/inverse S-boxes pi0..pi3 at 72A@AD4 and 118-126A@AD3, 471-XOR d6 8x8 MDS, and full 10-round Kalyna-128/128 at 11,772A@AD164, 13,012A@AD54, and 21,492A@AD44); and (2) verified first-published full-round netlist compositions (pre-expanded RK and full key schedule) for ISO/national block ciphers SM4-128 (3,584A@AD128; 4,480A@AD96; 7,168A full-KS), ARIA-128 (5,376A@AD48; 6,720A@AD36; 6,720A full-KS@AD52), CLEFIA-128 (3,384A@AD90 & 3,456A@AD72 enc/dec; 5,640A full-KS), and Camellia-128 (4,288A@AD76; 5,296A@AD58; 5,184A full-KS), composing affine-equivalent adaptations of published 28-AND/35-AND GF(2^8)-inversion S-box circuits (usnistgov/Circuits; E. Volokitin ePrint 2026/3315 / Joe Bachir Joe-b-20/xor-circuit-research) with zero-NOT linear layers (0% AND/AD change over the implied 28A/35A S-box composition baseline).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.23.0",
+  "keywords": [
+    "boolean-circuits",
+    "multiplicative-complexity",
+    "low-and-depth",
+    "kalyna",
+    "dstu-7624",
+    "sm4",
+    "aria",
+    "clefia",
+    "camellia",
+    "mpc",
+    "masking",
+    "symmetric-cryptography"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/kalyna-sm4-aria-clefia-camellia-low-and-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
