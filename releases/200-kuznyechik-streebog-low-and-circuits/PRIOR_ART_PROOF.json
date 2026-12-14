@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-14T01:42:41Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Strongest comparable prior result for the forward S-box pi: Fomin & Trifonov (CTCrypt 2023) as implemented by Solovyev & Fomin (CTCrypt 2025), https://github.com/ASSol82/Kuznechik-bitslice, PiCoordFuncSSE.2.1.h: 169 operations over {AND, OR, XOR, NOT} = 37 AND + 23 OR + 104 XOR + 5 NOT, i.e. 60 nonlinear gates (confirmed by a hand count of the fetched file). Next: Puente, Leal, de la Cruz Jiménez, Mat. Vopr. Kriptogr. 15(1), 2024, DOI 10.4213/mvk464: 176 operations. No published gate-level circuit with an AND-only count or AND-depth was found for pi, for pi^-1, or for full Kuznyechik-128.",
+  "sources_checked": [
+    "https://github.com/ASSol82/Kuznechik-bitslice (Solovyev & Fomin, CTCrypt 2025; PiCoordFuncSSE.2.1.h fetched from https://raw.githubusercontent.com/ASSol82/Kuznechik-bitslice/main/PiCoordFuncSSE.2.1.h and hand-counted: 37 AND + 23 OR + 104 XOR + 5 NOT = 169 ops; no inverse S-box in that file)",
+    "https://www.mathnet.ru/eng/mvk464 (Puente, Leal, de la Cruz Jiménez, Mat. Vopr. Kriptogr. 15(1):97-125, 2024: abstract states 176 binary logical operations vs 227 previously; no AND/OR breakdown in the abstract)",
+    "https://mathnet.ru/eng/mvk364 and https://www.hse.ru/data/2023/03/21/2037098710/6.pdf and https://eurasia.hse.ru/data/2020/09/17/1581687302/bit_sliced_kuznechik.pdf (Avraamova, Fomin, Serov, Smirnov, Shokov: 226-operation bit-sliced Kuznyechik S-box; search-result level only)",
+    "https://eprint.iacr.org/2016/071 (Biryukov, Perrin, Udovenko, EUROCRYPT 2016: TU-decomposition; no AND/XOR straight-line gate tally)",
+    "https://eprint.iacr.org/2023/1721.pdf (SAT-based S-box circuit optimisation; search summary names PRIMATEs and RECT-A, no Kuznyechik result found)",
+    "https://eprint.iacr.org/2024/1996 (TCHES 2025 AND-count-preserving S-box optimisation: AES, SNOW3G, Saturnin; not Kuznyechik)",
+    "https://eprint.iacr.org/2026/726 (low-depth S-box circuits: AES, Ascon, Dillon APN; not Kuznyechik)",
+    "https://csrc.nist.gov/Projects/circuit-complexity (NIST circuit complexity project; no Kuznyechik/Streebog S-box circuit surfaced)",
+    "https://www.osti.gov/biblio/22917769 (Grover key-search complexity estimate for GOST R 34.12-2015 ciphers; record surfaced in search but contents not retrieved)",
+    "https://arxiv.org/pdf/2507.02181 (Kuznyechik cryptanalysis; background only, no circuit costs)"
+  ]
+}

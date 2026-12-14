@@ -1,0 +1,34 @@
+{
+  "title": "Low-AND and Low-Depth Zero-NOT Boolean Circuits for Kuznyechik / Streebog S-box (Pi, Pi^-1) and Kuznyechik-128",
+  "upload_type": "software",
+  "description": "Machine-verified zero-NOT {AND, XOR, XNOR} straight-line Boolean circuits for the GOST R 34.12-2015 / GOST R 34.11-2012 / RFC 7801 Kuznyechik and Streebog 8-bit S-box Pi (45-52 AND, AD 11-7, 187-193 total gates vs 60 nonlinear / 169 total ops in Fomin-Trifonov 2023 / Solovyev-Fomin 2025 and 78 nonlinear / 176 total ops in Puente et al. 2024), inverse S-box Pi^-1 (39 AND at AD 5 and 40 AND at AD 4, 157 total gates), and full 10-round Kuznyechik-128 encryption and decryption (6480/7488 AND enc, 5616/5760 AND dec, AD down to 36).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.10.0",
+  "keywords": [
+    "Kuznyechik",
+    "Streebog",
+    "GOST R 34.12-2015",
+    "RFC 7801",
+    "S-box",
+    "Boolean circuit",
+    "multiplicative complexity",
+    "AND-depth",
+    "MPC",
+    "FHE",
+    "masking"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/kuznyechik-streebog-low-and-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
