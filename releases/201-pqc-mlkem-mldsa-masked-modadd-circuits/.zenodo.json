@@ -1,0 +1,33 @@
+{
+  "title": "Pure-{AND, XOR} Masked Modular Addition Circuits for NIST FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA)",
+  "upload_type": "software",
+  "description": "Ten explicit 0-NOT, 0-XNOR, 0-dead-gate pure-{AND, XOR} Boolean circuits for modular addition in NIST FIPS 203 ML-KEM (q=3329) and FIPS 204 ML-DSA (q=8380417), achieving 27 AND (-20.6%) and AD=6 (3.83x shallower) for ML-KEM vs TCHES 2022, and 55 AND (-17.9%) and AD=7 (6.43x shallower) for ML-DSA vs TCHES 2023.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.12.0",
+  "keywords": [
+    "post-quantum cryptography",
+    "ML-KEM",
+    "ML-DSA",
+    "FIPS 203",
+    "FIPS 204",
+    "masked Boolean circuits",
+    "SecAddModp",
+    "multiplicative complexity",
+    "AND-depth",
+    "side-channel masking"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/pqc-mlkem-mldsa-masked-modadd-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-14T02:08:35Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Strongest directly comparable prior result for canonical-input/canonical-output (a+b) mod q as an explicit Boolean circuit: the three-adder secadd_modp in simple-crypto/pqm4_masked (Bronchain & Cassiers, TCHES 2022(4) for q=3329; Azouaoui et al., TCHES 2023(4) for q=8380417), costing 3k-2 AND. My own gate-for-gate transcription of the upstream C source reproduces the README baseline exactly: q=3329: 34 AND, 94 XOR, 19 NOT, 147 total, AND-depth 23, gate-depth 52; q=8380417: 67 AND, 189 XOR, 27 NOT, 283 total, AND-depth 45, gate-depth 110. The 2k-1 AND two-adder construction (Fritzmann et al. TCHES 2022(1); Norga et al. X2X, ePrint 2024/114) computes a different function (one operand pre-offset in a shifted representation), is not directly comparable, and is disclosed in the README scope note. No published netlist or exact gate metric below 34 / 67 AND, or below AND-depth 23 / 45, was found for the canonical function.",
+  "sources_checked": [
+    "https://github.com/simple-crypto/pqm4_masked (raw crypto_kem/kyber768/m4fspeed_masked/gadgets.c and crypto_sign/dilithium3/m4f_masked/gadgets.c downloaded; secadd / secadd_constant / secadd_constant_bmsk / secadd_modp read and transcribed gate-for-gate)",
+    "https://tches.iacr.org/index.php/TCHES/article/view/9831 (Bronchain & Cassiers, TCHES 2022(4), Bitslicing Arithmetic/Boolean Masking Conversions)",
+    "https://eprint.iacr.org/2024/114 (Norga et al., X2X — improved secure addition for prime moduli, pre-offset 2-adder form)",
+    "https://cic.iacr.org/p/1/2/9 (Assael & Elbaz-Vincent, CiC 1(2) 2024, Provably Secure and Area-Efficient Modular Addition over Boolean Shares)",
+    "https://cic.iacr.org/p/1/3/46 (Efficient Boolean-to-Arithmetic Mask Conversion in Hardware, CiC 2024)",
+    "https://eprint.iacr.org/2023/896 (A2B conversion for arbitrary modulus)",
+    "https://eprint.iacr.org/2018/693 (Boolean-masked modular addition in software, TCHES 2018)",
+    "https://eprint.iacr.org/2024/377",
+    "https://arxiv.org/abs/2311.04581 (KiD: unmasked Kyber/Dilithium hardware modular adder, no gate-level AND/XOR metric)",
+    "Web searches for public netlists / Bristol-format circuits of addition mod 3329 or mod 8380417 (GitHub, usnistgov/Circuits-style repos, MPC/FHE circuit collections): no hits"
+  ]
+}
