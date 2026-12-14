@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Zero-NOT Low-AND & Low-Depth Boolean Circuits for NIST LWC Primitives (ACE-320, CHAM-64/128, CHAM-128/128, DryGASCON-320, sLiSCP-light-192/256, Shadow-512, TweGIFT-64, WAGE-259)"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.25.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/verifyhash/boolean-circuits"
+doi: "10.5281/zenodo.25192518"

@@ -1,0 +1,19 @@
+# gift64_inv_sbox_low_and_a4_ad3_g12_gd6
+# Specification: GIFT-64 4-bit inverse S-box (4 AND, AD=3, 0 NOT; exhaustive 16/16)
+# Basis: {AND, XOR, XNOR} (0 NOT, 0 dead gates)
+# Metrics: 12 gates (4 AND, 5 XOR, 3 XNOR, 0 NOT) | AND-Depth: 3 | Gate-Depth: 6
+# Inputs (4): x0, x1, x2, x3
+# Outputs (4): y0, y1, y2, y3
+
+t0 = AND(x1, x3)
+t1 = XNOR(x0, x1)
+t2 = XOR(x0, x2)
+y3 = XNOR(t0, t2)
+t3 = AND(x0, x3)
+t4 = XOR(x1, x2)
+t5 = XOR(x0, t4)
+y2 = XNOR(t3, t5)
+t6 = AND(t1, y3)
+y0 = XOR(x3, t6)
+t7 = AND(y2, y0)
+y1 = XOR(t1, t7)

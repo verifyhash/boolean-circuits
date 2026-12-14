@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-14T12:46:48Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The only directly comparable published gate-level netlists are K. Mandal's CBMC-GC Bristol circuits (https://www.cs.unb.ca/~kmandal/nistlwc/lwc_circuit.html). I re-fetched the CHAM-64/128 and WAGE headers live: 12,244 and 105,739 gates, matching README. Every artifact row strictly improves on its Mandal baseline in at least one headline dimension at equal or better AND/AD. Example: CHAM-64/128 low-AND has 1,200 AND vs 4,960. The permutations keep AND and AD the same while cutting total gates, GD and all INV gates. I found no other published gate list or formula-level circuit for these 8 primitives in the usnistgov/Circuits project, Nigel Smart's MPC-Circuits, ePrint, ToSC/TCHES or GitHub searches. For the standalone GIFT S-box rows, the closest prior work is Bilgin et al., ToSC 2020 (doi 10.46586/tosc.v2020.i1.144-184). Its full text could not be read here.",
+  "sources_checked": [
+    "https://www.cs.unb.ca/~kmandal/nistlwc/lwc_circuit.html (Mandal UNB CBMC-GC NIST LWC Bristol circuits; page lists ACE, CHAM-ENC-64-128/128-128, GASCON r7/r11, TweGIFT-64 enc/inv, sLiSCP-LIGHT-192/256/256r9, SHADOW-512, WAGE; no gate counts on page)",
+    "https://www.cs.unb.ca/~kmandal/nistlwc/circuits/cham64_128_enc_circ.txt (header '12244 12436', '64 128 64': matches README baseline 12,244 gates)",
+    "https://www.cs.unb.ca/~kmandal/nistlwc/circuits/wage_perm_circ.txt (header '105739 106035', '296 0 296': matches README baseline 105,739 gates and in=[296,0])",
+    "https://www.doi.org/10.46586/TOSC.V2020.I1.144-184 (Bilgin, De Meyer, Duval, Levi, Standaert, Low AND Depth and Efficient Inverses, ToSC 2020; full text bot-blocked, so I ran my own exhaustive check of the GIFT 4-AND/AD=2 question)",
+    "https://eprint.iacr.org/2023/1426.pdf (Arithmetic circuit S-boxes for SKINNY/PHOTON in MPC; not directly comparable)",
+    "https://nigelsmart.github.io/MPC-Circuits/ (Bristol Fashion MPC circuits; none of the 8 families)",
+    "https://csrc.nist.gov/Projects/Circuit-Complexity (NIST circuit complexity project / usnistgov Circuits; none of the 8 families)",
+    "https://tches.iacr.org/index.php/ToSC/article/download/8620/11367/12878 (WAGE slides: WGP(x)=WGP7(x^13), no AND-count circuit)",
+    "https://arxiv.org/pdf/1909.12338 (Hardware design of ACE and WAGE: WGP as LUT/synthesized gates, no AND-count netlist)"
+  ]
+}

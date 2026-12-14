@@ -1,0 +1,37 @@
+{
+  "title": "Zero-NOT Low-AND & Low-Depth Boolean Circuits for NIST LWC Primitives (ACE-320, CHAM-64/128, CHAM-128/128, DryGASCON-320, sLiSCP-light-192/256, Shadow-512, TweGIFT-64, WAGE-259)",
+  "upload_type": "software",
+  "description": "24 verified zero-NOT {AND, XOR, XNOR} Boolean circuits (0 NOT, 0 dead gates) beating all 12 corresponding live Mandal UNB CBMC-GC NIST LWC baselines across ACE-320, CHAM-64/128, CHAM-128/128, DryGASCON GASCON-320 (r=7, r=11), sLiSCP-light-192/256 (r=18, r=9), Shadow-512, TweGIFT-64 enc/dec, and WAGE-259, plus 6 exhaustively verified standalone S-boxes.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.25.0",
+  "keywords": [
+    "NIST LWC",
+    "Boolean circuits",
+    "multiplicative complexity",
+    "zero-NOT circuits",
+    "ACE-320",
+    "CHAM",
+    "DryGASCON",
+    "sLiSCP-light",
+    "Shadow-512",
+    "TweGIFT-64",
+    "WAGE-259",
+    "MPC",
+    "FHE",
+    "ZK"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/nist-lwc-ace-cham-gascon-sliscp-shadow-twegift-wage-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
