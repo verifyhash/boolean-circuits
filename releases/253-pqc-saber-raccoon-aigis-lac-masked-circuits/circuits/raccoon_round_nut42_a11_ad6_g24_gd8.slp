@@ -1,0 +1,31 @@
+# raccoon_round_nut42_a11_ad6_g24_gd8
+# Specification: Raccoon polyr_round (nu_t=42, q_t=125): ((a + 2^41) >> 42) mod 125 on active slice a41..a48
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 24 gates (11 AND, 13 XOR) | AND-Depth: 6 | Gate-Depth: 8
+# Inputs (8, LSB-first): a41, a42, a43, a44, a45, a46, a47, a48
+# Outputs (7, LSB-first): c0, c1, c2, c3, c4, c5, c6
+
+t0 = XOR(a41, a42)
+t1 = AND(a41, a42)
+c1 = XOR(a43, t1)
+t2 = AND(a43, t1)
+t3 = XOR(a44, t2)
+t4 = AND(a44, t2)
+t5 = XOR(a45, t4)
+t6 = AND(a45, t4)
+t7 = XOR(a46, t6)
+t8 = AND(a46, t6)
+t9 = XOR(a47, t8)
+t10 = AND(a47, t8)
+t11 = XOR(a48, t10)
+t12 = AND(a44, t0)
+t13 = AND(a45, a46)
+t14 = AND(a47, a48)
+t15 = AND(t12, t13)
+t16 = AND(t14, t15)
+c0 = XOR(t0, t16)
+c2 = XOR(t16, t3)
+c3 = XOR(t16, t5)
+c4 = XOR(t16, t7)
+c5 = XOR(t9, t16)
+c6 = XOR(t11, t16)

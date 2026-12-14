@@ -1,0 +1,23 @@
+# saber_enc_modswitch_t6_a9_ad3_g16_gd5
+# Specification: FireSaber (p=2^10->T=2^6): ((v - (m<<9) + h1) >> 4) mod 2^6 on active slice v2..v9, m
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 16 gates (9 AND, 7 XOR) | AND-Depth: 3 | Gate-Depth: 5
+# Inputs (9, LSB-first): v2, v3, v4, v5, v6, v7, v8, v9, m
+# Outputs (6, LSB-first): c0, c1, c2, c3, c4, c5
+
+t0 = AND(v2, v3)
+t1 = AND(v4, v5)
+t2 = AND(v6, v7)
+t3 = AND(t0, v4)
+t4 = AND(t0, t1)
+t5 = AND(t2, v8)
+t6 = AND(t4, v6)
+t7 = AND(t2, t4)
+t8 = AND(t4, t5)
+c0 = XOR(t0, v4)
+c1 = XOR(t3, v5)
+c2 = XOR(t4, v6)
+c3 = XOR(t6, v7)
+c4 = XOR(t7, v8)
+t9 = XOR(t8, v9)
+c5 = XOR(t9, m)

@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-14T15:08:38Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "I found no published gate-level {AND,XOR} netlist or exact AND count/AND-depth for any of the bundled gadgets: Raccoon q1/q2 add/sub/mul mod, polyr_round, infinity-norm checks, Aigis-Enc mod-7681 arithmetic, compress and CBD16, Aigis-Sig power2round/HighBits, LAC mod-251 arithmetic and D2 decode, or GF(2^9)/(x^9+x^4+1) inversion. The closest prior work is algorithmic or gadget-level masking without explicit netlists or exact unmasked AND metrics: Bronchain & Cassiers, TCHES 2022(4) / ePrint 2022/158 (bitsliced Saber conversions); Van Beirendonck et al., ePrint 2020/733; Kundu et al., ePrint 2022/391; Coron et al., ePrint 2021/1615; and the masked prime-modulus SecADD work (ePrint 2024/114; CiC 1(2) paper 9). The only matched prior metrics are the GF(2^8) and GF(2^9) bilinear multipliers (24 and 30 AND), which tie Cenk & Özbudak's bounds μ2(8) ≤ 24 and μ2(9) ≤ 30 (J. Complexity 26(2), 2010). The README explicitly presents these as realizations that match those bounds and attributes them. For comparison, a direct Itoh–Tsujii translation of GF(2^9) inversion (3 multiplications × 30 AND = 90 AND, AND-depth 3) is beaten by the bundled 81-AND/AD=3 and 54-AND/AD=4 circuits.",
+  "sources_checked": [
+    "https://eprint.iacr.org/2024/1291 (Raccoon: A Masking-Friendly Signature Scheme)",
+    "https://eprint.iacr.org/2025/278 (random-probing secure Raccoon gadgets)",
+    "https://eprint.iacr.org/2026/2540 (memory-constrained high-order masked Raccoon)",
+    "https://cic.iacr.org/p/1/2/9/pdf (Assael & Elbaz-Vincent, masked modular addition over Boolean shares)",
+    "https://eprint.iacr.org/2024/114.pdf (improved secure addition modulo prime)",
+    "https://eprint.iacr.org/2022/158 (Bronchain & Cassiers, bitsliced A2B/B2A for Kyber/Saber, TCHES 2022(4))",
+    "https://arxiv.org/pdf/2311.08040 (masking-friendly designs for PQC / Scabbard, masked CBD samplers)",
+    "https://csrc.nist.gov/projects/circuit-complexity/list-of-circuits (NIST circuit complexity list)",
+    "https://www.cs.yale.edu/homes/peralta/CircuitStuff/CMT.html (Boyar–Peralta circuit minimization library: GF(2^4)/GF(2^8)/GF(2^16) inversion, no GF(2^9))",
+    "https://arxiv.org/pdf/1003.1864 and https://arxiv.org/pdf/2603.07280 (bilinear/tensor rank of multiplication over F_2 extensions)"
+  ]
+}

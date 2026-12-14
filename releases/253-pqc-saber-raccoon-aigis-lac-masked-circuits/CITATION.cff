@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Masking-Friendly Pure-{AND, XOR} Boolean Circuits for Saber, Raccoon, Aigis-Enc/Aigis-Sig, and LAC"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.34.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/verifyhash/boolean-circuits"
+doi: "10.5281/zenodo.25199263"

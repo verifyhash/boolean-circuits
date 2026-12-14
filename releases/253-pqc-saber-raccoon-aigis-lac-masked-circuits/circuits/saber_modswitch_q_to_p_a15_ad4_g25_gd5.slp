@@ -1,0 +1,32 @@
+# saber_modswitch_q_to_p_a15_ad4_g25_gd5
+# Specification: Saber (all levels, q=2^13->p=2^10): ((x + h1) >> 3) mod 2^10 on active slice x2..x12 (x0,x1 dead)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 25 gates (15 AND, 10 XOR) | AND-Depth: 4 | Gate-Depth: 5
+# Inputs (11, LSB-first): x2, x3, x4, x5, x6, x7, x8, x9, x10, x11, x12
+# Outputs (10, LSB-first): c0, c1, c2, c3, c4, c5, c6, c7, c8, c9
+
+t0 = AND(x2, x3)
+t1 = AND(x4, x5)
+t2 = AND(x6, x7)
+t3 = AND(x8, x9)
+t4 = AND(x10, x11)
+t5 = AND(t0, x4)
+t6 = AND(t0, t1)
+t7 = AND(t2, x8)
+t8 = AND(t2, t3)
+t9 = AND(t6, x6)
+t10 = AND(t2, t6)
+t11 = AND(t6, t7)
+t12 = AND(t6, t8)
+t13 = AND(t12, x10)
+t14 = AND(t12, t4)
+c0 = XOR(x2, x3)
+c1 = XOR(t0, x4)
+c2 = XOR(t5, x5)
+c3 = XOR(t6, x6)
+c4 = XOR(t9, x7)
+c5 = XOR(t10, x8)
+c6 = XOR(t11, x9)
+c7 = XOR(t12, x10)
+c8 = XOR(t13, x11)
+c9 = XOR(t14, x12)

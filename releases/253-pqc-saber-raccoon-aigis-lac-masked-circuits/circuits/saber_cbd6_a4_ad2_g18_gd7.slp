@@ -1,0 +1,25 @@
+# saber_cbd6_a4_ad2_g18_gd7
+# Specification: FireSaber (mu=6): signed CBD_6(a0..a2, b0..b2) in [-3, 3] (3-bit two's complement)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 18 gates (4 AND, 14 XOR) | AND-Depth: 2 | Gate-Depth: 7
+# Inputs (6, LSB-first): a0, a1, a2, b0, b1, b2
+# Outputs (3, LSB-first): r0, r1, r2
+
+t0 = XOR(a0, a1)
+t1 = XOR(a1, b0)
+t2 = XOR(b0, t0)
+t3 = AND(t0, t1)
+t4 = XOR(a0, t3)
+t5 = XOR(b1, b2)
+t6 = XOR(a2, b2)
+t7 = XOR(a2, t5)
+t8 = AND(t5, t6)
+t9 = XOR(b1, t8)
+r0 = XOR(t2, t7)
+t10 = AND(t2, t7)
+t11 = XOR(t10, t2)
+t12 = XOR(t11, t9)
+t13 = XOR(t11, t4)
+r1 = XOR(t12, t4)
+t14 = AND(t12, t13)
+r2 = XOR(t14, t9)

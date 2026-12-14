@@ -1,0 +1,20 @@
+# saber_enc_modswitch_t4_a8_ad3_g13_gd5
+# Specification: Saber (p=2^10->T=2^4): ((v - (m<<9) + h1) >> 6) mod 2^4 on active slice v2..v9, m
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 13 gates (8 AND, 5 XOR) | AND-Depth: 3 | Gate-Depth: 5
+# Inputs (9, LSB-first): v2, v3, v4, v5, v6, v7, v8, v9, m
+# Outputs (4, LSB-first): c0, c1, c2, c3
+
+t0 = AND(v2, v3)
+t1 = AND(v4, v5)
+t2 = AND(v6, v7)
+t3 = AND(t0, t1)
+t4 = AND(t2, v8)
+t5 = AND(t3, v6)
+t6 = AND(t2, t3)
+t7 = AND(t3, t4)
+c0 = XOR(t3, v6)
+c1 = XOR(t5, v7)
+c2 = XOR(t6, v8)
+t8 = XOR(t7, v9)
+c3 = XOR(t8, m)

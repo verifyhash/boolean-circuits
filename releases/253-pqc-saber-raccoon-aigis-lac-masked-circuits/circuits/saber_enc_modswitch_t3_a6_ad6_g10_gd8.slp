@@ -1,0 +1,17 @@
+# saber_enc_modswitch_t3_a6_ad6_g10_gd8
+# Specification: LightSaber (p=2^10->T=2^3): ((v - (m<<9) + h1) >> 7) mod 2^3 on active slice v2..v9, m
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 10 gates (6 AND, 4 XOR) | AND-Depth: 6 | Gate-Depth: 8
+# Inputs (9, LSB-first): v2, v3, v4, v5, v6, v7, v8, v9, m
+# Outputs (3, LSB-first): c0, c1, c2
+
+t0 = AND(v2, v3)
+t1 = AND(t0, v4)
+t2 = AND(t1, v5)
+t3 = AND(t2, v6)
+t4 = AND(t3, v7)
+t5 = AND(t4, v8)
+c0 = XOR(t3, v7)
+c1 = XOR(t4, v8)
+t6 = XOR(t5, v9)
+c2 = XOR(t6, m)
