@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.13.0` | `2026-12-14T02:25:45Z` | **Low-AND, Low-Depth, 0-NOT Boolean Circuits for Serpent-128/192/256 and All 16 Forward/Inverse S-Boxes** | [`10.5281/zenodo.25173864`](https://doi.org/10.5281/zenodo.25173864) | [`releases/204-serpent-128-192-256-low-and-circuits/`](releases/204-serpent-128-192-256-low-and-circuits/) |
 | `v1.12.0` | `2026-12-14T02:08:35Z` | **Pure-{AND, XOR} Masked Modular Addition Circuits for NIST FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA)** | [`10.5281/zenodo.25173439`](https://doi.org/10.5281/zenodo.25173439) | [`releases/201-pqc-mlkem-mldsa-masked-modadd-circuits/`](releases/201-pqc-mlkem-mldsa-masked-modadd-circuits/) |
 | `v1.11.0` | `2026-12-14T01:57:50Z` | **Low-AND and Low-Depth Zero-NOT Boolean Circuits for NIST PQC Round-2 CROSS Arithmetic and Restriction-Lift Exponentiation** | [`10.5281/zenodo.25173242`](https://doi.org/10.5281/zenodo.25173242) | [`releases/202-cross-pqc-masked-arithmetic-circuits/`](releases/202-cross-pqc-masked-arithmetic-circuits/) |
 | `v1.10.0` | `2026-12-14T01:42:41Z` | **Low-AND and Low-Depth Zero-NOT Boolean Circuits for Kuznyechik / Streebog S-box (Pi, Pi^-1) and Kuznyechik-128** | [`10.5281/zenodo.25172914`](https://doi.org/10.5281/zenodo.25172914) | [`releases/200-kuznyechik-streebog-low-and-circuits/`](releases/200-kuznyechik-streebog-low-and-circuits/) |

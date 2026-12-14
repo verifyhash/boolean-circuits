@@ -1,0 +1,33 @@
+# VerifyHash Boolean Circuit (serpent_s5_inv_min_and)
+# Specification: Serpent 4-bit S-box S5_inv (Anderson-Biham-Knudsen / NESSIE)
+# Structure: 4-bit bijection S5_inv (4 AND, AND-depth 3, 0 NOT)
+# Basis: {AND, XOR, XNOR} with strictly 0 NOT gates and 0 dead gates
+# Tally: 4 inputs, 4 outputs, 17 gates, 4 AND, 9 XOR, 4 XNOR, 0 NOT
+# Depth(Gate): 9; Depth(AND): 3
+
+begin circuit serpent_s5_inv_min_and
+
+Inputs: x1:x4
+Outputs: y1:y4
+Internal: t1:t13
+GateSyntax: OP OUT IN1 IN2
+begin SLP
+XNOR t1 x2 x3
+AND t2 x1 t1
+XOR t3 x2 x4
+XOR t4 x2 t2
+XOR t5 x1 x4
+XOR t6 x1 t4
+AND t7 t3 t4
+AND t8 t5 t6
+XNOR t9 x3 t7
+XOR t10 t8 t9
+AND t11 x2 t10
+XOR y1 t5 t11
+XOR t12 t2 t10
+XNOR y3 t7 t12
+XOR y4 x1 t12
+XNOR t13 x3 t10
+XOR y2 y1 t13
+end SLP
+end circuit

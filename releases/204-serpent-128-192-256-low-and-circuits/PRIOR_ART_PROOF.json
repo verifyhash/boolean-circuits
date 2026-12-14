@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-14T02:25:45Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Strongest directly comparable explicit Serpent circuit found: Osvik, 'Speeding up Serpent' (AES-3, 2000), as implemented in RustCrypto/block-ciphers serpent/src/bitslice.rs. My own count of that source gives 46 nonlinear (AND/OR) gates, 138 total gates, 11 NOT and AND-depth sum 26 for S0..S7, and 47 nonlinear, 142 total, 9 NOT and AND-depth sum 27 for the inverses — exactly the README baseline, per S-box and in total. This scales to 5888 NL / AD 104 for 32-round encryption and 12000 NL / AD 108 for full Serpent encryption. No published Serpent-specific netlist or full-cipher AND-count/AND-depth figure for MPC/FHE-style bases was found on ePrint, in the venues searched, or in public repos. Class-level non-netlist prior work exists: Zajac & Jokay 2014 (MC <= 5 for all bijective 4x4 S-boxes, per affine class) and Bilgin et al., ToSC 2020(1) (4 AND at AND-depth 2 for most 4-bit S-box classes). I did not read their full tables, so I found no exact Serpent-specific metric there that ties or beats the bundle.",
+  "sources_checked": [
+    "https://raw.githubusercontent.com/RustCrypto/block-ciphers/master/serpent/src/bitslice.rs (RustCrypto Serpent bitslice S-boxes after Osvik; fetched and gate-counted programmatically)",
+    "https://www.ii.uib.no/~osvik/pub/aes3.pdf (Osvik, 'Speeding up Serpent', AES-3, 2000; surfaced via https://www.ii.uib.no/~osvik/serpent/)",
+    "https://tosc.iacr.org/index.php/ToSC/article/view/8562 (Bilgin, De Meyer, Duval, Levi, Standaert, 'Low AND Depth and Efficient Inverses', ToSC 2020(1); only the search snippet was read: 'most 4-bit S-boxes can be implemented with the minimal AND gate count and AND depth (4 ANDs ...)')",
+    "https://link.springer.com/article/10.1007/s12095-014-0100-y (Zajac & Jokay, 'Multiplicative complexity of bijective 4x4 S-boxes', Cryptogr. Commun. 2014; abstract only: every bijective 4x4 S-box has MC <= 5, bounds per affine class)",
+    "https://eprint.iacr.org/2023/1721 (SAT-based S-box optimisation incl. multiplicative complexity; snippet shows no Serpent results)",
+    "https://eprint.iacr.org/2012/510 (Kutzner, Nguyen, Poschmann; Serpent S-boxes for threshold implementations; not an AND-count/netlist result)",
+    "https://eprint.iacr.org/2009/038 and https://groups.google.com/g/crypto-optimization/c/a7Djp-8c7Jk (Serpent S-box instruction-sequence optimisation, Gladman/Osvik; instruction counts, not AND counts)",
+    "https://www.cl.cam.ac.uk/~rja14/Papers/serpent.pdf (Anderson, Biham, Knudsen, Serpent specification)",
+    "https://thomaschneider.de/papers/ARSTZ15.pdf (Albrecht et al., 'Ciphers for MPC and FHE'; no Serpent AND count/depth found in results)",
+    "https://csrc.nist.gov/pubs/conference/2015/03/17/multiplicative-complexity-of-boolean-functions-on/final (Turan & Peralta, MC of Boolean functions on 4 and 5 variables)"
+  ]
+}

@@ -1,0 +1,30 @@
+# VerifyHash Boolean Circuit (serpent_s2)
+# Specification: Serpent 4-bit S-box S2 (Anderson-Biham-Knudsen / NESSIE)
+# Structure: 4-bit bijection S2 (4 AND, AND-depth 2, 0 NOT)
+# Basis: {AND, XOR, XNOR} with strictly 0 NOT gates and 0 dead gates
+# Tally: 4 inputs, 4 outputs, 14 gates, 4 AND, 9 XOR, 1 XNOR, 0 NOT
+# Depth(Gate): 6; Depth(AND): 2
+
+begin circuit serpent_s2
+
+Inputs: x1:x4
+Outputs: y1:y4
+Internal: t1:t10
+GateSyntax: OP OUT IN1 IN2
+begin SLP
+XOR t1 x1 x4
+AND t2 x1 x3
+AND t3 x4 t1
+XOR t4 x2 x3
+XOR t5 x2 t3
+XOR t6 x4 t2
+AND t7 t4 t5
+AND t8 t6 t5
+XOR y1 t4 t6
+XOR y3 t1 t7
+XOR t9 x3 t8
+XOR y2 y3 t9
+XOR t10 x1 t5
+XNOR y4 t9 t10
+end SLP
+end circuit

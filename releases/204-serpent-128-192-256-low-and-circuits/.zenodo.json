@@ -1,0 +1,33 @@
+{
+  "title": "Low-AND, Low-Depth, 0-NOT Boolean Circuits for Serpent-128/192/256 and All 16 Forward/Inverse S-Boxes",
+  "upload_type": "software",
+  "description": "Explicit 0-NOT {AND, XOR, XNOR} Boolean circuits for the AES Finalist #2 / NESSIE block cipher Serpent (all 16 forward/inverse 4-bit S-boxes, 32-round pre-expanded round-key encryption/decryption, and full key-expanded Serpent-128/192/256 encryption/decryption). Achieves 4,352 AND (AD 80) or 4,608 AND (AD 64) for 32-round Serpent encryption and 8,864 AND (AD 82) or 9,376 AND (AD 66) for full Serpent-128/192/256, reducing nonlinear gates by 26.1% and AND-depth by up to 40.7% relative to Osvik (AES-3, 2000) / RustCrypto.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.13.0",
+  "keywords": [
+    "Serpent",
+    "block cipher",
+    "Boolean circuits",
+    "multiplicative complexity",
+    "AND-depth",
+    "MPC",
+    "FHE",
+    "garbled circuits",
+    "S-box",
+    "NESSIE"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/serpent-128-192-256-low-and-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
