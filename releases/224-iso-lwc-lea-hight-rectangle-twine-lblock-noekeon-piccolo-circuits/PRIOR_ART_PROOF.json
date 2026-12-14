@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-14T06:28:59Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "No published classical {AND,XOR,XNOR} gate-level netlist with exact AND-count, AND-depth and gate-depth was found for full LEA-128, HIGHT, RECTANGLE, TWINE, LBlock, NOEKEON or Piccolo. The closest related work is quantum and reversible: Jang et al., ePrint 2024/1221 (depth-optimized quantum circuits for HIGHT and LEA, measured in Toffoli/T-depth); Baksi–Jang et al., QIP 2021 (quantum RECTANGLE/KNOT); and arXiv 2305.01269 (quantum LBlock). These use metrics that can't be compared directly, because they include uncomputation in a Toffoli/CNOT basis. The S-box-level results (4 AND at AND-depth 2 for 13 S-boxes; MC 5 for TWINE) agree with Stoffelen FSE 2016 and Bilgin et al. ToSC 2020, which the README cites. Depth-optimized MPC adders (ShallowCC, SynCirc) are related to the log2(n) AND-depth adder construction.",
+  "sources_checked": [
+    "https://eprint.iacr.org/2024/1221 (Jang, Oh, Lee, Kim, Seo — Depth Optimized Quantum Circuits for HIGHT and LEA)",
+    "https://eprint.iacr.org/2020/640 (quantum Speck/ARX circuits, extensible to LEA/HIGHT/CHAM)",
+    "https://core.ac.uk/works/154732041 (Baksi, Jang et al. — Quantum Implementation and Resource Estimates for RECTANGLE and KNOT, QIP 2021)",
+    "https://arxiv.org/pdf/2305.01269 (Quantum Circuit Implementation and Resource Analysis of LBlock and LiCi)",
+    "https://link.springer.com/doi/10.1007/978-3-319-45741-3_5 (ShallowCC depth-optimized MPC adders)",
+    "https://encrypto.de/papers/PSSSY26.pdf (SynCirc, IEEE TC'26, depth-optimized MPC adders)",
+    "https://doi.org/10.46586/TOSC.V2020.I1.144-184 (Bilgin et al., ToSC 2020, low-AND-depth 4-bit S-boxes)",
+    "https://eprint.iacr.org/2016/557 (Goudarzi–Rivain, CHES 2016)",
+    "https://eprint.iacr.org/2017/1151 (Kranz et al., ToSC 2017 MDS SLPs)",
+    "https://github.com/usnistgov/Circuits and https://nigelsmart.github.io/MPC-Circuits/ (catalog gap; README's claim, not independently fetched)"
+  ]
+}

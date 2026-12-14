@@ -1,0 +1,26 @@
+# sbox_twine_a5_ad3_g20_gd7 | TWINE S-box
+# Role: 4-bit S-box (min-AND 5A@AD3)
+# Basis: {AND, XOR, XNOR} (0 NOT, 0 dead gates) | Bit order: MSB-first (x0=MSB..x3=LSB)
+# Metrics: inputs=4, outputs=4, total=20 (AND=5, XOR=13, XNOR=2, NOT=0), GD=7, AD=3
+INPUTS x0 x1 x2 x3
+t0 = AND x1 x3
+t1 = XOR x2 t0
+t2 = XOR x0 t0
+t3 = XOR x2 x3
+t4 = XOR x0 t3
+t5 = XOR x1 t3
+t6 = AND t1 t4
+t7 = AND t2 t5
+t8 = XOR x2 t6
+t9 = XOR x3 t7
+t10 = XOR x0 x1
+t11 = XOR t9 t10
+t12 = AND t8 t9
+t13 = AND x2 t11
+t14 = XOR t6 t7
+t15 = XOR x1 x3
+t16 = XOR x1 t14
+t17 = XOR t12 t16
+t18 = XNOR t13 t15
+t19 = XNOR t0 t11
+OUTPUTS t18 t19 t17 t14

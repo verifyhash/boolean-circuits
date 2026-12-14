@@ -1,0 +1,19 @@
+# sbox_rectangle_a4_ad2_g13_gd6 | RECTANGLE S-box
+# Role: 4-bit S-box (compact 4A@AD2)
+# Basis: {AND, XOR, XNOR} (0 NOT, 0 dead gates) | Bit order: MSB-first (x0=MSB..x3=LSB)
+# Metrics: inputs=4, outputs=4, total=13 (AND=4, XOR=7, XNOR=2, NOT=0), GD=6, AD=2
+INPUTS x0 x1 x2 x3
+t0 = XOR x2 x3
+t1 = AND x0 x2
+t2 = AND x3 t0
+t3 = XOR t0 t1
+t4 = XOR x0 t2
+t5 = XOR x2 t4
+t6 = XOR x1 t4
+t7 = AND x1 t5
+t8 = AND t3 t6
+t9 = XOR t5 t8
+t10 = XOR x3 t6
+t11 = XNOR t7 t10
+t12 = XNOR x1 t3
+OUTPUTS t9 t11 t12 t6

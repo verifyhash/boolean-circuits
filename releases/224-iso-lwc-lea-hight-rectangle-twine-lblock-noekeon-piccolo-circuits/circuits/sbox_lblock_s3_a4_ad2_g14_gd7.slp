@@ -1,0 +1,20 @@
+# sbox_lblock_s3_a4_ad2_g14_gd7 | LBlock S3
+# Role: 4-bit S-box LBlock S3 (4A@AD2)
+# Basis: {AND, XOR, XNOR} (0 NOT, 0 dead gates) | Bit order: MSB-first (x0=MSB..x3=LSB)
+# Metrics: inputs=4, outputs=4, total=14 (AND=4, XOR=7, XNOR=3, NOT=0), GD=7, AD=2
+INPUTS x0 x1 x2 x3
+t0 = XOR x1 x2
+t1 = XOR x3 t0
+t2 = AND x0 x1
+t3 = AND x1 t1
+t4 = XOR x2 t3
+t5 = XOR x0 t0
+t6 = XOR x3 t2
+t7 = AND x0 t4
+t8 = AND t5 t6
+t9 = XOR t5 t7
+t10 = XOR t3 t9
+t11 = XNOR x0 t4
+t12 = XNOR t8 t9
+t13 = XNOR t0 t6
+OUTPUTS t10 t11 t12 t13

@@ -1,0 +1,20 @@
+# sbox_lblock_s5_a4_ad2_g14_gd6 | LBlock S5
+# Role: 4-bit S-box LBlock S5 (4A@AD2)
+# Basis: {AND, XOR, XNOR} (0 NOT, 0 dead gates) | Bit order: MSB-first (x0=MSB..x3=LSB)
+# Metrics: inputs=4, outputs=4, total=14 (AND=4, XOR=9, XNOR=1, NOT=0), GD=6, AD=2
+INPUTS x0 x1 x2 x3
+t0 = XOR x1 x2
+t1 = XOR x3 t0
+t2 = AND x0 x1
+t3 = AND x1 t1
+t4 = XOR x0 x3
+t5 = XOR t3 t4
+t6 = XOR t0 t2
+t7 = AND x0 t5
+t8 = AND t4 t6
+t9 = XOR t4 t6
+t10 = XOR t1 t2
+t11 = XOR t8 t10
+t12 = XOR x1 t5
+t13 = XNOR t7 t12
+OUTPUTS t11 t5 t13 t9

@@ -1,0 +1,37 @@
+{
+  "title": "Zero-NOT Low-AND & Low-Depth Boolean Circuits for ISO/IEC 29192-2 (LEA-128, HIGHT) and Lightweight 4-Bit S-Box Ciphers (RECTANGLE, TWINE, LBlock, NOEKEON, Piccolo)",
+  "upload_type": "software",
+  "description": "50 independently verified zero-NOT {AND, XOR, XNOR} Boolean circuits (0 dead gates) for ISO/IEC 29192-2 ARX ciphers (LEA-128, HIGHT), lightweight 4-bit S-box ciphers (RECTANGLE-80/128, TWINE-80/128, LBlock, NOEKEON direct/indirect, Piccolo-80/128), and standalone S-box/adder primitives, featuring exact depth-k modular adders (AD=3 for 8-bit, AD=5 for 32-bit), parallel-cancelled (J4-I4) NOEKEON Theta, and exact 4-AND AD=2 S-boxes.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.18.0",
+  "keywords": [
+    "Boolean circuits",
+    "ISO/IEC 29192-2",
+    "LEA-128",
+    "HIGHT",
+    "RECTANGLE",
+    "TWINE",
+    "LBlock",
+    "NOEKEON",
+    "Piccolo",
+    "multiplicative complexity",
+    "AND depth",
+    "parallel-prefix adder",
+    "FHE",
+    "MPC"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/iso-lwc-lea-hight-rectangle-twine-lblock-noekeon-piccolo-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
