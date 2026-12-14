@@ -1,0 +1,33 @@
+{
+  "title": "Low-AND, Low-Depth, Zero-NOT Boolean Circuits for NIST PQC Round-2 FAEST v2 (Rijndael-192/256 & FAEST-EM) and SPHINCS+ Haraka-256/512",
+  "upload_type": "software",
+  "description": "Explicit 0-NOT, 0-dead-gate {AND, XOR, XNOR} Boolean circuits for NIST PQC Round-2 FAEST v2 (FAEST-EM-128/192/256 OWFs and full keyed Rijndael-192/256 block ciphers) and SPHINCS+/SLH-DSA Haraka-256 v2 / Haraka-512 v2 short-input hashes, plus an explicit 55-XOR depth-3 adjacent-2-row Half-MixColumns linear block. Combines heterogeneous critical-path S-box allocation for Rijndael-256, telescoped key-schedule prefix recurrences, zero-depth Even-Mansour feed-forward folding, exact linear XOR/XNOR round-constant polarity propagation, and exact 608-S-box dead-column truncation pruning for Haraka-512 v2.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.24.0",
+  "keywords": [
+    "FAEST v2",
+    "Rijndael-192",
+    "Rijndael-256",
+    "Even-Mansour",
+    "Haraka-256",
+    "Haraka-512",
+    "SPHINCS+",
+    "Boolean circuits",
+    "multiplicative complexity",
+    "post-quantum cryptography"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/faest-v2-rijndael-haraka-low-and-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-14T12:37:56Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "No published gate-level netlist exists for FAEST-EM-128/192/256, keyed Rijndael-192/256 (192/256-bit block), Haraka-256/512 v2, or a 2-row truncated AES MixColumns. Closest comparable prior: NIST usnistgov/Circuits flat AES-128 cipher circuits (aes128-cipher-a4640-ad50-g26816-gd388, a5120-ad50-g22176-gd286, a5440-ad40-g25380-gd188, a7200-ad40-g29060-gd158, a7520-ad30-g40900-gd188) and NIST AES S-box/MixColumns building blocks (2026, credited to M. Nasr / Anthropic; MixColumns 88/GD5 and 97/GD3; Jean ePrint 2026/1481). None of these is the same primitive; FAEST-EM-128 min_ad (5600 AND, AD30, G30148, GD188, including the EM feed-forward) strictly beats a7520 (7520 AND, AD30, G40900, GD188), and min_and (4480 AND, AD40) beats a4640 on AND, AD, gates, and GD.",
+  "sources_checked": [
+    "https://github.com/usnistgov/Circuits (data/slp/aes listing via https://api.github.com/repos/usnistgov/Circuits/contents/data/slp/aes/aes-sbox: confirmed aes-sbox-a28-ad5-g124, a28-ad4-g132, a33-ad4-g105, a28-ad4-g141-gd16, a35-ad3-g157-gd15, a35-ad3-g183-gd13, a32-ad7-g103; aes128-cipher-a4640/a5120/a5440/a7200/a7520; credit to Milad Nasr (@ Anthropic) 2026-09-24; no Haraka/FAEST/Rijndael-256-block circuits)",
+    "https://csrc.nist.gov/projects/circuit-complexity/list-of-circuits (MixColumns xor88-depth5, xor89-depth4, xor97-depth3)",
+    "https://eprint.iacr.org/2026/1481 (J. Jean, 88-XOR Implementation of the AES MixColumns Matrix — exists as cited)",
+    "https://faest.info/faest-spec-v1.1.pdf (FAEST EM OWF defined via QuickSilver constraints, no Boolean netlist)",
+    "https://eprint.iacr.org/2016/098 and https://github.com/kste/haraka (Haraka v2; no AND-count netlist published)",
+    "https://eprint.iacr.org/2023/174.pdf (depth-3 MixColumns 102 XOR; no 2-row partial MixColumns result)",
+    "https://eprint.iacr.org/2026/1035 and https://eprint.iacr.org/2026/1735 (Rijndael-256 SoK/implementations, no gate-level netlists)",
+    "https://eprint.iacr.org/2023/996.pdf (VOLE-ZK signatures context, no Haraka circuit)"
+  ]
+}
