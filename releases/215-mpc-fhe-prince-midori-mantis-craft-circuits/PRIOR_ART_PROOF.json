@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-14T04:31:48Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "For the S-boxes: Bilgin et al., ToSC 2020(1):144–184 (6A at AD=2 for PRINCE-class cubic S-boxes; 4A at AD=2 for Midori Sb0), and Cassiers et al., IEEE TC 2021 / ePrint 2020/185 (PRINCE S-box 6A + 23 XOR = 29 gates, AD=2). For full ciphers: Pohle, Abidin, Preneel, TIFS 2024 (arXiv:2405.20713). It reports Midori64 1024A using a 4A/AD=4/2-NOT Sb0 circuit, MANTIS 896A for 14 S-box layers, and CRAFT 1920A for 30 S-box layers, with no AND depth reported. Doröz et al., WAHC 2014 (ePrint 2014/233) evaluates PRINCE homomorphically at depth 24 but publishes no netlist. No published gate-level netlists were found for PRINCE, Midori-128, or full 16-layer MANTIS-7 / 31-layer CRAFT.",
+  "sources_checked": [
+    "https://arxiv.org/abs/2405.20713 (Pohle, Abidin, Preneel, TIFS 2024): Midori Sb0 Fig. 7(b) has 4 AND, 9 XOR, 2 NOT and AND depth 4; Table V gives Midori64 1024A, MANTIS 896A (224 S-boxes), CRAFT 1920A (480 S-boxes); no PRINCE or Midori-128; no full-cipher AND depth",
+    "https://doi.org/10.46586/tosc.v2020.i1.144-184 (Bilgin et al., ToSC 2020, 'Low AND Depth and Efficient Inverses'): AND count / AND depth frontier for 4-bit S-boxes; full text blocked by bot protection, but the README cites it only for AND count and AND depth",
+    "https://eprint.iacr.org/2016/198 (Stoffelen, FSE 2016, SAT-based MC/BGC/depth optimization)",
+    "https://eprint.iacr.org/2023/1721 (Zhang & Huang, SAT S-box optimization revisited)",
+    "https://eprint.iacr.org/2020/185 (Cassiers et al., HPC, PRINCE S-box 6A + 23 XOR)",
+    "https://eprint.iacr.org/2014/233 (Doröz et al., homomorphic PRINCE, depth 24)",
+    "https://nigelsmart.github.io/MPC-Circuits/ (Bristol Fashion: no PRINCE/Midori/MANTIS/CRAFT)",
+    "https://csrc.nist.gov/projects/circuit-complexity/list-of-circuits / https://github.com/usnistgov/Circuits (no such ciphers)",
+    "https://www.iacr.org/archive/asiacrypt2012/76580203/76580203.pdf (PRINCE spec)"
+  ]
+}

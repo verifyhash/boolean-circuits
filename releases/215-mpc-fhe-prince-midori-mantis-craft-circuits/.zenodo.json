@@ -1,0 +1,33 @@
+{
+  "title": "Exact-MC and Low-AND-Depth Zero-NOT Boolean Circuits for PRINCE, Midori-64/128, MANTIS-7, and CRAFT",
+  "upload_type": "software",
+  "description": "21 verified zero-NOT straight-line Boolean circuits over {AND, XOR, XNOR} (13 4-bit S-box Pareto realizations and 8 full-cipher MPC/FHE netlists) for PRINCE, Midori-64, Midori-128, MANTIS-7, and CRAFT, with machine-certified exact multiplicative complexity bounds (MC=5 and AD=2 minimum 6 ANDs for PRINCE S/S^-1 and Midori Sb1; MC=4 at AD=2 for Midori Sb0).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.16.0",
+  "keywords": [
+    "Boolean circuits",
+    "multiplicative complexity",
+    "AND depth",
+    "PRINCE",
+    "Midori",
+    "MANTIS",
+    "CRAFT",
+    "MPC",
+    "FHE",
+    "lightweight cryptography"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/mpc-fhe-prince-midori-mantis-craft-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

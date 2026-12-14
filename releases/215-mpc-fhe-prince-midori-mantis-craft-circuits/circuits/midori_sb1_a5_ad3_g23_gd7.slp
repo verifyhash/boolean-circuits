@@ -1,0 +1,29 @@
+# midori_sb1_a5_ad3_g23_gd7
+# Primitive: Midori_Sb1 (Midori-128 SSb0-SSb3 constituent) (ASIACRYPT 2015)
+# Basis: {AND, XOR, XNOR} (0 NOT, 0 dead gates) | Bit order: MSB-first (x0=MSB .. x3=LSB)
+# Metrics: total=23 (AND=5, XOR=17, XNOR=1, NOT=0), GD=7, AD=3
+INPUTS x0 x1 x2 x3
+t0 = XOR x0 x3
+t1 = AND x2 t0
+t2 = XOR x0 x1
+t3 = XOR x1 x2
+t4 = XOR x2 x3
+t5 = XOR t1 t4
+t6 = XOR x1 t0
+t7 = XOR t1 t6
+t8 = AND t2 t7
+t9 = AND t3 t5
+t10 = XOR x1 x3
+t11 = XOR t5 t8
+t12 = XOR x3 t8
+t13 = XOR x0 t9
+t14 = AND t10 t11
+t15 = AND t12 t13
+t16 = XOR t8 t15
+t17 = XOR x1 t1
+t18 = XOR t15 t17
+t19 = XOR x1 t5
+t20 = XNOR t9 t19
+t21 = XOR x1 t11
+t22 = XOR t14 t21
+OUTPUTS t18 t22 t16 t20

@@ -1,0 +1,29 @@
+# prince_sinv_a6_ad2_g23_gd5
+# Primitive: PRINCE_S^-1 (ASIACRYPT 2012 / SAC 2020)
+# Basis: {AND, XOR, XNOR} (0 NOT, 0 dead gates) | Bit order: MSB-first (x0=MSB .. x3=LSB)
+# Metrics: total=23 (AND=6, XOR=14, XNOR=3, NOT=0), GD=5, AD=2
+INPUTS x0 x1 x2 x3
+t0 = XOR x1 x2
+t1 = XOR x0 x3
+t2 = AND x2 x3
+t3 = AND t0 t1
+t4 = XOR x1 t2
+t5 = XOR x2 t3
+t6 = XOR x0 x1
+t7 = XOR x2 t6
+t8 = XOR t3 t6
+t9 = AND x0 t4
+t10 = AND t5 t6
+t11 = AND t4 t7
+t12 = AND t7 t8
+t13 = XOR x3 t2
+t14 = XOR t3 t11
+t15 = XOR t13 t14
+t16 = XOR t3 t4
+t17 = XNOR t12 t16
+t18 = XOR x2 t13
+t19 = XOR x1 t9
+t20 = XNOR t14 t19
+t21 = XOR t9 t18
+t22 = XNOR t10 t21
+OUTPUTS t22 t15 t20 t17

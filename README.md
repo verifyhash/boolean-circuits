@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.16.0` | `2026-12-14T04:31:48Z` | **Exact-MC and Low-AND-Depth Zero-NOT Boolean Circuits for PRINCE, Midori-64/128, MANTIS-7, and CRAFT** | [`10.5281/zenodo.25176349`](https://doi.org/10.5281/zenodo.25176349) | [`releases/215-mpc-fhe-prince-midori-mantis-craft-circuits/`](releases/215-mpc-fhe-prince-midori-mantis-craft-circuits/) |
 | `v1.15.0` | `2026-12-14T03:16:38Z` | **Low-AND and Low-Depth Zero-NOT Boolean Circuits for MISTY1, KASUMI, Whirlpool, Twofish, and SEED S-Boxes** | [`10.5281/zenodo.25174740`](https://doi.org/10.5281/zenodo.25174740) | [`releases/211-misty1-kasumi-whirlpool-twofish-seed-low-and-circuits/`](releases/211-misty1-kasumi-whirlpool-twofish-seed-low-and-circuits/) |
 | `v1.14.0` | `2026-12-14T02:40:31Z` | **Pure-{AND, XOR} Non-Linear Coefficient Gadget Circuits for NIST FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA)** | [`10.5281/zenodo.25174112`](https://doi.org/10.5281/zenodo.25174112) | [`releases/205-pqc-mlkem-mldsa-masked-gadget-circuits/`](releases/205-pqc-mlkem-mldsa-masked-gadget-circuits/) |
 | `v1.13.0` | `2026-12-14T02:25:45Z` | **Low-AND, Low-Depth, 0-NOT Boolean Circuits for Serpent-128/192/256 and All 16 Forward/Inverse S-Boxes** | [`10.5281/zenodo.25173864`](https://doi.org/10.5281/zenodo.25173864) | [`releases/204-serpent-128-192-256-low-and-circuits/`](releases/204-serpent-128-192-256-low-and-circuits/) |
