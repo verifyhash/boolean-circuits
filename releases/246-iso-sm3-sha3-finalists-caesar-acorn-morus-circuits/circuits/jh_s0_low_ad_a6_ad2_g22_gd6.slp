@@ -1,0 +1,28 @@
+# jh_s0_low_ad
+# basis: {AND, XOR, XNOR} (0 NOT, 0 dead gates)
+# inputs=4 outputs=4 gates=22 AND=6 XOR=14 XNOR=2 NOT=0 AD=2 GD=6
+# JH 4-bit S-box S0 (4->4), 6-AND, AD=2
+IN x0 x1 x2 x3
+AND t0 x0 x2
+XOR t1 x1 x2
+XOR t2 x0 x3
+AND t3 t1 t2
+XOR t4 x1 t3
+XOR t5 x2 x3
+AND t6 t4 t5
+XOR t7 x0 t4
+XOR t8 x2 t2
+AND t9 t7 t8
+XOR t10 t0 t3
+AND t11 x1 t10
+AND t12 t5 t10
+XOR t13 x0 x1
+XOR t14 t0 t13
+XOR t15 x0 t3
+XOR t16 t9 t15
+XOR t17 t1 t11
+XOR t18 x1 t2
+XOR t19 t0 t18
+XNOR t20 t6 t14
+XNOR t21 t12 t19
+OUT t20 t16 t17 t21

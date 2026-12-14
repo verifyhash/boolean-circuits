@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-14T13:43:57Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "I found no published gate-level AND/XOR netlist or exact AND/depth metric for full SM3 compression, Grøstl P/Q, JH E8, Threefish-256/512, ACORN-128v3 or MORUS-640/1280. The nearest prior work is: (1) the NIST usnistgov/Circuits zero-NOT AES S-boxes (28-AND and 35-AND, attributed to Nasr, 2026), which the README correctly says it reuses inside the Grøstl circuits; (2) Wu's JH specification, whose bitsliced 'ss' formula translates to 91,452 nonlinear operations over 42 rounds. I re-derived that figure as 42·256·8 + 5,436 S1 calls, and both JH circuits beat it (53,760 and 64,512 AND); (3) the 4-bit S-box MC/AND-depth classifications (Zajac–Jókay 2014, Stoffelen FSE 2016, Bilgin et al. ToSC 2020), which agree with the JH S-box result of MC = 5; (4) the Sensors 2022 SM3 zero-knowledge circuit, which is R1CS only, not a Boolean netlist, so it is not comparable. This makes the release a first-published (greenfield) contribution with honest attribution.",
+  "sources_checked": [
+    "https://csrc.nist.gov/projects/circuit-complexity/list-of-circuits (NIST usnistgov/Circuits list: 28-AND AES S-boxes attributed to Milad Nasr, 2026; no entries for SM3, Grøstl, JH, Threefish, ACORN or MORUS)",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9414062/ (Sensors 2022, 'Implementation and Optimization of Zero-Knowledge Proof Circuit Based on Hash Function SM3': an R1CS arithmetic circuit, no AND/XOR netlist)",
+    "https://tosc.iacr.org/index.php/ToSC/article/download/813/766 (Kranz–Leander–Stoffelen–Wiemer ToSC 2017, shorter linear SLPs for MDS matrices; no Grøstl MixBytes count found)",
+    "https://scitepress.org/PublishedPapers/2011/35157/pdf/index.html (Byte-slicing Grøstl, 2011: multiply-by-2 decomposition, no explicit XOR SLP count)",
+    "https://eprint.iacr.org/2016/557 (Goudarzi–Rivain CHES 2016, multiplicative complexity of S-boxes for bitsliced masking)",
+    "https://personal.ntu.edu.sg/wuhj/research/publications/2011_JH_Round3.pdf (Wu, JH Round-3 spec, bitsliced S-box formula)",
+    "https://doi.org/10.46586/tosc.v2020.i1.144-184 (Bilgin et al. ToSC 2020, AND count and AND depth of 4-bit S-boxes)",
+    "https://nigelsmart.github.io/MPC-Circuits/ (Bristol MPC circuits, cited in the README; none of these six families are listed)"
+  ]
+}

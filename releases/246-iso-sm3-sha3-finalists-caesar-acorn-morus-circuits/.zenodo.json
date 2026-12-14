@@ -1,0 +1,39 @@
+{
+  "title": "Zero-NOT Low-AND & Low-Depth Boolean Circuits for ISO SM3, SHA-3 Finalists (Groestl-256/512, JH, Threefish-256/512), and CAESAR Primitives (ACORN-128v3, MORUS-640/1280)",
+  "upload_type": "software",
+  "description": "29 verified zero-NOT {AND, XOR, XNOR} Boolean circuits (0 NOT, 0 dead gates) across ISO/IEC 10118-3 SM3, SHA-3 finalists Groestl-256/512, JH (42-round E8 & S0/S1), and Threefish-256/512, plus CAESAR primitives ACORN-128v3 and MORUS-640/1280, all verified against official KATs, random vectors, and fail-closed mutation controls.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.29.0",
+  "keywords": [
+    "SM3",
+    "ISO 10118-3",
+    "Groestl",
+    "JH",
+    "Threefish",
+    "Skein",
+    "SHA-3",
+    "ACORN-128v3",
+    "MORUS",
+    "CAESAR",
+    "Boolean circuits",
+    "zero-NOT circuits",
+    "multiplicative complexity",
+    "MPC",
+    "FHE",
+    "ZK"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/iso-sm3-sha3-finalists-caesar-acorn-morus-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
