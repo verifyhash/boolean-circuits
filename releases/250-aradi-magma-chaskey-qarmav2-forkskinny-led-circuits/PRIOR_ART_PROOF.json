@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-14T14:22:25Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "I found no published full-round gate-level Boolean netlist with exact AND count and AND-depth for any of ARADI, GOST Magma, Chaskey-8/12, QARMAv2-64/128 (r=9), ForkSkinny-128-256 or LED-64/128. The closest prior work is component-level: (a) usnistgov/Circuits has a 24-XOR QARMA 16x16 linear layer, which the README cites and only matches; (b) 4-bit S-box multiplicative-complexity and AND-depth optima (Stoffelen FSE 2016 / ePrint 2016/198; Lin-Wang-Wu ePrint 2024/565; ToSC low-AND-depth S-box work), cited except the ToSC paper; (c) the SKINNY-128 S-box circuits from VerifyHash release #123, which the README credits. So this is first-published (greenfield) work at the full-cipher level.",
+  "sources_checked": [
+    "https://eprint.iacr.org/2024/1240 (ARADI/LLAMA spec, Greene-Motley-Weeks)",
+    "https://github.com/usnistgov/Circuits (only 16x16 linear layers for QARMA/SKINNY; no full ciphers)",
+    "https://nigelsmart.github.io/MPC-Circuits/ (Bristol Fashion; none of the six primitives)",
+    "https://eprint.iacr.org/2016/198 (Stoffelen, S-box MC/depth via SAT; PRESENT S-box MC=4)",
+    "https://eprint.iacr.org/2024/565 (Lin-Wang-Wu, optimal implementations of all 4-bit S-boxes)",
+    "https://philosophymindscience.org/index.php/ToSC/article/download/8562/8133 (ToSC: low AND-depth 4-bit S-box implementations for masking)",
+    "https://eprint.iacr.org/2023/1721.pdf (Zhang-Huang SAT-based S-box circuit optimisation)",
+    "https://raw.githubusercontent.com/rweather/lightweight-crypto/master/src/individual/ForkAE/internal-forkskinny.c (ForkSkinny-128-256 round constants confirmed: rc low/high nibble, 0x02 at row0 byte2 and row2 byte0, 7-bit RC sequence)",
+    "https://csrc.nist.gov/csrc/media/Projects/Lightweight-Cryptography/documents/round-1/spec-doc/forkae-spec.pdf",
+    "https://m.mathnet.ru/eng/mvk320 (Magma S-box quantum circuits; different metric)",
+    "https://eprint.iacr.org/2024/1409.pdf, https://eprint.iacr.org/2026/561 (MPC/FHE depth-aware arithmetization; generic, no per-cipher netlists)"
+  ]
+}

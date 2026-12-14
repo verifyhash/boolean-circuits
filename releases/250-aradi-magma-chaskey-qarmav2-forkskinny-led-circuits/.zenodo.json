@@ -1,0 +1,35 @@
+{
+  "title": "Low-AND & Low-Depth Zero-NOT Boolean Circuits for NSA ARADI, GOST Magma, Chaskey-8/12, QARMAv2-64/128, ForkSkinny-128-256 & LED-64/128",
+  "upload_type": "software",
+  "description": "16 explicit, KAT-verified full-round zero-NOT {AND, XOR, XNOR} Boolean circuits for NSA ARADI (ePrint 2024/1240; 2,048 AND, AD=32), GOST Magma (RFC 8891; 2,272 AND / AD=214), Chaskey-8/12 (ISO/IEC 29192-6; 992/1,488 AND, AD=74/110), QARMAv2-64/128 (ToSC 2023; 1,600/3,200 AND at AD=60, 1,920/3,840 AND at AD=40), ForkSkinny-128-256 (NIST LWC ForkAE dual-branch; 9,566 AND at AD=145, AD=98), and LED-64/128 (CHES 2011; 2,048/3,072 AND, AD=64/96), with standalone zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.31.0",
+  "keywords": [
+    "Boolean circuits",
+    "multiplicative complexity",
+    "AND-depth",
+    "zero-NOT",
+    "MPC",
+    "FHE",
+    "ARADI",
+    "Magma",
+    "Chaskey",
+    "QARMAv2",
+    "ForkSkinny",
+    "LED"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/aradi-magma-chaskey-qarmav2-forkskinny-led-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
