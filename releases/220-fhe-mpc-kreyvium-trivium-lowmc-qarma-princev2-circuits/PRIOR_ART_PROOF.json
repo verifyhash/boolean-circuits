@@ -1,0 +1,19 @@
+{
+  "verified_at_utc": "2026-12-14T05:58:45Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "There are no published gate-level {AND,XOR,XNOR} netlists with exact metrics for Kreyvium, Trivium, LowMC Picnic3, PRINCEv2, QARMA-64 or QARMAv2-64. They are not in usnistgov/Circuits or the Bristol Fashion catalog, and my searches did not find them on ePrint or in ToSC/TCHES. The closest prior work is not a netlist. (1) Bilgin et al., ToSC 2020 (doi 10.46586/TOSC.V2020.I1.144-184), together with Stoffelen (FSE 2016) and Goudarzi–Rivain (ePrint 2016/557), classify the multiplicative complexity and AND-depth of 4-bit S-boxes. They are consistent with MC=5 and with the 5/6-AND S-box results here, and the README cites them; the released S-box circuits attain those minima rather than beating them. (2) Canteaut et al. (FSE 2016) give Kreyvium's public-IV multiplicative depth as 12, and the README explicitly distinguishes its secret-IV AD=13 from that. (3) Kales et al. (ePrint 2017/1148) and Dinur et al. (EUROCRYPT 2019) optimize LowMC's linear layer at the algorithm level but give no comparable gate-level netlist counts; both are cited.",
+  "sources_checked": [
+    "https://github.com/usnistgov/Circuits (NIST Circuit Complexity repo; https://csrc.nist.gov/projects/circuit-complexity)",
+    "https://nigelsmart.github.io/MPC-Circuits/ (Bristol Fashion catalog)",
+    "https://doi.org/10.46586/TOSC.V2020.I1.144-184 (Bilgin et al., Low AND Depth and Efficient Inverses, ToSC 2020)",
+    "https://eprint.iacr.org/2016/557 (Goudarzi-Rivain, multiplicative complexity of S-boxes)",
+    "https://eprint.iacr.org/2017/1148 (Kales et al., Improvements to the Linear Operations of LowMC)",
+    "https://eprint.iacr.org/2018/772 (Dinur et al., Linear Equivalence ... LowMC)",
+    "https://eprint.iacr.org/2023/980 (Balenbois-Orfila-Smart, Trivial Transciphering with Trivium and TFHE)",
+    "https://iacr.org/archive/fse2016/97830297/97830297.pdf (Canteaut et al., Kreyvium FSE 2016)",
+    "https://eprint.iacr.org/2017/1151 (Kranz et al., Shorter Linear SLPs for MDS matrices)",
+    "https://ia.cr/2021/868 (low-latency first-order masked PRINCE)",
+    "https://eprint.iacr.org/2024/133 (Sonmez Turan, XOR metrics for linear layers)",
+    "https://arxiv.org/html/2405.20713v1 (Fast Evaluation of S-boxes with Garbled Circuits)"
+  ]
+}

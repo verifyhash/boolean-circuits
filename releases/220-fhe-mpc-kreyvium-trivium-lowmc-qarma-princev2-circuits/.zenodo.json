@@ -1,0 +1,36 @@
+{
+  "title": "Zero-NOT Low-AND & Low-Depth Boolean Circuits for Kreyvium, Trivium, LowMC (Picnic3), PRINCEv2, QARMA-64, and QARMAv2-64",
+  "upload_type": "software",
+  "description": "35 independently verified zero-NOT {AND, XOR, XNOR} Boolean circuits (0 dead gates) for Kreyvium, Trivium, LowMC Picnic3-L1/L3, PRINCEv2, QARMA-64 (ARMv8.3 PAC), QARMAv2-64-128, and 13 exact-MC 4-bit S-box Pareto frontiers, with exact 24-XOR depth-2 QARMA/QARMAv2 MixColumns factorings and 2.55x-2.99x LowMC linear-layer compression.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.17.0",
+  "keywords": [
+    "Boolean circuits",
+    "Kreyvium",
+    "Trivium",
+    "LowMC",
+    "Picnic3",
+    "PRINCEv2",
+    "QARMA-64",
+    "QARMAv2",
+    "multiplicative complexity",
+    "AND depth",
+    "FHE",
+    "MPC",
+    "ARMv8.3 PAC"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/fhe-mpc-kreyvium-trivium-lowmc-qarma-princev2-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

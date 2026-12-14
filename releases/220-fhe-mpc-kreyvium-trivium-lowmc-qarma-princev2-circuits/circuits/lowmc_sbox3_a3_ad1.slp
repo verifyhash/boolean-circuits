@@ -1,0 +1,14 @@
+# lowmc_sbox3_a3_ad1 | LowMC (EUROCRYPT 2015 / Picnic3)
+# Role: LowMC 3-bit S-box (3A @ AD=1)
+# Basis: {AND, XOR, XNOR} (0 NOT, 0 dead gates) | Bit order: MSB-first (a,b,c)
+# Metrics: inputs=3, outputs=3, total=8 (AND=3, XOR=5, XNOR=0, NOT=0), GD=3, AD=1
+INPUTS x0 x1 x2
+t0 = AND x1 x2
+t1 = AND x0 x2
+t2 = AND x0 x1
+t3 = XOR x1 x2
+t4 = XOR x0 t0
+t5 = XOR t3 t4
+t6 = XOR t1 t3
+t7 = XOR x2 t2
+OUTPUTS t5 t6 t7

@@ -1,0 +1,24 @@
+# sbox_qarma_sigma0_a5_ad3_g18_gd9 | QARMA-64 sigma0
+# Role: 4-bit S-box (5A @ AD=3, total=18, GD=9)
+# Basis: {AND, XOR, XNOR} (0 NOT, 0 dead gates) | Bit order: MSB-first (x0=MSB..x3=LSB)
+# Metrics: inputs=4, outputs=4, total=18 (AND=5, XOR=13, XNOR=0, NOT=0), GD=9, AD=3
+INPUTS x0 x1 x2 x3
+t0 = XOR x0 x3
+t1 = XOR x0 x2
+t2 = AND x0 x3
+t3 = AND t0 t1
+t4 = XOR x2 t3
+t5 = XOR x2 t0
+t6 = XOR x1 t5
+t7 = XOR t2 t5
+t8 = XOR t3 t7
+t9 = AND t6 t8
+t10 = AND x1 t4
+t11 = XOR x2 t9
+t12 = XOR x0 t10
+t13 = AND t11 t12
+t14 = XOR x1 t13
+t15 = XOR t8 t12
+t16 = XOR x3 t3
+t17 = XOR t11 t14
+OUTPUTS t17 t16 t15 t14
