@@ -1,0 +1,13 @@
+# scloudplus_sample_bd6_lane_a2_ad2_g6_gd4
+# Specification: Scloud+-256 sample_bd6_bits_scalar lane: 3b -> (nz=[c!=0], rej=[c>=6]) (2 AND, AD=2)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 6 gates (2 AND, 4 XOR) | AND-Depth: 2 | Gate-Depth: 4
+# Inputs (3, LSB-first): c0, c1, c2
+# Outputs (2, LSB-first): nz, rej
+
+rej = AND(c1, c2)
+t0 = XOR(c1, c2)
+t1 = XOR(rej, t0)
+t2 = AND(c0, t1)
+t3 = XOR(c0, t1)
+nz = XOR(t2, t3)

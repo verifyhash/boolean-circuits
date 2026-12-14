@@ -1,0 +1,12 @@
+# scloudplus_q_round_3b_a2_ad2_g5_gd3
+# Specification: Scloud+-128/192 scloudplus_q_to_bits_rounded(v, 3): v[6..9] -> 3b rounded mod 8
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 5 gates (2 AND, 3 XOR) | AND-Depth: 2 | Gate-Depth: 3
+# Inputs (4, LSB-first): v6, v7, v8, v9
+# Outputs (3, LSB-first): r0, r1, r2
+
+r0 = XOR(v6, v7)
+t0 = AND(v6, v7)
+r1 = XOR(v8, t0)
+t1 = AND(v8, t0)
+r2 = XOR(v9, t1)

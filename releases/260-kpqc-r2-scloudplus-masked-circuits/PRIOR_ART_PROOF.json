@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-14T21:43:59Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "No published gate-level {AND,XOR} netlist for any of the 56 primitives (PALOMA GF(2^13)/0x20E1, NCC-Sign Decompose/Power2Round/MakeHint/caddq/mod-Q add/sub, MQ-Sign gf16.h tower ops, SOLMAE CDT/ctz64/mod-12289, Scloud+ BW32/BW4/samplers) was found. The closest results are formula- or bound-level and are cited in the README: Cenk–Özbudak (J. Complexity 26(2), 2010) μ2(13) ≤ 48, which the 48-AND PALOMA multiplier matches; Barbulescu et al. (WAIFI 2012) μ2(8) = 24, which the 24-AND MQ-Sign multiplier matches; Boyar–Peralta (SEA 2010; IFIP SEC 2012) 32/34-AND GF(2^8) inversion, which the 34-AND AD=4 MQ-Sign inverter ties. The README presents that inverter as an attributed instantiation, not an improvement. For the 177-AND AD=4 PALOMA inverter, the best comparable figure is the direct Itoh–Tsujii translation with four 48-AND multiplications (192 AND), and the circuit beats it.",
+  "sources_checked": [
+    "https://eprint.iacr.org/2024/1777.pdf (masked Gaussian elimination for MQ-Sign/UOV-type schemes; no gate-level field/arithmetic netlists)",
+    "https://arxiv.org/pdf/2411.00067v2 (arbitrary-order masked GE incl. MQ-Sign)",
+    "https://eprint.iacr.org/2023/1853.pdf (KpqC compilation covering PALOMA/NCC-Sign/MQ-Sign/SOLMAE; no {AND,XOR} netlists)",
+    "https://iacr.org/news/item/25568 (Scloud+ side-channel analysis; no masked BW32 circuits)",
+    "https://avesis.metu.edu.tr/yayin/f52efd8b-1943-44a2-9971-13ef1ac5b43e/on-multiplication-in-finite-fields (Cenk–Özbudak, J. Complexity 2010, bilinear bounds n<=18)",
+    "https://arxiv.org/pdf/1003.1864 (tensor rank of multiplication in extensions of F_2)",
+    "https://ar5iv.labs.arxiv.org/html/1611.02883 (Chudnovsky-type algorithms, F_{2^13} examples)",
+    "https://www.cs.yale.edu/homes/peralta/CircuitStuff/CMT.html (Boyar–Peralta 32/34-AND GF(2^8) inversion)",
+    "https://csrc.nist.gov/projects/circuit-complexity (NIST circuit-complexity collection: GF(2^4)/GF(2^6..8) only)",
+    "https://arxiv.org/pdf/2506.12359 (Karatsuba GF(2^m) gate counts; generic, no GF(2^13) netlist)"
+  ]
+}

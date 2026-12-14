@@ -1,0 +1,34 @@
+{
+  "title": "Pure-{AND, XOR} Masked Boolean Circuits for KPQC Round-2 Finalists (PALOMA, NCC-Sign, MQ-Sign, SOLMAE) and Scloud+",
+  "upload_type": "software",
+  "description": "56 verified pure-{AND, XOR} (0 NOT, 0 XNOR, 0 dead gates, f(0)=0) masked Boolean circuits for KPQC Round-2 finalists PALOMA, NCC-Sign, MQ-Sign, SOLMAE and the Barnes-Wall LWE KEM Scloud+: PALOMA GF(2^13) [0x20E1] 48-AND AD=1 multiplier, 35-AND AD=1 cuber, and 177-AND AD=4 inverter (-15 ANDs below 4*mu_2(13)=192); NCC-Sign zero-multiplier Decompose (73-110 AND) and AD=7 modular add/sub across Q1/Q3/Q5; MQ-Sign 24-AND GF(256) mul, 34-AND AD=4 inv (-68.5% vs gf16.h), and shared-U/W quadratic batching; SOLMAE 488-AND AD=9 64-bit 13-threshold CDT base sampler (-39.5% vs 807 AND) with 0-AND thermometer encoding; and Scloud+ 175-AND AD=2 full 64b->96b BW32 encoder and 840-AND BW4 BDD.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.37.0",
+  "keywords": [
+    "post-quantum cryptography",
+    "Boolean circuits",
+    "masking",
+    "KPQC",
+    "PALOMA",
+    "NCC-Sign",
+    "MQ-Sign",
+    "SOLMAE",
+    "Scloud+",
+    "Barnes-Wall",
+    "multiplicative complexity"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/kpqc-r2-scloudplus-masked-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

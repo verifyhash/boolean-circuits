@@ -1,0 +1,10 @@
+# scloudplus_sample_bd2_a1_ad1_g3_gd2
+# Specification: Scloud+-128/192 bd2_coeff_from_pair: 2b -> 2b signed ternary in {-1,0,+1} (1 AND, AD=1)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 3 gates (1 AND, 2 XOR) | AND-Depth: 1 | Gate-Depth: 2
+# Inputs (2, LSB-first): x0, x1
+# Outputs (2, LSB-first): s0, s1
+
+t0 = AND(x0, x1)
+s0 = XOR(x0, x1)
+s1 = XOR(x0, t0)

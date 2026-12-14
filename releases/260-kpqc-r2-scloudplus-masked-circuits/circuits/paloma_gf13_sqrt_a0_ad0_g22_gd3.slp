@@ -1,0 +1,29 @@
+# paloma_gf13_sqrt_a0_ad0_g22_gd3
+# Specification: PALOMA GF(2^13) [0x20E1] pure-XOR Patterson square-root y = x^(2^12)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 22 gates (0 AND, 22 XOR) | AND-Depth: 0 | Gate-Depth: 3
+# Inputs (13, LSB-first): x0, x1, x2, x3, x4, x5, x6, x7, x8, x9, x10, x11, x12
+# Outputs (13, LSB-first): y0, y1, y2, y3, y4, y5, y6, y7, y8, y9, y10, y11, y12
+
+t0 = XOR(x1, x2)
+t1 = XOR(x5, x6)
+t2 = XOR(x5, x7)
+t3 = XOR(x9, x11)
+t4 = XOR(x10, x11)
+y5 = XOR(x9, t4)
+t5 = XOR(x0, x5)
+y0 = XOR(x11, t5)
+y1 = XOR(x7, t0)
+t6 = XOR(x3, x4)
+y2 = XOR(x9, t6)
+t7 = XOR(x1, t1)
+y3 = XOR(x11, t7)
+t8 = XOR(x3, x7)
+y4 = XOR(x8, t8)
+y6 = XOR(x5, x12)
+y7 = XOR(x11, t2)
+y11 = XOR(x1, x7)
+y8 = XOR(x9, y11)
+y9 = XOR(x3, t3)
+y10 = XOR(x5, x11)
+y12 = XOR(x3, x9)

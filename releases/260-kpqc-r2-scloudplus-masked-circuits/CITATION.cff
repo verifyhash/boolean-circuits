@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Pure-{AND, XOR} Masked Boolean Circuits for KPQC Round-2 Finalists (PALOMA, NCC-Sign, MQ-Sign, SOLMAE) and Scloud+"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.37.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/verifyhash/boolean-circuits"
+doi: "10.5281/zenodo.25213019"
