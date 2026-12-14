@@ -1,0 +1,18 @@
+# perk_gf1021_ge1021_a9_ad4_g11_gd4
+# Specification: PERK GF(1021) 10-bit uniform rejection-sampling comparator [x >= 1021] (9 AND at AD=4)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 11 gates (9 AND, 2 XOR) | AND-Depth: 4 | Gate-Depth: 4
+# Inputs (10, LSB-first): x0, x1, x2, x3, x4, x5, x6, x7, x8, x9
+# Outputs (1, LSB-first): ge1021
+
+t0 = XOR(x0, x1)
+t1 = AND(x0, x1)
+t2 = XOR(t0, t1)
+t3 = AND(x2, x3)
+t4 = AND(x4, x5)
+t5 = AND(x6, x7)
+t6 = AND(x8, x9)
+t7 = AND(t3, t4)
+t8 = AND(t5, t6)
+t9 = AND(t7, t8)
+ge1021 = AND(t2, t9)

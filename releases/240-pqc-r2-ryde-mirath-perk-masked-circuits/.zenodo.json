@@ -1,0 +1,34 @@
+{
+  "title": "Pure-{AND, XOR} Masked Boolean Circuits for NIST PQC Round-2 Candidates RYDE, Mirath, and PERK",
+  "upload_type": "software",
+  "description": "45 independently verified, constant-free, pure-{AND, XOR} straight-line Boolean circuits (0 NOT, 0 XNOR, 0 dead gates, f(0)=0) for NIST PQC Additional Digital Signatures Round-2 candidates RYDE (GF(2^53), GF(2^61), GF(2^67) two-stage F_2[x]-CRT multipliers in 250/294/330 AND at AD=1, compact Karatsuba-Montgomery multipliers, 0-AND squarers, and shared-U/W rank-4/5/6 kernels), Mirath (GF(16) MinRank 9-AND bilinear kernels, Strassen/Laderman 2x2x2..4x4x4 matrix tiles in 63..441 AND at AD=1, and 6A@AD3 / 7A@AD2 joint pivots), and PERK (GF(1021) modular add/sub/sq/mul/dot4 exploiting 2^10 == 3 mod 1021, 10-AND cswap, 50-AND 4-element Waksman permutation network, and 9-AND rejection/nonzero predicates).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.28.0",
+  "keywords": [
+    "post-quantum-cryptography",
+    "boolean-circuits",
+    "multiplicative-complexity",
+    "masking",
+    "mpc",
+    "ryde",
+    "mirath",
+    "perk",
+    "minrank",
+    "rank-metric",
+    "finite-fields"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/pqc-r2-ryde-mirath-perk-masked-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

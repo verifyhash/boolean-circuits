@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-14T13:35:09Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "I found no published gate-level netlist or exact verified AND/gate count for GF(2^53), GF(2^61) or GF(2^67) field multiplication, Mirath GF(16) matrix tiles, or PERK GF(1021) modular arithmetic. The closest non-netlist prior work is: (1) Cenk and Ozbudak, IEEE TC 58(4) 2009, the CRT bilinear polynomial-multiplication framework (cited as [13]); (2) De Piccoli, Visconti and Rizzo, ePrint 2018/091 / JCEN, new upper bounds on M(n) for binary polynomial multiplication (not cited; its table was paywalled or blocked, so I could not read M(53), M(61) or M(67)); (3) Fawzi et al., Nature 2022, 47 multiplications for 4x4 matrix multiplication in characteristic 2, implying 423 AND at F16. That beats the 441-AND 4x4x4 tile, and the README already discloses it and makes no optimality claim for that tile. For GF(16) multiplication the strongest comparable is 9 AND (mu_2(4)=9) with 35 gates in VerifyHash release 225 [12]; this release has 9 AND and 31 gates.",
+  "sources_checked": [
+    "https://eprint.iacr.org/2018/091 (De Piccoli, Visconti, Rizzo, Polynomial multiplication over binary finite fields: new upper bounds; PDF returned HTTP 403, so the table could not be read)",
+    "https://eprint.iacr.org/2012/110 (Barbulescu, Detrey, Estibals, Zimmermann, Finding optimal formulae for bilinear maps)",
+    "https://eprint.iacr.org/2015/094 (Cenk and Hasan, Some new results on binary polynomial multiplication)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6774206/ (Find and Peralta, Better Circuits for Binary Polynomial Multiplication; tables cover n<=7 only)",
+    "https://avesis.metu.edu.tr/yayin/63e384f5-3564-4a3b-9d7b-ee90b7c85c85/improved-polynomial-multiplication-formulas-over-f-2-using-chinese-remainder-theorem (Cenk and Ozbudak, IEEE TC 2009)",
+    "https://www.cs.yale.edu/homes/peralta/CircuitStuff/CMT.html (Peralta circuit minimization benchmarks)",
+    "https://github.com/usnistgov/Circuits",
+    "https://arxiv.org/pdf/2409.07501 (QUBO paper: optimality of the 9-AND GF(2^4) multiplier is still open)",
+    "https://arxiv.org/html/2603.07280 (Automated lower bounds for bilinear complexity over finite fields, 2026)",
+    "https://ches.iacr.org/2024/papers-issue-4/4_71.pdf and https://eprint.iacr.org/2025/273.pdf (masking literature; no RYDE/Mirath/PERK gate-level circuits)"
+  ]
+}

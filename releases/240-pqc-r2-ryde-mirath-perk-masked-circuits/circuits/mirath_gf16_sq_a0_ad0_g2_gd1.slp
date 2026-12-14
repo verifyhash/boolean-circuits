@@ -1,0 +1,9 @@
+# mirath_gf16_sq_a0_ad0_g2_gd1
+# Specification: Mirath GF(16) = F_2[x]/(x^4+x+1) Frobenius squaring a^2 (0 AND)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 2 gates (0 AND, 2 XOR) | AND-Depth: 0 | Gate-Depth: 1
+# Inputs (4, LSB-first): a0, a1, a2, a3
+# Outputs (4, LSB-first): y0, a2, y2, a3
+
+y0 = XOR(a0, a2)
+y2 = XOR(a1, a3)
