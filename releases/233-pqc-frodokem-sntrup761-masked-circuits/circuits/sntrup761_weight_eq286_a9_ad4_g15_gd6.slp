@@ -1,0 +1,22 @@
+# sntrup761_weight_eq286_a9_ad4_g15_gd6
+# Specification: sntrup761 Weightw_mask validity indicator [weight == 286] on 10-bit Hamming weight (1,024/1,024 exhaustive)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 15 gates (9 AND, 6 XOR) | AND-Depth: 4 | Gate-Depth: 6
+# Inputs (10, LSB-first): w0, w1, w2, w3, w4, w5, w6, w7, w8, w9
+# Outputs (1, LSB-first): eq
+
+t0 = AND(w0, w1)
+t1 = XOR(t0, w1)
+t2 = AND(w2, w3)
+t3 = AND(w4, w5)
+t4 = XOR(t3, w4)
+t5 = AND(w6, w7)
+t6 = XOR(t5, w6)
+t7 = XOR(t6, w7)
+t8 = AND(w8, w9)
+t9 = XOR(t8, w8)
+t10 = AND(t1, t2)
+t11 = AND(t4, t9)
+t12 = AND(t10, t7)
+t13 = XOR(t10, t12)
+eq = AND(t11, t13)

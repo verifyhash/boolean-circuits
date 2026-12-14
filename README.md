@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.22.0` | `2026-12-14T11:34:22Z` | **Pure-{AND, XOR} Masked Boolean Circuits for FrodoKEM and Streamlined NTRU Prime (sntrup761)** | [`10.5281/zenodo.25189718`](https://doi.org/10.5281/zenodo.25189718) | [`releases/233-pqc-frodokem-sntrup761-masked-circuits/`](releases/233-pqc-frodokem-sntrup761-masked-circuits/) |
 | `v1.21.0` | `2026-12-14T07:47:07Z` | **Zero-NOT Low-AND & Low-Depth Boolean Circuits for NIST LWC Permutations & Tweakable Ciphers (Elephant, Gimli, Subterranean 2.0, Saturnin, Clyde-128, KNOT-256)** | [`10.5281/zenodo.25181786`](https://doi.org/10.5281/zenodo.25181786) | [`releases/229-nist-lwc-elephant-gimli-saturnin-clyde-knot-circuits/`](releases/229-nist-lwc-elephant-gimli-saturnin-clyde-knot-circuits/) |
 | `v1.20.0` | `2026-12-14T07:02:34Z` | **Pure-{AND, XOR} Masked Boolean Circuits for NIST PQC Round-3 Candidates QR-UOV and MQOM v2.1/v3** | [`10.5281/zenodo.25180519`](https://doi.org/10.5281/zenodo.25180519) | [`releases/221-pqc-r3-mqom-qruov-masked-circuits/`](releases/221-pqc-r3-mqom-qruov-masked-circuits/) |
 | `v1.19.0` | `2026-12-14T06:47:29Z` | **Pure-{AND, XOR} Masked Boolean Circuits for NIST PQC Round-3 Finalists SDitH, UOV, and MAYO** | [`10.5281/zenodo.25179778`](https://doi.org/10.5281/zenodo.25179778) | [`releases/225-pqc-r3-sdith-mayo-uov-masked-circuits/`](releases/225-pqc-r3-sdith-mayo-uov-masked-circuits/) |

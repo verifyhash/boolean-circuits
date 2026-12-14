@@ -1,0 +1,10 @@
+# sntrup761_z3_mul_a2_ad2_g3_gd2
+# Specification: sntrup761 R/3 ternary multiplication (a * b) mod 3 on 2-bit signed {-1, 0, +1}^2 (9/9 exhaustive)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 3 gates (2 AND, 1 XOR) | AND-Depth: 2 | Gate-Depth: 2
+# Inputs (4, LSB-first): a0, a1, b0, b1
+# Outputs (2, LSB-first): y0, y1
+
+y0 = AND(a0, b0)
+t0 = XOR(a1, b1)
+y1 = AND(y0, t0)

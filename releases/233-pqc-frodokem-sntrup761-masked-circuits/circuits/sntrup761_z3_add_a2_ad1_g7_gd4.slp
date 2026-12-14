@@ -1,0 +1,14 @@
+# sntrup761_z3_add_a2_ad1_g7_gd4
+# Specification: sntrup761 R/3 ternary addition (a + b) mod 3 on 2-bit two's-complement {-1, 0, +1}^2 (9/9 exhaustive)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 7 gates (2 AND, 5 XOR) | AND-Depth: 1 | Gate-Depth: 4
+# Inputs (4, LSB-first): a0, a1, b0, b1
+# Outputs (2, LSB-first): y0, y1
+
+t0 = XOR(a0, b1)
+t1 = XOR(a1, b0)
+y1 = AND(t0, t1)
+t2 = XOR(a0, t1)
+t3 = XOR(b0, t0)
+t4 = AND(t2, t3)
+y0 = XOR(y1, t4)

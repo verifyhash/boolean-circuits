@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-14T11:34:22Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Strongest directly comparable prior result: the bitsliced masked CDT sampler of Abou Haidar, Espitau, Hoffmann, Tibouchi (ePrint 2026/1363, artifact github.com/hoffmanncl/frodo_cdt_sampler). Counting masked_and_core calls in code/gadgets_masked.c gives 68 AND gadgets per bitsliced evaluation for FrodoKEM-640/976 (4 x 15-AND ripple sec_leq + 1 + 3 pivot products + 4 sign-adder ANDs) and 49 for FrodoKEM-1344 (3 x 15 + 1 + 3), with serial AND depth of roughly 65-70 and 49. This confirms the README baseline AND counts; this work has 32/32/27 AND (low-AND) and AD=6 (low-AD). The Knuth-Yao sampler (ePrint 2026/2287) needs L-2 masked ANDs; my own computation of L from the Frodo CDF tables gives 52/51/41 ANDs, which is more than 32/32/27, and it computes a different function. For the sntrup761 gadgets and the FrodoKEM Decode/A2B cores I found no published standalone gate-level netlist or exact AND/depth metric (Land et al., TCHES 2024, report HDL area and randomness only), so those are first-published.",
+  "sources_checked": [
+    "https://eprint.iacr.org/2026/1363 (Abou Haidar, Espitau, Hoffmann, Tibouchi, 'Slicing Bits and Cutting Costs in CDT Sampling' — existence and abstract confirmed via search; full text returned HTTP 403)",
+    "https://github.com/hoffmanncl/frodo_cdt_sampler (code/gadgets_masked.c and masked.h fetched; masked_and_core calls counted: 68 for Frodo-640/976, 49 for Frodo-1344)",
+    "https://eprint.iacr.org/2026/2287 (Abou Haidar, Hoffmann, 'Knuth–Yao masked (Gaussian) sampling', TCHES 2027 — abstract only: L-2 masked ANDs)",
+    "https://eprint.iacr.org/2025/1308 and https://tches.iacr.org/index.php/TCHES/article/view/12911 (Eid et al., masked FrodoKEM CDT sampler — abstract only)",
+    "https://eprint.iacr.org/2025/1065 (Gérard, Guerreau, masked FrodoKEM — abstract only)",
+    "https://eprint.iacr.org/2026/988 (Maskaglia, rejection-based masked Gaussian sampler, <5 masked AND per sample for HAWK — abstract only)",
+    "https://eprint.iacr.org/2026/728 (MAGNET, masked table-less Boolean-circuit Gaussian sampler — search listing only)",
+    "https://eprint.iacr.org/2023/105 and https://artifacts.iacr.org/tches/2024/a5/readme.html (Land, Marotzke, Richter-Brockmann, Güneysu, gate-level masked sntrup761 decapsulation in hardware)",
+    "https://csrc.nist.gov/projects/circuit-complexity/list-of-circuits (NIST circuit list / usnistgov/Circuits: AES, SHA-256, GF(2^m) only; no FrodoKEM or sntrup761)",
+    "https://tches.iacr.org/index.php/TCHES/article/view/11441 and https://eprint.iacr.org/2024/045.pdf (low-latency high-order A2B conversion; no comparable .slp or exact AND/AD metric for these gadgets)",
+    "https://cic.iacr.org/p/1/3/46 (Efficient Boolean-to-Arithmetic Mask Conversion in Hardware — no comparable netlist)"
+  ]
+}

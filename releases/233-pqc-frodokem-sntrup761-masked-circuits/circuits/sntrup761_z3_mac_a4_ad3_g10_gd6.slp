@@ -1,0 +1,17 @@
+# sntrup761_z3_mac_a4_ad3_g10_gd6
+# Specification: sntrup761 R/3 ternary multiply-accumulate (c + a * b) mod 3 on 2-bit two's-complement {-1, 0, +1}^3 (27/27 exhaustive)
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 10 gates (4 AND, 6 XOR) | AND-Depth: 3 | Gate-Depth: 6
+# Inputs (6, LSB-first): a0, a1, b0, b1, c0, c1
+# Outputs (2, LSB-first): y0, y1
+
+m0 = AND(a0, b0)
+t0 = XOR(a1, b1)
+m1 = AND(m0, t0)
+t1 = XOR(m0, c1)
+t2 = XOR(m1, c0)
+y1 = AND(t1, t2)
+t3 = XOR(m0, t2)
+t4 = XOR(c0, t1)
+t5 = AND(t3, t4)
+y0 = XOR(y1, t5)

@@ -1,0 +1,30 @@
+{
+  "title": "Pure-{AND, XOR} Masked Boolean Circuits for FrodoKEM and Streamlined NTRU Prime (sntrup761)",
+  "upload_type": "software",
+  "description": "47 verified pure-{AND, XOR} Boolean circuits (0 NOT, 0 XNOR, 0 dead gates) for ISO/BSI FrodoKEM (FrodoKEM-640/976/1344 16-bit CDT Gaussian samplers down to 32/32/27 AND and AD=6, fused 2-share masked Decode, and 15/16-bit SecA2B/SecB2A cores) and OpenSSH Streamlined NTRU Prime sntrup761 (q=4591 modular arithmetic, factored Barrett reduction, R3_fromRq/Round, Z_3 ternary arithmetic, and constant-time decapsulation control gadgets).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.22.0",
+  "keywords": [
+    "post-quantum cryptography",
+    "FrodoKEM",
+    "sntrup761",
+    "NTRU Prime",
+    "masked Boolean circuits",
+    "CDT Gaussian sampling",
+    "multiplicative complexity"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/pqc-frodokem-sntrup761-masked-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
