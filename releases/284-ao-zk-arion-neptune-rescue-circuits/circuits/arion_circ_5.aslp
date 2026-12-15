@@ -1,0 +1,32 @@
+# arion_circ_5 — Arion circ(1..5) affine layer — Prefix-Elimination Recurrence (0 field muls)
+# inputs: x0 x1 x2 x3 x4
+# outputs: y0 y1 y2 y3 y4
+# consts: none
+# ops: total=27 add=16 sub=3 dbl=8 sqr=0 mul=0 cmul=0 cadd=0 depth=13
+suf3 = x3 + x4
+suf2 = x2 + suf3
+suf1 = x1 + suf2
+sigma = x0 + suf1
+q2 = suf1 + suf2
+q3 = q2 + suf3
+q = q3 + x4
+y0 = q + sigma
+m2_0 = 2 * x0
+m4_0 = 2 * m2_0
+m5_0 = m4_0 + x0
+y1 = q + m5_0
+m2_1 = 2 * x1
+m4_1 = 2 * m2_1
+m5_1 = m4_1 + x1
+t_2 = y1 - sigma
+y2 = t_2 + m5_1
+m2_2 = 2 * x2
+m4_2 = 2 * m2_2
+m5_2 = m4_2 + x2
+t_3 = y2 - sigma
+y3 = t_3 + m5_2
+m2_3 = 2 * x3
+m4_3 = 2 * m2_3
+m5_3 = m4_3 + x3
+t_4 = y3 - sigma
+y4 = t_4 + m5_3

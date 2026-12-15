@@ -1,0 +1,20 @@
+# neptune_sbox_prime_general — Neptune external S-box S'(x0, x1) for arbitrary (alpha, beta, gamma) with c1=beta/alpha, c2=gamma/alpha, c3=alpha^2
+# inputs: x0 x1
+# outputs: y0 y1
+# consts: c1 c2 beta c3
+# ops: total=15 add=4 sub=2 dbl=2 sqr=2 mul=0 cmul=4 cadd=1 depth=11
+d = x0 - x1
+d2 = d ^ 2
+q = c1 * d2
+v = x1 + q
+u = d - v
+t = u + c2
+t2 = t ^ 2
+w = beta * t2
+v2 = 2 * v
+v4 = 2 * v2
+z1 = d + v4
+s1 = z1 + w
+s0 = s1 + u
+y1 = c3 * s1
+y0 = c3 * s0

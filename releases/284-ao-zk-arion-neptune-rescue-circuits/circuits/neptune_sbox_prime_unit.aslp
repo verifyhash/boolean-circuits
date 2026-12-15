@@ -1,0 +1,16 @@
+# neptune_sbox_prime_unit — Neptune external S-box S'(x0, x1) for alpha=beta=1 (ePrint 2021/1695)
+# inputs: x0 x1
+# outputs: y0 y1
+# consts: gamma
+# ops: total=11 add=4 sub=2 dbl=2 sqr=2 mul=0 cmul=0 cadd=1 depth=8
+d = x0 - x1
+q = d ^ 2
+v = x1 + q
+u = d - v
+t = u + gamma
+w = t ^ 2
+v2 = 2 * v
+v4 = 2 * v2
+s = d + v4
+y1 = s + w
+y0 = y1 + u

@@ -1,0 +1,48 @@
+# arion_circ_8 — Arion circ(1..8) affine layer — Recursive Half-Circulant Decomposition (0 field muls)
+# inputs: x0 x1 x2 x3 x4 x5 x6 x7
+# outputs: y0 y1 y2 y3 y4 y5 y6 y7
+# consts: none
+# ops: total=43 add=20 sub=17 dbl=6 sqr=0 mul=0 cmul=0 cadd=0 depth=8
+a0 = x0 + x4
+e0 = x4 - x0
+a1 = x1 + x5
+e1 = x5 - x1
+a2 = x2 + x6
+e2 = x6 - x2
+a3 = x3 + x7
+e3 = x7 - x3
+aa = a0 + a2
+bb = a1 + a3
+ee0 = a2 - a0
+ee1 = a3 - a1
+s = aa + bb
+s2 = 2 * s
+s4 = 2 * s2
+uu = s4 + bb
+vv = s4 + aa
+dd0 = ee1 + ee0
+dd1 = ee1 - ee0
+u0 = uu + dd0
+u2 = uu - dd0
+u1 = vv + dd1
+u3 = vv - dd1
+p01 = e0 + e1
+p23 = e2 + e3
+q01 = e1 - e0
+q23 = e3 - e2
+h0 = p23 + p01
+d0 = 2 * h0
+h1 = p23 + q01
+d1 = 2 * h1
+h2 = p23 - p01
+d2 = 2 * h2
+h3 = q23 - p01
+d3 = 2 * h3
+y0 = u0 + d0
+y4 = u0 - d0
+y1 = u1 + d1
+y5 = u1 - d1
+y2 = u2 + d2
+y6 = u2 - d2
+y3 = u3 + d3
+y7 = u3 - d3

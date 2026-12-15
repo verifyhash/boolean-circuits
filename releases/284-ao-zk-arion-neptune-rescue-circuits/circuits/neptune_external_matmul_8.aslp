@@ -1,0 +1,27 @@
+# neptune_external_matmul_8 — Neptune t=8 external linear layer M_E^(8) matching HorizenLabs neptune.rs
+# inputs: x0 x1 x2 x3 x4 x5 x6 x7
+# outputs: e_y0 o_y0 e_y1 o_y3 e_y2 o_y2 e_y3 o_y1
+# consts: none
+# ops: total=22 add=18 sub=0 dbl=4 sqr=0 mul=0 cmul=0 cadd=0 depth=4
+e_t01 = x0 + x2
+e_t23 = x4 + x6
+e_s = e_t01 + e_t23
+e_u0 = e_s + x0
+e_u2 = e_s + x4
+e_y0 = e_u0 + e_t01
+e_y2 = e_u2 + e_t23
+e_d1 = 2 * x2
+e_y1 = e_u2 + e_d1
+e_d3 = 2 * x6
+e_y3 = e_u0 + e_d3
+o_t01 = x7 + x5
+o_t23 = x3 + x1
+o_s = o_t01 + o_t23
+o_u0 = o_s + x7
+o_u2 = o_s + x3
+o_y0 = o_u0 + o_t01
+o_y2 = o_u2 + o_t23
+o_d1 = 2 * x5
+o_y1 = o_u2 + o_d1
+o_d3 = 2 * x1
+o_y3 = o_u0 + o_d3

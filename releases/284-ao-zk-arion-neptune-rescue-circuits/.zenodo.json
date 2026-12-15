@@ -1,0 +1,35 @@
+{
+  "title": "Short Addition Chains and Low-Operation Algebraic Circuits for Arithmetization-Oriented Primitives (Arion, Neptune, Rescue-Prime)",
+  "upload_type": "software",
+  "description": "19 verified prime-field addition chains for Arion GTDS (9 BN254/BLS12-381 Table 1 inverse exponents) and 10 complementary ZK curve inverse S-box exponents absent from additionchains.com (all strictly beating mmcloughlin/addchain by 6 to 13 operations, saving 167 total ops; secp256k1 F_p 5^-1 in 269 ops = 254S+15M with 0 extra squarings), plus 9 verified 0-dead-gate algebraic SLPs for Neptune (external S-box S' cut from 13 to 8 linear ops unit and 7 to 4 cmuls general; M_E^(8) cut from 30 to 22 ops) and Arion circ(1..n) (0-multiplication recursive half-circulant circuits: 10/14/27/34/43/116 ops for n=3,4,5,6,8,16).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.40.0",
+  "keywords": [
+    "arithmetization-oriented cryptography",
+    "zero-knowledge proofs",
+    "addition chains",
+    "Arion",
+    "Neptune",
+    "Rescue-Prime",
+    "BN254",
+    "BLS12-381",
+    "Pallas",
+    "Vesta",
+    "secp256k1",
+    "straight-line programs"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/ao-zk-arion-neptune-rescue-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

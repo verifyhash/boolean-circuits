@@ -1,0 +1,19 @@
+# arion_circ_4 — Arion circ(1, 2, 3, 4) affine layer — Half-Circulant Decomposition (0 field muls)
+# inputs: x0 x1 x2 x3
+# outputs: y0 y1 y2 y3
+# consts: none
+# ops: total=14 add=8 sub=5 dbl=1 sqr=0 mul=0 cmul=0 cadd=0 depth=5
+a = x0 + x2
+b = x1 + x3
+e0 = x2 - x0
+e1 = x3 - x1
+s = a + b
+s2 = 2 * s
+u = s2 + b
+v = s2 + a
+d0 = e1 + e0
+d1 = e1 - e0
+y0 = u + d0
+y2 = u - d0
+y1 = v + d1
+y3 = v - d1

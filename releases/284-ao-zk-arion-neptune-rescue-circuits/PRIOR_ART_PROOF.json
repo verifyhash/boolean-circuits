@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-15T02:11:31Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "For the chains: mmcloughlin/addchain `addchain search` (https://github.com/mmcloughlin/addchain). I re-ran it locally and got exactly the stated baselines (302,304,303,304,302,306,305,304,305,307,305,301,299,296,295,301,303,278,300). I found no published shorter chain for any of these 19 exponents, and additionchains.com lists different exponents. For Neptune: the HorizenLabs/poseidon2 neptune.rs reference code. Its external_matmul_8 uses 22 add + 8 dbl = 30 ops, which I confirmed. Its external_sbox_prime uses about 13–15 linear ops by my count, against 8 here. For the Arion circ(1..n) layer: the Arion paper's recurrence, about 18/49/120 ops for n=4/8/16. I found no published gate-level netlist with fewer ops for any of these primitives.",
+  "sources_checked": [
+    "https://www.arxiv.org/pdf/2303.04639 (Arion, Roy-Steiner-Trevisani, ToSC 2024)",
+    "https://eprint.iacr.org/2026/1842 (Arion updated version, Campa-Roy-Steiner-Trevisani 2026)",
+    "https://eprint.iacr.org/2021/1695 and https://tosc.iacr.org/index.php/ToSC/article/view/9849 (Neptune, ToSC 2022)",
+    "https://raw.githubusercontent.com/HorizenLabs/poseidon2/main/plain_implementations/src/neptune/neptune.rs (external_sbox_prime / external_matmul_8 baseline)",
+    "https://docs.rs/p3-poseidon2/0.5.2/src/p3_poseidon2/external.rs.html (Plonky3 apply_mat4)",
+    "https://github.com/mmcloughlin/addchain (re-ran addchain search locally on all 19 exponents)",
+    "https://sources.debian.org/src/addchain/0.4.0-3/doc/results.md",
+    "https://arxiv.org/pdf/2501.18780 (Gotta Hash 'Em All, ZK hash speedups)",
+    "https://eprint.iacr.org/2023/323 (Poseidon2)"
+  ]
+}
