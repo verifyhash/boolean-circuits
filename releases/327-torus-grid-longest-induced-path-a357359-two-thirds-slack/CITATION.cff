@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "A sharper upper bound for induced paths in the n X n torus grid, n divisible by 3"
+type: dataset
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.43.0"
+doi: "10.5281/zenodo.25235259"
+repository-code: "https://github.com/verifyhash/boolean-circuits"
+license: MIT
+date-released: "2026-12-15"

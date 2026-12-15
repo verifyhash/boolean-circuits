@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-15T11:26:19Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A357359 (https://oeis.org/A357359, b-file https://oeis.org/A357359/b357359.txt): exact terms end at a(9) = 50 and the strongest general upper bound listed is a(n) <= floor((2n^2 - 1)/3) = 2n^2/3 - 1 for 3|n (matching the torus decycling bound n^2 - ceil((n^2 + 2)/3) of Pike and Zou 2005); README also notes an earlier internal VerifyHash bound of 2n^2/3 - ceil((n + 3)/9), which this theorem strictly improves for all listed n = 24..48.",
+  "sources_checked": [
+    "https://oeis.org/A357359",
+    "https://oeis.org/A357359/b357359.txt",
+    "https://oeis.org/A357358",
+    "https://oeis.org/A331968",
+    "https://arxiv.org/abs/2301.01152",
+    "https://arxiv.org/abs/2505.13640",
+    "https://arxiv.org/abs/2610.20034",
+    "https://zenodo.org/api/records?q=A357359&size=20"
+  ]
+}

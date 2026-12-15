@@ -1,0 +1,18 @@
+{
+  "title": "A sharper upper bound for induced paths in the n X n torus grid, n divisible by 3",
+  "upload_type": "dataset",
+  "description": "Proof that an induced path in the n X n torus grid graph (OEIS A357359) has at most 2n^2/3 - ceil((2n-3)/9) cells for every n divisible by 3, n >= 6, for example a(24) <= 379 and a(48) <= 1525. Includes a zero-dependency verifier that cross-checks each step.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.43.0",
+  "license": "MIT",
+  "keywords": [
+    "induced path",
+    "torus grid graph",
+    "OEIS A357359",
+    "graph theory"
+  ]
+}
