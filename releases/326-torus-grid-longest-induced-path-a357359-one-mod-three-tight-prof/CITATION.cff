@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Tight row profiles and a sharper upper bound for induced paths in the n X n torus grid, n = 1 mod 3"
+type: dataset
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.42.0"
+doi: "10.5281/zenodo.25235198"
+repository-code: "https://github.com/verifyhash/boolean-circuits"
+license: MIT
+date-released: "2026-12-15"

@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-15T11:25:36Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A357359 (https://oeis.org/A357359) lists exact values only for a(3..9) = 5, 8, 14, 21, 28, 39, 50 and general upper bound a(n) <= floor((2n^2-1)/3) (matching the induced-forest bound n^2 - ceil((n^2+2)/3) = (2n^2-2)/3 for n = 1 mod 3 from Pike & Zou, 'Decycling Cartesian Products of Two Cycles', SIAM J. Discrete Math. 2005, https://doi.org/10.1137/S0895480103425013); an earlier VerifyHash dataset (torus-grid-longest-induced-path-a357359-one-mod-three-upper) gave 2n(n-1)/3 - 1 + floor((2n+4)/5), which this theorem strictly beats by 1 for all n = 1 (mod 3) with n = 1, 3, 4 (mod 5).",
+  "sources_checked": [
+    "https://oeis.org/A357359",
+    "https://oeis.org/search?q=id:A357359&fmt=json",
+    "https://oeis.org/A357358",
+    "https://oeis.org/A331968",
+    "https://doi.org/10.1137/S0895480103425013",
+    "https://arxiv.org/abs/2301.01152",
+    "https://arxiv.org/abs/2610.20034",
+    "https://arxiv.org/abs/2611.26640"
+  ]
+}

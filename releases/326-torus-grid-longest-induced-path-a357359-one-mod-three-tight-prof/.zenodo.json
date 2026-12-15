@@ -1,0 +1,18 @@
+{
+  "title": "Tight row profiles and a sharper upper bound for induced paths in the n X n torus grid, n = 1 mod 3",
+  "upload_type": "dataset",
+  "description": "Proof that an induced path in the n X n torus grid graph (OEIS A357359) has at most 2n(n-1)/3 - 1 + floor((2n+1)/5) cells for every n = 1 mod 3, n >= 7, for example a(19) <= 234 and a(28) <= 514. Includes a zero-dependency verifier that cross-checks each step.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.42.0",
+  "license": "MIT",
+  "keywords": [
+    "induced path",
+    "torus grid graph",
+    "OEIS A357359",
+    "graph theory"
+  ]
+}
