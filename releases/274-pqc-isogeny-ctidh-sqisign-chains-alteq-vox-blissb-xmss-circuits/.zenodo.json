@@ -1,0 +1,36 @@
+{
+  "title": "Prime-Field Addition Chains for Isogeny PQC (CSIDH-512, CTIDH, dCTIDH, SQIsign) and Low-Depth Boolean Circuits for ALTEQ, VOX/FOX, BLISS-B, and XMSS/LMS",
+  "upload_type": "software",
+  "description": "33 verified constant-time prime-field addition chains for CSIDH-512, CTIDH-512/1024/2048, dCTIDH-2047, SQIsign2D-West, NIST R2/R3 SQIsign, ALTEQ, and VOX/FOX (cutting up to 56 field ops / 55 multiplications on CTIDH/dCTIDH and 4 multiplications on SQIsign p27500), plus 23 verified {AND, XOR, XNOR} Boolean-masking-ready circuits (0 NOT, 0 dead gates) including a 64-round FIPS 180-4 SHA-256 compression circuit at AND-depth 505 (3.18x lower than NIST/Bristol AD=1,607).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.46.0",
+  "keywords": [
+    "post-quantum cryptography",
+    "isogeny cryptography",
+    "CTIDH",
+    "CSIDH",
+    "SQIsign",
+    "addition chains",
+    "boolean circuits",
+    "AND-depth",
+    "SHA-256",
+    "ALTEQ",
+    "VOX",
+    "BLISS-B",
+    "XMSS"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/pqc-isogeny-ctidh-sqisign-chains-alteq-vox-blissb-xmss-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

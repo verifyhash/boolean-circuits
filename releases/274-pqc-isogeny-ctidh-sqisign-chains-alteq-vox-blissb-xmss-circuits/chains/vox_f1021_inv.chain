@@ -1,0 +1,21 @@
+# vox_f1021_inv
+# Specification: VOX-192 (F_1021) constant-time field inversion x^(1019) mod 1021
+# Prime p (10 bits): 0x3fd
+# Exponent E (10 bits): 0x3fb
+# Metrics: 8 SQR + 5 MUL = 13 total field operations (0 dead steps)
+# Input: r0 = x
+# Output: r13 = x^E mod p
+
+r1 = SQR(r0)
+r2 = SQR(r1)
+r3 = SQR(r2)
+r4 = SQR(r3)
+r5 = SQR(r4)
+r6 = MUL(r5, r4)
+r7 = MUL(r6, r0)
+r8 = MUL(r7, r6)
+r9 = SQR(r8)
+r10 = SQR(r9)
+r11 = SQR(r10)
+r12 = MUL(r11, r9)
+r13 = MUL(r12, r7)

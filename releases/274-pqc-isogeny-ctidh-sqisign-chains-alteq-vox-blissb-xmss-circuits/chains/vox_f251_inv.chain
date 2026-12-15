@@ -1,0 +1,18 @@
+# vox_f251_inv
+# Specification: VOX-128 / FOX-I (F_251) constant-time field inversion x^(249) mod 251
+# Prime p (8 bits): 0xfb
+# Exponent E (8 bits): 0xf9
+# Metrics: 6 SQR + 4 MUL = 10 total field operations (0 dead steps)
+# Input: r0 = x
+# Output: r10 = x^E mod p
+
+r1 = SQR(r0)
+r2 = SQR(r1)
+r3 = SQR(r2)
+r4 = SQR(r3)
+r5 = MUL(r4, r0)
+r6 = MUL(r5, r4)
+r7 = SQR(r6)
+r8 = MUL(r7, r5)
+r9 = SQR(r8)
+r10 = MUL(r9, r8)

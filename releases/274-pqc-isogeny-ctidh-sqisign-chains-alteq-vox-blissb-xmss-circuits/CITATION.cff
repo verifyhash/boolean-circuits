@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Prime-Field Addition Chains for Isogeny PQC (CSIDH-512, CTIDH, dCTIDH, SQIsign) and Low-Depth Boolean Circuits for ALTEQ, VOX/FOX, BLISS-B, and XMSS/LMS"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.46.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/verifyhash/boolean-circuits"
+doi: "10.5281/zenodo.25241550"

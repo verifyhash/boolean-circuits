@@ -1,0 +1,24 @@
+# fox_f4093_inv
+# Specification: FOX-III (F_4093) constant-time field inversion x^(4091) mod 4093
+# Prime p (12 bits): 0xffd
+# Exponent E (12 bits): 0xffb
+# Metrics: 11 SQR + 5 MUL = 16 total field operations (0 dead steps)
+# Input: r0 = x
+# Output: r16 = x^E mod p
+
+r1 = SQR(r0)
+r2 = SQR(r1)
+r3 = SQR(r2)
+r4 = SQR(r3)
+r5 = SQR(r4)
+r6 = SQR(r5)
+r7 = SQR(r6)
+r8 = SQR(r7)
+r9 = SQR(r8)
+r10 = MUL(r9, r6)
+r11 = MUL(r10, r3)
+r12 = SQR(r11)
+r13 = MUL(r12, r0)
+r14 = SQR(r13)
+r15 = MUL(r14, r13)
+r16 = MUL(r15, r11)

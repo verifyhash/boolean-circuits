@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-15T13:52:18Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "CTIDH/CSIDH chains: high-ctidh-20210523 (Banegas et al., TCHES 2021) achieves fp_inv 507S+97M=604 (512), 1014S+174M=1188 (1024), 2041S+317M=2358 (2048) and fp_sqrt 506S+96M=602 (512), 1013S+174M=1187 (1024), 2040S+316M=2356 (2048). dCTIDH-2047 chains: PaZeZeVaAt/dCTIDH (Campos et al., TCHES 2025, ePrint 2025/107) achieves fp_inv 2359-2372 (319-330M) and fp_sqrt 2296-2347 (256-309M). SQIsign R2/R3 chains: SQISign/the-sqisign binary repunit pow_ones achieves p5248 (exp3div4 261, inv 264, is_square 263), p324_3 (334, 337, 336), p65376 (394, 397, 396), p27500 (518, 521, 520), p664_17 (680, 683, 682). Explicit 2-input SHA-256 compression Boolean netlists: NIST usnistgov/Circuits (22,632 AND, AD=1,607, GD=5,458) and Bristol Fashion sha256.txt (22,573 AND, 110,644 XOR, AD=1,607); depth-oriented MPC synthesis frameworks (TinyGMW CCS 2015, ShallowCC ESORICS 2016, SynCirc ePrint 2026/561 with multi-input ANDs) explore depth tradeoffs, with no published explicit 2-input {AND, XOR, XNOR} SHA-256 compression netlist at AD <= 505 found. ALTEQ, VOX/FOX, BLISS-B CDT/Bernoulli, and XMSS WOTS+ checksum have no directly comparable published {AND, XOR, XNOR} gate-level netlists.",
+  "sources_checked": [
+    "https://ctidh.isogeny.org/ (Banegas et al., CTIDH: faster constant-time CSIDH, IACR TCHES 2021(4):351-387; high-ctidh-20210523)",
+    "https://eprint.iacr.org/2025/107 and https://github.com/PaZeZeVaAt/dCTIDH (Campos et al., dCTIDH: Fast & Deterministic CTIDH, IACR TCHES 2025)",
+    "https://github.com/SQISign/the-sqisign and https://github.com/SQISign/sqisign2d-west-ac24 (Basso et al., SQIsign2D-West, ASIACRYPT 2024 / ePrint 2024/760; SQIsign NIST R2 & R3)",
+    "https://eprint.iacr.org/2026/2221 (Ray, Dimension-4 SQIsign at Round-3 Parameters, 2026)",
+    "https://eprint.iacr.org/2019/837 (Cervantes-Vazquez et al., Stronger and Faster Side-Channel Protections for CSIDH, LATINCRYPT 2019)",
+    "https://github.com/mmcloughlin/addchain and https://github.com/JJChiDguez/csidh_withstrategies (cryptographic addition-chain & CSIDH repositories)",
+    "https://github.com/usnistgov/Circuits (NIST Circuit Complexity Project: SHA-256 IV256+input512, 22,632 AND, AD=1,607, GD=5,458)",
+    "https://homes.esat.kuleuven.be/~nsmart/MPC/ (Bristol Fashion MPC Circuits: sha256.txt, 22,573 AND, 110,644 XOR, AD=1,607)",
+    "https://eprint.iacr.org/2026/561 (Patra et al., SynCirc: Efficient Synthesis of Depth-Optimized Circuits from High-Level Languages, IEEE TC 2026; plus Demmler et al. TinyGMW CCS 2015 and Buscher et al. ShallowCC ESORICS 2016)"
+  ]
+}
