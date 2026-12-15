@@ -1,0 +1,37 @@
+{
+  "title": "Low-AND and Low-Depth Boolean Circuits for Binius Binary Tower Fields, Grøstl-256, LatticeFold/Goldilocks, LaBRADOR, and TUOV",
+  "upload_type": "software",
+  "description": "24 verified zero-NOT straight-line Boolean circuits (5 pure {XOR}, 18 pure {AND, XOR}, 1 {AND, XOR, XNOR}; 0 NOT, 0 dead gates, 0 unused inputs) for Binius Wiedemann binary tower fields T_3..T_7 (GF(2^8)..GF(2^128)), Grøstl-256, LatticeFold/Goldilocks (p = 2^64 - 2^32 + 1), LaBRADOR (q = 2^32 - 5), and TUOV. Highlights: AD=1 CRT multipliers in 24/60/135/300/669 ANDs (-69.4% vs Karatsuba 2,187 at T_7); tower-norm descent inverters in 32/104/284/689/1,589 ANDs (-51.4% vs Karatsuba tower descent at T_7); T_7 Frobenius squaring in 591 XORs; Grøstl MixBytes in 384 XORs (-11.1% vs 432 spec byte-Horner) and 536 XORs at exact D_min=5 plus full 512-bit round core (2,048 ANDs, AD=5) verified end-to-end against official SHA-3 Grøstl-256 KATs; CSA-parallel shifted-Sklansky Goldilocks (AD=8 vs 14) and LaBRADOR (AD=7 vs 12) modular adders plus Solinas reducers (318/161 ANDs); TUOV 2x2 block inversion over GF(16)/GF(256) in 59/176 ANDs.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.45.0",
+  "keywords": [
+    "Boolean circuits",
+    "multiplicative complexity",
+    "AND depth",
+    "Binius",
+    "binary tower fields",
+    "Grøstl-256",
+    "Goldilocks",
+    "LatticeFold",
+    "LaBRADOR",
+    "TUOV",
+    "post-quantum cryptography",
+    "zero-knowledge proofs",
+    "MPC",
+    "masking"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/binius-tower-grostl-latticefold-tuov-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

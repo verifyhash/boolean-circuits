@@ -1,0 +1,18 @@
+# Circuit: binius_t3_to_aes_iso (Binius Tower)
+# Function: Field isomorphism Binius T_3 -> GF(2^8)_AES
+# Metrics: inputs=8 outputs=8 gates=12 AND=0 XOR=12 XNOR=0 NOT=0 AD=0 GD=4
+# Basis: {XOR}
+inputs 8
+outputs w13 w14 w8 w10 w16 w17 w18 w19
+w8 = XOR x1 x3
+w9 = XOR x4 x5
+w10 = XOR x7 w8
+w11 = XOR x6 w9
+w12 = XOR x2 w10
+w13 = XOR x0 w11
+w14 = XOR x4 x6
+w15 = XOR x1 x2
+w16 = XOR x7 w15
+w17 = XOR w9 w12
+w18 = XOR x3 w11
+w19 = XOR x6 w12
