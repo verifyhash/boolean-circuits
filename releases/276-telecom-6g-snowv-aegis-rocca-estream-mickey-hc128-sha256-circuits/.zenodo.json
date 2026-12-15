@@ -1,0 +1,36 @@
+{
+  "title": "Zero-NOT Boolean Circuits for FIPS 180-4 (SHA-256/512), 5G/6G Telecom (SNOW-V, Rocca-S), IETF CFRG (AEGIS-128L/256), eSTREAM (MICKEY 2.0, HC-128), ISO/IEC 29192-5 (Lesamnta-LW) & Quark",
+  "upload_type": "software",
+  "description": "35 machine-verified zero-NOT straight-line program (.slp) Boolean circuits across FIPS 180-4 SHA-256/512, SNOW-V, Rocca-S, AEGIS-128L/256, MICKEY 2.0, HC-128, Lesamnta-LW, and U/D/S/C-Quark, reducing SHA-256 to 22,266 AND (-307 vs Bristol, -366 vs NIST) / AD=507 (3.17x below 1,607), fixed-IV SHA-256 to 21,884 AND (-501 vs NIST), and SHA-512 to 57,566 AND (-381 vs Bristol) / AD=720 (4.59x below 3,303), all verified against 11 official primary-source KAT suites.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.39.0",
+  "keywords": [
+    "Boolean circuits",
+    "straight-line program",
+    "multiplicative complexity",
+    "SHA-256",
+    "SHA-512",
+    "SNOW-V",
+    "Rocca-S",
+    "AEGIS-128L",
+    "AEGIS-256",
+    "MICKEY 2.0",
+    "HC-128",
+    "Lesamnta-LW",
+    "Quark"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/telecom-6g-snowv-aegis-rocca-estream-mickey-hc128-sha256-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

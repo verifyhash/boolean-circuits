@@ -1,0 +1,19 @@
+# quark_h
+# Quark degree-4 filter nonlinear kernel h factorized (6 AND, exact AD=2, pure {AND,XOR})
+# Basis: {AND, XOR} (0 NOT, 0 dead gates) | Bit order: 6 tap bits (a,b,c,d,e,L)
+# Metrics: total=13 (AND=6, XOR=7, XNOR=0, NOT=0), GD=5, AD=2
+INPUTS x0 x1 x2 x3 x4 x5
+t0 = AND x0 x2
+t1 = XOR x0 x2
+t2 = XOR x4 t1
+t3 = AND x3 t2
+t4 = XOR x1 x3
+t5 = XOR x4 t4
+t6 = AND t0 t5
+t7 = AND x1 x5
+t8 = AND x2 x4
+t9 = AND t7 t8
+t10 = XOR t3 t6
+t11 = XOR t7 t9
+t12 = XOR t10 t11
+OUTPUTS t12

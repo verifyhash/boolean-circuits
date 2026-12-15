@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-15T01:49:44Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "SHA-256 (768->256): Bristol Fashion MPC-Circuits sha256.txt, 22,573 AND / AD 1,607, with 1,856 NOT (Goldfeder adders, Campanelli et al. CCS 2017). NIST usnistgov/Circuits sha256-iv256+input512.slp has 22,632 AND / AD 1,607. Fixed-IV SHA-256: NIST sha256-input512.slp, 22,385 AND / AD 1,604. SHA-512: Bristol sha512.txt, 57,947 AND / AD 3,303. I found no published gate-level SHA-256 or SHA-512 netlist with fewer AND gates or lower AND-depth. Rosenbaum, ePrint 2026/3158, gives the exact AND cost of each SHA-256 addition taken in isolation but, from what I could read, no full compression-function netlist. I found no published .slp/gate-level netlists for SNOW-V, Rocca-S, AEGIS, MICKEY 2.0, HC-128, Lesamnta-LW or Quark (greenfield). The AES S-box is credited to Boyar–Peralta, and the smaller Maximov–Ekdahl S-box (TCHES 2019) is acknowledged.",
+  "sources_checked": [
+    "https://github.com/usnistgov/Circuits (data/slp/sha/sha256-iv256+input512.slp, sha256-input512.slp; cited baseline)",
+    "https://nigelsmart.github.io/MPC-Circuits/ (Bristol Fashion sha256.txt 22,573 AND / sha512.txt 57,947 AND)",
+    "https://www.github.com/matteocam/sha256-circuit (Campanelli et al. CCS 2017 AND-optimized SHA-256 circuits)",
+    "https://eprint.iacr.org/2026/3158 (I. Rosenbaum, Exact multiplicative complexity of multi-operand addition and bit heaps, Dec 2026; PDF fetch returned 403, so only the abstract and search snippets were read)",
+    "https://arxiv.org/pdf/2310.09621 (Prime Match: cites SHA-256 as ~22K AND, depth 1607)",
+    "https://www.usenix.net/system/files/conference/usenixsecurity16/sec16_paper_giacomelli.pdf (ZKBoo SHA-256 circuit)",
+    "https://github.com/icedmoca/qSHA256 (22,696 AND figure for 64-round compression)",
+    "https://csrc.nist.gov/projects/circuit-complexity",
+    "https://www.aumasson.jp/quark/quark_full.pdf (Quark spec, f/h ANF)",
+    "https://eprint.iacr.org/2024/513.pdf (quantum SHA-2 adders; not comparable)"
+  ]
+}
