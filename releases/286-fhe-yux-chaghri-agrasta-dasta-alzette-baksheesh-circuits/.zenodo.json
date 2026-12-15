@@ -1,0 +1,36 @@
+{
+  "title": "FHE/MPC Transciphering Wave 2 & Lightweight Primitives (YuX-8, Chaghri, Alzette/SPARKLE, BAKSHEESH, Agrasta, Dasta-5) Zero-NOT Boolean Circuits",
+  "upload_type": "software",
+  "description": "29 machine-verified zero-NOT straight-line Boolean circuits across YuX-8 (24-AND GF(2^8) CRT, 96-AND AD=2 decSbox), Chaghri (22-AND GF(2^7) CRT, 374-AND AD=1 GF(2^63) tower-Lagrange, 1122-AND AD=1 fused 189-bit step), Alzette/SPARKLE (124-AND AD=80 and 689-AND AD=20 exact algebraic-degree depth), BAKSHEESH (3-AND AD=1 S/S^-1, 3360-AND AD=35 full 35-round cipher), and Agrasta/Dasta-5 (zero-NOT chi layers), certified against five primary-source KAT suites.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.41.0",
+  "keywords": [
+    "Boolean circuits",
+    "FHE transciphering",
+    "MPC",
+    "YuX",
+    "Chaghri",
+    "Alzette",
+    "SPARKLE",
+    "BAKSHEESH",
+    "Agrasta",
+    "Dasta",
+    "multiplicative complexity",
+    "AND depth",
+    "finite field multiplication"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/fhe-yux-chaghri-agrasta-dasta-alzette-baksheesh-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# baksheesh_sbox
+# BAKSHEESH 4-bit quadratic S-box (IACR ToSC 2023, 3 AND, AD=1, 0 NOT)
+# Basis: {AND, XOR, XNOR} (0 NOT, 0 dead gates) | Bit order: LSB-first
+# Metrics: total=13 (AND=3, XOR=8, XNOR=2, NOT=0), GD=3, AD=1
+INPUTS x0 x1 x2 x3
+t0 = AND x0 x2
+t1 = AND x1 x2
+t2 = AND x0 x1
+t3 = XOR x0 x3
+t4 = XOR x1 x3
+t5 = XOR t0 t1
+t6 = XOR t3 x1
+t7 = XNOR t0 t6
+t8 = XNOR t1 t3
+t9 = XOR t4 t5
+t10 = XOR x2 x3
+t11 = XOR t0 t2
+t12 = XOR t10 t11
+OUTPUTS t7 t8 t9 t12
