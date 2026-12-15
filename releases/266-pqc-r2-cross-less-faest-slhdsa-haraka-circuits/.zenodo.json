@@ -1,0 +1,35 @@
+{
+  "title": "Masked Boolean Circuits for NIST PQC Round-2 Signatures (CROSS, LESS, FAEST v2), FIPS 205 SLH-DSA WOTS+, and SPHINCS+ Haraka-256/512",
+  "upload_type": "software",
+  "description": "46 verified 0-NOT Boolean SLP circuits (29 pure {AND, XOR} and 17 {AND, XOR, XNOR}) for CROSS (GF(127)/Z_7/GF(509)/Z_127), LESS (29-AND AD=3 self-dual GF(127) inverter and RREF gadgets), FAEST v2 (Rijndael-192/256 rounds, key schedules, and complete EM OWFs), FIPS 205 SLH-DSA WOTS+ polarity-invariant checksums (124/188/252 AND), and SPHINCS+ Haraka-256/512 v2 (output-cone pruned 608-S-box Haraka-512, 17,024 AND).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.38.0",
+  "keywords": [
+    "post-quantum cryptography",
+    "boolean circuits",
+    "multiplicative complexity",
+    "masking",
+    "CROSS",
+    "LESS",
+    "FAEST",
+    "Rijndael-256",
+    "SLH-DSA",
+    "FIPS 205",
+    "WOTS+",
+    "Haraka"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/pqc-r2-cross-less-faest-slhdsa-haraka-circuits/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

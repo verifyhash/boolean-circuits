@@ -1,0 +1,25 @@
+# less_gf127_is_nonzero_a6_ad3_g18_gd6
+# Specification: LESS GF(127) constant-time nonzero pivot indicator [x != 0], x in [0,126]
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 18 gates (6 AND, 12 XOR, 0 XNOR, 0 NOT) | AND-Depth: 3 | Gate-Depth: 6
+# Inputs (7): x0, x1, x2, x3, x4, x5, x6
+# Outputs (1): nz
+
+t0 = XOR(x0, x1)
+t1 = AND(x0, x1)
+t2 = XOR(t0, t1)
+t3 = XOR(x2, x3)
+t4 = AND(x2, x3)
+t5 = XOR(t3, t4)
+t6 = XOR(x4, x5)
+t7 = AND(x4, x5)
+t8 = XOR(t6, t7)
+t9 = XOR(t2, t5)
+t10 = AND(t2, t5)
+t11 = XOR(t9, t10)
+t12 = XOR(x6, t8)
+t13 = AND(x6, t8)
+t14 = XOR(t12, t13)
+t15 = XOR(t11, t14)
+t16 = AND(t11, t14)
+nz = XOR(t15, t16)

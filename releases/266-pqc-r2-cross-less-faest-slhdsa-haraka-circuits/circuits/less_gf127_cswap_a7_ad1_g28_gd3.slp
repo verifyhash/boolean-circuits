@@ -1,0 +1,35 @@
+# less_gf127_cswap_a7_ad1_g28_gd3
+# Specification: LESS GF(127) masked RREF conditional row-element swap, 7 AND, AD=1
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 28 gates (7 AND, 21 XOR, 0 XNOR, 0 NOT) | AND-Depth: 1 | Gate-Depth: 3
+# Inputs (15): sel, a0, a1, a2, a3, a4, a5, a6, b0, b1, b2, b3, b4, b5, b6
+# Outputs (14): oa0, oa1, oa2, oa3, oa4, oa5, oa6, ob0, ob1, ob2, ob3, ob4, ob5, ob6
+
+t0 = XOR(a0, b0)
+t1 = AND(sel, t0)
+t2 = XOR(a1, b1)
+t3 = AND(sel, t2)
+t4 = XOR(a2, b2)
+t5 = AND(sel, t4)
+t6 = XOR(a3, b3)
+t7 = AND(sel, t6)
+t8 = XOR(a4, b4)
+t9 = AND(sel, t8)
+t10 = XOR(a5, b5)
+t11 = AND(sel, t10)
+t12 = XOR(a6, b6)
+t13 = AND(sel, t12)
+oa0 = XOR(a0, t1)
+oa1 = XOR(a1, t3)
+oa2 = XOR(a2, t5)
+oa3 = XOR(a3, t7)
+oa4 = XOR(a4, t9)
+oa5 = XOR(a5, t11)
+oa6 = XOR(a6, t13)
+ob0 = XOR(b0, t1)
+ob1 = XOR(b1, t3)
+ob2 = XOR(b2, t5)
+ob3 = XOR(b3, t7)
+ob4 = XOR(b4, t9)
+ob5 = XOR(b5, t11)
+ob6 = XOR(b6, t13)

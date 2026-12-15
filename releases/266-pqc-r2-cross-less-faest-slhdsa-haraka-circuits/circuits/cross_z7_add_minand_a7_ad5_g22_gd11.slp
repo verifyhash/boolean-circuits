@@ -1,0 +1,29 @@
+# cross_z7_add_minand_a7_ad5_g22_gd11
+# Specification: CROSS R-SDP restricted-exponent addition (a + b) mod 7, a,b in [0,6]
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 22 gates (7 AND, 15 XOR, 0 XNOR, 0 NOT) | AND-Depth: 5 | Gate-Depth: 11
+# Inputs (6): a0, a1, a2, b0, b1, b2
+# Outputs (3): s0, s1, s2
+
+t0 = XOR(a0, b0)
+t1 = AND(a0, b0)
+t2 = XOR(a1, b1)
+t3 = XOR(t1, t2)
+t4 = XOR(a1, t1)
+t5 = XOR(b1, t1)
+t6 = AND(t4, t5)
+t7 = XOR(t1, t6)
+t8 = XOR(a2, b2)
+t9 = XOR(t7, t8)
+t10 = XOR(a2, t7)
+t11 = XOR(b2, t7)
+t12 = AND(t10, t11)
+t13 = XOR(t7, t12)
+t14 = AND(t0, t3)
+t15 = AND(t9, t14)
+t16 = XOR(t13, t15)
+s0 = XOR(t0, t16)
+t18 = AND(t0, t16)
+s1 = XOR(t3, t18)
+t20 = AND(t3, t18)
+s2 = XOR(t9, t20)

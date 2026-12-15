@@ -1,0 +1,29 @@
+# cross_z7_sub_minand_a5_ad5_g22_gd13
+# Specification: CROSS R-SDP restricted-exponent subtraction (a - b) mod 7, a,b in [0,6]
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 22 gates (5 AND, 17 XOR, 0 XNOR, 0 NOT) | AND-Depth: 5 | Gate-Depth: 13
+# Inputs (6): a0, a1, a2, b0, b1, b2
+# Outputs (3): d0, d1, d2
+
+t0 = XOR(a0, b0)
+t1 = AND(a0, b0)
+t2 = XOR(b0, t1)
+t3 = XOR(a1, b1)
+t4 = XOR(t2, t3)
+t5 = XOR(a1, t2)
+t6 = XOR(b1, t2)
+t7 = AND(t5, t6)
+t8 = XOR(b1, t7)
+t9 = XOR(a2, b2)
+t10 = XOR(t8, t9)
+t11 = XOR(a2, t8)
+t12 = XOR(b2, t8)
+t13 = AND(t11, t12)
+t14 = XOR(b2, t13)
+d0 = XOR(t0, t14)
+t16 = AND(t0, t14)
+t17 = XOR(t14, t16)
+d1 = XOR(t4, t17)
+t19 = AND(t4, t17)
+t20 = XOR(t17, t19)
+d2 = XOR(t10, t20)

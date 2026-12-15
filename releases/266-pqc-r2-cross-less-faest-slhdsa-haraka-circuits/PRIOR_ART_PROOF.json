@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-15T01:39:37Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "No directly comparable gate-level netlist exists for any of the five primitive suites. The closest prior work is as follows. Mengwi et al. (ePrint 2026/2278) mask CROSS R-SDP(G) at arbitrary order using table-lookup/ISW gadgets but publish no Boolean netlist; README cites it. The AES S-box and MixColumns cores come from NIST usnistgov/Circuits (Boyar–Peralta 28A/AD4 and 35A/AD3; Jean 88-XOR, ePrint 2026/1481), and README credits these and makes no claim on them. The Haraka v2 paper (ToSC 2016) gives active-S-box counts only. FAEST spec v2 describes the EM witness structure but gives no AND-level netlist. This is a first-published, greenfield contribution with the relevant prior non-netlist work cited.",
+  "sources_checked": [
+    "https://eprint.iacr.org/2026/2278 (Mengwi et al., Masked CROSS: masks the gadgets, including RESTR_TO_VAL, but publishes no Boolean netlist; cited in README as [11])",
+    "https://eprint.iacr.org/2026/1481 (Jean, 88-XOR AES MixColumns; exists and is cited as [9])",
+    "https://eprint.iacr.org/2026/1601 (Czuprynko et al., LESS power side-channel; exists and is cited as [10])",
+    "https://csrc.nist.gov/projects/circuit-complexity/list-of-circuits (NIST circuit list: AES S-box and MixColumns cores only, nothing for CROSS/LESS/FAEST-EM/Haraka/WOTS+)",
+    "https://eprint.iacr.org/2026/1422 (Seo, LESS v2.0 on Cortex-M4 with SWAR F127 arithmetic; software, not a gate-level circuit)",
+    "https://eprint.iacr.org/2024/1777 (Norga et al., masked Gaussian elimination for UOV/MAYO; not LESS, no F127 netlist)",
+    "https://faest.info/faest-spec-v2.0.pdf and https://faest.info/components.html (FAEST-EM structure; no published AND-level netlist)",
+    "https://www.iacr.org/workshops/fse2017/slides/05-01.pdf and https://typeset.io/pdf/haraka-v2-efficient-short-input-hashing-for-post-quantum-adij4h3nqw.pdf (Haraka v2: gives active S-box counts only, no Boolean netlist)",
+    "https://www.cross-crypto.com/CROSS_Specification_v2.2.pdf (Sec. 5.5: F7/F127/F509 software arithmetic, no gate-level circuits)"
+  ]
+}

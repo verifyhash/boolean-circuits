@@ -1,0 +1,31 @@
+# cross_f509_is_nonzero_a8_ad4_g24_gd8
+# Specification: CROSS R-SDP(G) GF(509) constant-time nonzero indicator [x != 0], x in [0,508]
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 24 gates (8 AND, 16 XOR, 0 XNOR, 0 NOT) | AND-Depth: 4 | Gate-Depth: 8
+# Inputs (9): x0, x1, x2, x3, x4, x5, x6, x7, x8
+# Outputs (1): nz
+
+t0 = XOR(x0, x1)
+t1 = AND(x0, x1)
+t2 = XOR(t0, t1)
+t3 = XOR(x2, x3)
+t4 = AND(x2, x3)
+t5 = XOR(t3, t4)
+t6 = XOR(x4, x5)
+t7 = AND(x4, x5)
+t8 = XOR(t6, t7)
+t9 = XOR(x6, x7)
+t10 = AND(x6, x7)
+t11 = XOR(t9, t10)
+t12 = XOR(t2, t5)
+t13 = AND(t2, t5)
+t14 = XOR(t12, t13)
+t15 = XOR(t8, t11)
+t16 = AND(t8, t11)
+t17 = XOR(t15, t16)
+t18 = XOR(t14, t17)
+t19 = AND(t14, t17)
+t20 = XOR(t18, t19)
+t21 = XOR(x8, t20)
+t22 = AND(x8, t20)
+nz = XOR(t21, t22)

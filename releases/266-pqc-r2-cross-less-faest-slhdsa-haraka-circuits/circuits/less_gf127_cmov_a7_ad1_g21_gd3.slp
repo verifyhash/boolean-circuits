@@ -1,0 +1,28 @@
+# less_gf127_cmov_a7_ad1_g21_gd3
+# Specification: LESS GF(127) constant-time conditional move (sel ? a : b), 7 AND, AD=1
+# Basis: pure {AND, XOR} (0 NOT, 0 XNOR, 0 dead gates)
+# Metrics: 21 gates (7 AND, 14 XOR, 0 XNOR, 0 NOT) | AND-Depth: 1 | Gate-Depth: 3
+# Inputs (15): sel, a0, a1, a2, a3, a4, a5, a6, b0, b1, b2, b3, b4, b5, b6
+# Outputs (7): y0, y1, y2, y3, y4, y5, y6
+
+t0 = XOR(a0, b0)
+t1 = AND(sel, t0)
+y0 = XOR(b0, t1)
+t3 = XOR(a1, b1)
+t4 = AND(sel, t3)
+y1 = XOR(b1, t4)
+t6 = XOR(a2, b2)
+t7 = AND(sel, t6)
+y2 = XOR(b2, t7)
+t9 = XOR(a3, b3)
+t10 = AND(sel, t9)
+y3 = XOR(b3, t10)
+t12 = XOR(a4, b4)
+t13 = AND(sel, t12)
+y4 = XOR(b4, t13)
+t15 = XOR(a5, b5)
+t16 = AND(sel, t15)
+y5 = XOR(b5, t16)
+t18 = XOR(a6, b6)
+t19 = AND(sel, t18)
+y6 = XOR(b6, t19)

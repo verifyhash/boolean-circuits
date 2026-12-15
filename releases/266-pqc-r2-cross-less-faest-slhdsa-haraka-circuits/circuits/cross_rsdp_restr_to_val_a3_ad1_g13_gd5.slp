@@ -1,0 +1,20 @@
+# cross_rsdp_restr_to_val_a3_ad1_g13_gd5
+# Specification: CROSS R-SDP RESTR_TO_VAL: x in [0,6] -> 2^x mod 127 (domain-exact degree-2 map, 3 AND, AD=1)
+# Basis: {AND, XOR, XNOR} (0 NOT, 0 dead gates)
+# Metrics: 13 gates (3 AND, 9 XOR, 1 XNOR, 0 NOT) | AND-Depth: 1 | Gate-Depth: 5
+# Inputs (3): x0, x1, x2
+# Outputs (7): y0, y1, y2, y3, y4, y5, y6
+
+y3 = AND(x0, x1)
+y5 = AND(x0, x2)
+y6 = AND(x1, x2)
+t3 = XOR(y5, y6)
+y4 = XOR(x2, t3)
+t5 = XOR(y3, y6)
+y2 = XOR(x1, t5)
+t7 = XOR(y3, y5)
+y1 = XOR(x0, t7)
+t9 = XOR(x0, x1)
+t10 = XOR(y3, t3)
+t11 = XOR(x2, t10)
+y0 = XNOR(t9, t11)
