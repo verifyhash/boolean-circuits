@@ -1,0 +1,19 @@
+# FIPS 197 §5.1.1 AES Forward S-box 8x8 binary affine matrix (linear part, verified vs S[0..7]) -- exact optimal 16-XOR circuit (depth <= 3, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g15, g14, g13, g12, g8, g9, g10, g11
+g0 = x1 XOR x2
+g1 = x3 XOR x4
+g2 = x5 XOR x6
+g3 = x0 XOR x7
+g4 = g0 XOR g1
+g5 = g1 XOR g2
+g6 = g0 XOR g3
+g7 = g2 XOR g3
+g8 = x0 XOR g4
+g9 = x5 XOR g4
+g10 = x2 XOR g5
+g11 = x7 XOR g5
+g12 = x3 XOR g6
+g13 = x6 XOR g6
+g14 = x1 XOR g7
+g15 = x4 XOR g7

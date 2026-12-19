@@ -1,0 +1,15 @@
+# Daemen-Rijmen SHARK MDS GF(2^8)/(0x1f5) mul-by-0x06 -- exact optimal 12-XOR circuit (depth <= 2, realized at depth 2)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: x6, g0, g7, g9, g8, g10, g11, g6
+g0 = x0 XOR x7
+g1 = x1 XOR x6
+g2 = x2 XOR x7
+g3 = x3 XOR x6
+g4 = x4 XOR x7
+g5 = x5 XOR x6
+g6 = x5 XOR x7
+g7 = g1 XOR x0
+g8 = g3 XOR x2
+g9 = g2 XOR x1
+g10 = g3 XOR g4
+g11 = g4 XOR g5

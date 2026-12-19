@@ -1,0 +1,21 @@
+{
+  "title": "LRAT-Proven Exact Optimal 2-Input XOR Circuits for 21 Cryptographic 8x8 Binary Linear Layers",
+  "upload_type": "software",
+  "description": "21 provably optimal 2-input XOR (s-XOR) straight-line programs for cryptographic 8x8 binary linear layers, each verified exhaustively over all 256 inputs against its exact matrix and paired with a machine-checkable LRAT UNSAT proof certifying no (k-1)-gate circuit exists: aes_aff_fwd_d3 (16 XOR, 374,068 LRAT steps), hierocrypt_x03_d2 (9 XOR, 2 LRAT steps), hierocrypt_x03_unbounded (9 XOR, 50,941 LRAT steps), hierocrypt_x04_unbounded (5 XOR, 3,570 LRAT steps), hierocrypt_x05_d2 (10 XOR, 46 LRAT steps), hierocrypt_x06_d2 (11 XOR, 29 LRAT steps), hierocrypt_x08_unbounded (7 XOR, 7,238 LRAT steps), hierocrypt_x0a_d2 (11 XOR, 80 LRAT steps), hierocrypt_x0b_d2 (10 XOR, 79 LRAT steps), kuznyechik_x10_d3 (7 XOR, 510 LRAT steps), kuznyechik_x20_d3 (9 XOR, 4,654 LRAT steps), kuznyechik_xfb_d3 (15 XOR, 528,150 LRAT steps), shark_x03_d2 (10 XOR, 32 LRAT steps), shark_x03_d3 (10 XOR, 258,661 LRAT steps), shark_x04_unbounded (7 XOR, 7,698 LRAT steps), shark_x05_unbounded (10 XOR, 150,075 LRAT steps), shark_x05_d2 (11 XOR, 101 LRAT steps), shark_x06_d2 (12 XOR, 113 LRAT steps), shark_x08_d2 (10 XOR, 35 LRAT steps), shark_x08_unbounded (9 XOR, 38,791 LRAT steps), whirlpool_x07_d3 (13 XOR, 470,837 LRAT steps).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.49.0",
+  "keywords": [
+    "Boolean circuits",
+    "XOR circuit optimality",
+    "LRAT UNSAT proof",
+    "cryptographic linear layers",
+    "formal verification"
+  ],
+  "access_right": "open"
+}
