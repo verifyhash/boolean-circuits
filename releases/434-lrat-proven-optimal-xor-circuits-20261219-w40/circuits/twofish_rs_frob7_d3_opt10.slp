@@ -1,0 +1,13 @@
+# NIST AES Finalist Twofish RS GF(2^8)/(0x14D) Itoh-Tsujii Frobenius map x -> x^128 (256/256 verified) -- exact optimal 10-XOR circuit (depth <= 3, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g4, g5, g8, g9, g2, g7, x7, x1
+g0 = x1 XOR x3
+g1 = x2 XOR x5
+g2 = x3 XOR x5
+g3 = x5 XOR x7
+g4 = x0 XOR g0
+g5 = g0 XOR g1
+g6 = x6 XOR g2
+g7 = x1 XOR g3
+g8 = x4 XOR g3
+g9 = g6 XOR g7

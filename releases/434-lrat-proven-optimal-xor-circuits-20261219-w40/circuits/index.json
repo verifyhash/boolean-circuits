@@ -1,0 +1,4722 @@
+[
+  {
+    "id": "twofish_rs_frob1_d3",
+    "name": "twofish_rs_frob1",
+    "spec": "NIST AES Finalist Twofish RS GF(2^8)/(0x14D) Itoh-Tsujii Frobenius map x -> x^2 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "x7",
+      "g8",
+      "g7",
+      "g4",
+      "g9",
+      "g2",
+      "x6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_frob1_d3_opt10.slp",
+    "cnf_gz": "proofs/twofish_rs_frob1_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_frob1_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_frob1_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 47480
+  },
+  {
+    "id": "twofish_rs_frob1_unbounded",
+    "name": "twofish_rs_frob1",
+    "spec": "NIST AES Finalist Twofish RS GF(2^8)/(0x14D) Itoh-Tsujii Frobenius map x -> x^2 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "x7",
+      "g9",
+      "g7",
+      "g3",
+      "g4",
+      "g1",
+      "x6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_frob1_unbounded_opt10.slp",
+    "cnf_gz": "proofs/twofish_rs_frob1_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_frob1_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_frob1_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 196577
+  },
+  {
+    "id": "twofish_rs_frob1_d2",
+    "name": "twofish_rs_frob1",
+    "spec": "NIST AES Finalist Twofish RS GF(2^8)/(0x14D) Itoh-Tsujii Frobenius map x -> x^2 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "x7",
+      "g7",
+      "g10",
+      "g8",
+      "g9",
+      "g5",
+      "x6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_frob1_d2_opt11.slp",
+    "cnf_gz": "proofs/twofish_rs_frob1_d2_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_frob1_d2_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_frob1_d2_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 29
+  },
+  {
+    "id": "twofish_rs_frob2_d2",
+    "name": "twofish_rs_frob2",
+    "spec": "NIST AES Finalist Twofish RS GF(2^8)/(0x14D) Itoh-Tsujii Frobenius map x -> x^4 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "x6",
+      "g8",
+      "g7",
+      "g5",
+      "g9",
+      "g10",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_frob2_d2_opt11.slp",
+    "cnf_gz": "proofs/twofish_rs_frob2_d2_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_frob2_d2_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_frob2_d2_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 42
+  },
+  {
+    "id": "twofish_rs_frob2_d3",
+    "name": "twofish_rs_frob2",
+    "spec": "NIST AES Finalist Twofish RS GF(2^8)/(0x14D) Itoh-Tsujii Frobenius map x -> x^4 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "x6",
+      "g4",
+      "g7",
+      "g6",
+      "g10",
+      "g8",
+      "g9"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_frob2_d3_opt11.slp",
+    "cnf_gz": "proofs/twofish_rs_frob2_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_frob2_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_frob2_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 105312
+  },
+  {
+    "id": "twofish_rs_frob3_d2",
+    "name": "twofish_rs_frob3",
+    "spec": "NIST AES Finalist Twofish RS GF(2^8)/(0x14D) Itoh-Tsujii Frobenius map x -> x^8 (256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g8",
+      "g9",
+      "g7",
+      "g12",
+      "g1",
+      "g10",
+      "g11"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_frob3_d2_opt13.slp",
+    "cnf_gz": "proofs/twofish_rs_frob3_d2_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_frob3_d2_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_frob3_d2_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 49
+  },
+  {
+    "id": "twofish_rs_frob4_d3",
+    "name": "twofish_rs_frob4",
+    "spec": "NIST AES Finalist Twofish RS GF(2^8)/(0x14D) Itoh-Tsujii Frobenius map x -> x^16 (256/256 verified)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g9",
+      "g2",
+      "g12",
+      "g11",
+      "g13",
+      "g10",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_frob4_d3_opt14.slp",
+    "cnf_gz": "proofs/twofish_rs_frob4_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_frob4_d3_unsat_k13.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_frob4_d3_unsat_k13.lrat.gz"
+    ],
+    "lrat_steps": 359040
+  },
+  {
+    "id": "twofish_rs_frob6_unbounded",
+    "name": "twofish_rs_frob6",
+    "spec": "NIST AES Finalist Twofish RS GF(2^8)/(0x14D) Itoh-Tsujii Frobenius map x -> x^64 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 6,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g8",
+      "g4",
+      "g3",
+      "g7",
+      "g5",
+      "x1",
+      "g9"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_frob6_unbounded_opt11.slp",
+    "cnf_gz": "proofs/twofish_rs_frob6_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_frob6_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_frob6_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 321737
+  },
+  {
+    "id": "twofish_rs_frob6_d3",
+    "name": "twofish_rs_frob6",
+    "spec": "NIST AES Finalist Twofish RS GF(2^8)/(0x14D) Itoh-Tsujii Frobenius map x -> x^64 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g9",
+      "g2",
+      "g6",
+      "g5",
+      "g8",
+      "x1",
+      "g11"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_frob6_d3_opt12.slp",
+    "cnf_gz": "proofs/twofish_rs_frob6_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_frob6_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_frob6_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 80691
+  },
+  {
+    "id": "twofish_rs_frob7_d2",
+    "name": "twofish_rs_frob7",
+    "spec": "NIST AES Finalist Twofish RS GF(2^8)/(0x14D) Itoh-Tsujii Frobenius map x -> x^128 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g6",
+      "g8",
+      "g9",
+      "g2",
+      "g7",
+      "x7",
+      "x1"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_frob7_d2_opt10.slp",
+    "cnf_gz": "proofs/twofish_rs_frob7_d2_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_frob7_d2_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_frob7_d2_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 32
+  },
+  {
+    "id": "twofish_rs_frob7_d3",
+    "name": "twofish_rs_frob7",
+    "spec": "NIST AES Finalist Twofish RS GF(2^8)/(0x14D) Itoh-Tsujii Frobenius map x -> x^128 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g5",
+      "g8",
+      "g9",
+      "g2",
+      "g7",
+      "x7",
+      "x1"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_frob7_d3_opt10.slp",
+    "cnf_gz": "proofs/twofish_rs_frob7_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_frob7_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_frob7_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 45986
+  },
+  {
+    "id": "twofish_rs_frob7_unbounded",
+    "name": "twofish_rs_frob7",
+    "spec": "NIST AES Finalist Twofish RS GF(2^8)/(0x14D) Itoh-Tsujii Frobenius map x -> x^128 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g7",
+      "g5",
+      "g4",
+      "g2",
+      "g1",
+      "x7",
+      "x1"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_frob7_unbounded_opt10.slp",
+    "cnf_gz": "proofs/twofish_rs_frob7_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_frob7_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_frob7_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 377091
+  },
+  {
+    "id": "twofish_rs_tower_t_inv_unbounded",
+    "name": "twofish_rs_tower_t_inv",
+    "spec": "NIST AES Finalist Twofish RS inverse tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g7",
+      "g2",
+      "x1",
+      "g0",
+      "g9",
+      "g4",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_tower_t_inv_unbounded_opt10.slp",
+    "cnf_gz": "proofs/twofish_rs_tower_t_inv_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_tower_t_inv_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_tower_t_inv_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 35501
+  },
+  {
+    "id": "twofish_rs_tower_t_inv_d3",
+    "name": "twofish_rs_tower_t_inv",
+    "spec": "NIST AES Finalist Twofish RS inverse tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g7",
+      "g5",
+      "x1",
+      "g1",
+      "g10",
+      "g9",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_tower_t_inv_d3_opt11.slp",
+    "cnf_gz": "proofs/twofish_rs_tower_t_inv_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_tower_t_inv_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_tower_t_inv_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 33389
+  },
+  {
+    "id": "twofish_rs_tower_t_d3",
+    "name": "twofish_rs_tower_t",
+    "spec": "NIST AES Finalist Twofish RS GF(2^8)/(0x14D) -> GF((2^4)^2) tower-field isomorphism T (65,536/65,536 verified)",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "x3",
+      "g8",
+      "g7",
+      "g1",
+      "g9",
+      "g5",
+      "g3"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_tower_t_d3_opt10.slp",
+    "cnf_gz": "proofs/twofish_rs_tower_t_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_tower_t_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_tower_t_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 5887
+  },
+  {
+    "id": "twofish_rs_tower_t_unbounded",
+    "name": "twofish_rs_tower_t",
+    "spec": "NIST AES Finalist Twofish RS GF(2^8)/(0x14D) -> GF((2^4)^2) tower-field isomorphism T (65,536/65,536 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "x3",
+      "g6",
+      "g7",
+      "g4",
+      "g8",
+      "g9",
+      "g1"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_tower_t_unbounded_opt10.slp",
+    "cnf_gz": "proofs/twofish_rs_tower_t_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_tower_t_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_tower_t_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 130946
+  },
+  {
+    "id": "twofish_rs_x02_d2",
+    "name": "twofish_rs_x02",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0x02 mod 0x14D",
+    "opt_k": 3,
+    "max_depth": 2,
+    "realized_depth": 1,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x7",
+      "x0",
+      "g0",
+      "g1",
+      "x3",
+      "x4",
+      "g2",
+      "x6"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_x02_d2_opt3.slp",
+    "cnf_gz": "proofs/twofish_rs_x02_d2_unsat_k2.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_x02_d2_unsat_k2.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_x02_d2_unsat_k2.lrat.gz"
+    ],
+    "lrat_steps": 34
+  },
+  {
+    "id": "twofish_rs_x02_d3",
+    "name": "twofish_rs_x02",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0x02 mod 0x14D",
+    "opt_k": 3,
+    "max_depth": 3,
+    "realized_depth": 1,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x7",
+      "x0",
+      "g0",
+      "g1",
+      "x3",
+      "x4",
+      "g2",
+      "x6"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_x02_d3_opt3.slp",
+    "cnf_gz": "proofs/twofish_rs_x02_d3_unsat_k2.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_x02_d3_unsat_k2.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_x02_d3_unsat_k2.lrat.gz"
+    ],
+    "lrat_steps": 34
+  },
+  {
+    "id": "twofish_rs_x02_unbounded",
+    "name": "twofish_rs_x02",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0x02 mod 0x14D",
+    "opt_k": 3,
+    "max_depth": null,
+    "realized_depth": 1,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x7",
+      "x0",
+      "g2",
+      "g1",
+      "x3",
+      "x4",
+      "g0",
+      "x6"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_x02_unbounded_opt3.slp",
+    "cnf_gz": "proofs/twofish_rs_x02_unbounded_unsat_k2.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_x02_unbounded_unsat_k2.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_x02_unbounded_unsat_k2.lrat.gz"
+    ],
+    "lrat_steps": 34
+  },
+  {
+    "id": "twofish_rs_x47_d3",
+    "name": "twofish_rs_x47",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0x47 mod 0x14D",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g9",
+      "g10",
+      "g7",
+      "g2",
+      "g3",
+      "g8",
+      "g1"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_x47_d3_opt11.slp",
+    "cnf_gz": "proofs/twofish_rs_x47_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_x47_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_x47_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 23570
+  },
+  {
+    "id": "twofish_rs_x47_d2",
+    "name": "twofish_rs_x47",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0x47 mod 0x14D",
+    "opt_k": 12,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g8",
+      "g9",
+      "g11",
+      "g5",
+      "g6",
+      "g10",
+      "g3"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_x47_d2_opt12.slp",
+    "cnf_gz": "proofs/twofish_rs_x47_d2_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_x47_d2_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_x47_d2_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 55
+  },
+  {
+    "id": "twofish_rs_x55_d3",
+    "name": "twofish_rs_x55",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0x55 mod 0x14D",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g5",
+      "g8",
+      "g10",
+      "g11",
+      "g9",
+      "g12",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_x55_d3_opt13.slp",
+    "cnf_gz": "proofs/twofish_rs_x55_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_x55_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_x55_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 188622
+  },
+  {
+    "id": "twofish_rs_x56_d3",
+    "name": "twofish_rs_x56",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0x56 mod 0x14D",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g5",
+      "g7",
+      "g9",
+      "g8",
+      "g6",
+      "g0",
+      "g1"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_x56_d3_opt10.slp",
+    "cnf_gz": "proofs/twofish_rs_x56_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_x56_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_x56_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 3782
+  },
+  {
+    "id": "twofish_rs_x56_unbounded",
+    "name": "twofish_rs_x56",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0x56 mod 0x14D",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g8",
+      "g9",
+      "g7",
+      "g4",
+      "g6",
+      "g0",
+      "g5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_x56_unbounded_opt10.slp",
+    "cnf_gz": "proofs/twofish_rs_x56_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_x56_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_x56_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 37976
+  },
+  {
+    "id": "twofish_rs_x58_d3",
+    "name": "twofish_rs_x58",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0x58 mod 0x14D",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g2",
+      "g7",
+      "g8",
+      "g9",
+      "g10",
+      "g5",
+      "g6"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_x58_d3_opt11.slp",
+    "cnf_gz": "proofs/twofish_rs_x58_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_x58_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_x58_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 38636
+  },
+  {
+    "id": "twofish_rs_x58_unbounded",
+    "name": "twofish_rs_x58",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0x58 mod 0x14D",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g6",
+      "g9",
+      "g10",
+      "g5",
+      "g7",
+      "g8",
+      "g1"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_x58_unbounded_opt11.slp",
+    "cnf_gz": "proofs/twofish_rs_x58_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_x58_unbounded_unsat_k10.lrat.xz",
+    "lrat_parts": [
+      "proofs/twofish_rs_x58_unbounded_unsat_k10.lrat.xz"
+    ],
+    "lrat_steps": 429324
+  },
+  {
+    "id": "twofish_rs_x5a_unbounded",
+    "name": "twofish_rs_x5a",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0x5A mod 0x14D",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 5,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g3",
+      "g7",
+      "g6",
+      "g10",
+      "g2",
+      "g8",
+      "g9"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_x5a_unbounded_opt11.slp",
+    "cnf_gz": "proofs/twofish_rs_x5a_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_x5a_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_x5a_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 52123
+  },
+  {
+    "id": "twofish_rs_x5a_d3",
+    "name": "twofish_rs_x5a",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0x5A mod 0x14D",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g3",
+      "g11",
+      "g6",
+      "g8",
+      "g10",
+      "g7",
+      "g9"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_x5a_d3_opt12.slp",
+    "cnf_gz": "proofs/twofish_rs_x5a_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_x5a_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_x5a_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 153933
+  },
+  {
+    "id": "twofish_rs_x82_unbounded",
+    "name": "twofish_rs_x82",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0x82 mod 0x14D",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 8,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g8",
+      "x6",
+      "g6",
+      "g7",
+      "g1",
+      "g3",
+      "g9"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_x82_unbounded_opt10.slp",
+    "cnf_gz": "proofs/twofish_rs_x82_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_x82_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_x82_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 13352
+  },
+  {
+    "id": "twofish_rs_x82_d3",
+    "name": "twofish_rs_x82",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0x82 mod 0x14D",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g11",
+      "x6",
+      "g5",
+      "g10",
+      "g4",
+      "g12",
+      "g9"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_x82_d3_opt13.slp",
+    "cnf_gz": "proofs/twofish_rs_x82_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_x82_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_x82_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 246959
+  },
+  {
+    "id": "twofish_rs_x87_d3",
+    "name": "twofish_rs_x87",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0x87 mod 0x14D",
+    "opt_k": 8,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g6",
+      "g0",
+      "g3",
+      "x6",
+      "x7",
+      "g5",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_x87_d3_opt8.slp",
+    "cnf_gz": "proofs/twofish_rs_x87_d3_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_x87_d3_unsat_k7.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_x87_d3_unsat_k7.lrat.gz"
+    ],
+    "lrat_steps": 1467
+  },
+  {
+    "id": "twofish_rs_x87_unbounded",
+    "name": "twofish_rs_x87",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0x87 mod 0x14D",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g6",
+      "g4",
+      "g0",
+      "x6",
+      "x7",
+      "g2",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_x87_unbounded_opt8.slp",
+    "cnf_gz": "proofs/twofish_rs_x87_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_x87_unbounded_unsat_k7.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_x87_unbounded_unsat_k7.lrat.gz"
+    ],
+    "lrat_steps": 5397
+  },
+  {
+    "id": "twofish_rs_xa3_d3",
+    "name": "twofish_rs_xa3",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0xA3 mod 0x14D",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g11",
+      "g8",
+      "g12",
+      "g10",
+      "g9",
+      "g4",
+      "g1"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_xa3_d3_opt13.slp",
+    "cnf_gz": "proofs/twofish_rs_xa3_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_xa3_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_xa3_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 245214
+  },
+  {
+    "id": "twofish_rs_xa4_d2",
+    "name": "twofish_rs_xa4",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0xA4 mod 0x14D",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "x2",
+      "g6",
+      "g7",
+      "g4",
+      "g5",
+      "x5",
+      "g1"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_xa4_d2_opt8.slp",
+    "cnf_gz": "proofs/twofish_rs_xa4_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_xa4_d2_unsat_k7.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_xa4_d2_unsat_k7.lrat.gz"
+    ],
+    "lrat_steps": 19
+  },
+  {
+    "id": "twofish_rs_xa4_d3",
+    "name": "twofish_rs_xa4",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0xA4 mod 0x14D",
+    "opt_k": 8,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "x2",
+      "g6",
+      "g7",
+      "g1",
+      "g5",
+      "x5",
+      "g2"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_xa4_d3_opt8.slp",
+    "cnf_gz": "proofs/twofish_rs_xa4_d3_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_xa4_d3_unsat_k7.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_xa4_d3_unsat_k7.lrat.gz"
+    ],
+    "lrat_steps": 2226
+  },
+  {
+    "id": "twofish_rs_xa4_unbounded",
+    "name": "twofish_rs_xa4",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0xA4 mod 0x14D",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "x2",
+      "g7",
+      "g4",
+      "g2",
+      "g1",
+      "x5",
+      "g0"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_xa4_unbounded_opt8.slp",
+    "cnf_gz": "proofs/twofish_rs_xa4_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_xa4_unbounded_unsat_k7.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_xa4_unbounded_unsat_k7.lrat.gz"
+    ],
+    "lrat_steps": 9028
+  },
+  {
+    "id": "twofish_rs_xae_d3",
+    "name": "twofish_rs_xae",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0xAE mod 0x14D",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g4",
+      "g3",
+      "g8",
+      "g9",
+      "g7",
+      "g0",
+      "g5"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_xae_d3_opt10.slp",
+    "cnf_gz": "proofs/twofish_rs_xae_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_xae_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_xae_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 13667
+  },
+  {
+    "id": "twofish_rs_xae_unbounded",
+    "name": "twofish_rs_xae",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0xAE mod 0x14D",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g2",
+      "g5",
+      "g8",
+      "g9",
+      "g3",
+      "g4",
+      "g6"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_xae_unbounded_opt10.slp",
+    "cnf_gz": "proofs/twofish_rs_xae_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_xae_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_xae_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 29221
+  },
+  {
+    "id": "twofish_rs_xe5_d3",
+    "name": "twofish_rs_xe5",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0xE5 mod 0x14D",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g8",
+      "g4",
+      "x6",
+      "x7",
+      "x0",
+      "g6",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_xe5_d3_opt10.slp",
+    "cnf_gz": "proofs/twofish_rs_xe5_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_xe5_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_xe5_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 27273
+  },
+  {
+    "id": "twofish_rs_xe5_unbounded",
+    "name": "twofish_rs_xe5",
+    "spec": "NIST AES Finalist Twofish RS matrix GF(2^8) mul x0xE5 mod 0x14D",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g8",
+      "g4",
+      "x6",
+      "x7",
+      "x0",
+      "g5",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/twofish_rs_xe5_unbounded_opt9.slp",
+    "cnf_gz": "proofs/twofish_rs_xe5_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/twofish_rs_xe5_unbounded_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/twofish_rs_xe5_unbounded_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 29785
+  }
+]

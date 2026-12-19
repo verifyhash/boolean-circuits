@@ -1,0 +1,14 @@
+# NIST AES Finalist Twofish RS matrix GF(2^8) mul x0x58 mod 0x14D -- exact optimal 11-XOR circuit (unbounded depth, realized at depth 4)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g2, g6, g9, g10, g5, g7, g8, g1
+g0 = x1 XOR x4
+g1 = x7 XOR g0
+g2 = x2 XOR x5
+g3 = g1 XOR g2
+g4 = x0 XOR x3
+g5 = g1 XOR g4
+g6 = x3 XOR x6
+g7 = g0 XOR g2
+g8 = x6 XOR g4
+g9 = x1 XOR g3
+g10 = x2 XOR g8
