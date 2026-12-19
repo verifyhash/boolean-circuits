@@ -1,0 +1,3222 @@
+[
+  {
+    "id": "ccsds_x03_d2",
+    "name": "ccsds_x03",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x03",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g6",
+      "g7",
+      "g2",
+      "g3",
+      "g4",
+      "g5",
+      "x6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x03_d2_opt8.slp",
+    "cnf_gz": "proofs/ccsds_x03_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x03_d2_unsat_k7.lrat.gz",
+    "lrat_steps": 2
+  },
+  {
+    "id": "ccsds_x05_d2",
+    "name": "ccsds_x05",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x05",
+    "opt_k": 10,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g1",
+      "g7",
+      "g8",
+      "g2",
+      "g3",
+      "g5",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x05_d2_opt10.slp",
+    "cnf_gz": "proofs/ccsds_x05_d2_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x05_d2_unsat_k9.lrat.gz",
+    "lrat_steps": 21
+  },
+  {
+    "id": "ccsds_x06_d2",
+    "name": "ccsds_x06",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x06",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "g6",
+      "g7",
+      "g5",
+      "g2",
+      "g3",
+      "g4",
+      "x5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x06_d2_opt8.slp",
+    "cnf_gz": "proofs/ccsds_x06_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x06_d2_unsat_k7.lrat.gz",
+    "lrat_steps": 14
+  },
+  {
+    "id": "ccsds_x09_d2",
+    "name": "ccsds_x09",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x09",
+    "opt_k": 11,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g1",
+      "g9",
+      "g6",
+      "g8",
+      "g2",
+      "g3",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x09_d2_opt11.slp",
+    "cnf_gz": "proofs/ccsds_x09_d2_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x09_d2_unsat_k10.lrat.gz",
+    "lrat_steps": 41
+  },
+  {
+    "id": "ccsds_x0a_d2",
+    "name": "ccsds_x0a",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x0a",
+    "opt_k": 11,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g10",
+      "g0",
+      "g8",
+      "g9",
+      "g1",
+      "g3",
+      "g5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x0a_d2_opt11.slp",
+    "cnf_gz": "proofs/ccsds_x0a_d2_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x0a_d2_unsat_k10.lrat.gz",
+    "lrat_steps": 30
+  },
+  {
+    "id": "ccsds_x0b_d2",
+    "name": "ccsds_x0b",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x0b",
+    "opt_k": 15,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g13",
+      "g7",
+      "g9",
+      "g12",
+      "g8",
+      "g11",
+      "g14"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x0b_d2_opt15.slp",
+    "cnf_gz": "proofs/ccsds_x0b_d2_unsat_k14.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x0b_d2_unsat_k14.lrat.gz",
+    "lrat_steps": 55
+  },
+  {
+    "id": "ccsds_x0c_d2",
+    "name": "ccsds_x0c",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x0c",
+    "opt_k": 9,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "g5",
+      "g8",
+      "g7",
+      "g6",
+      "g2",
+      "g4",
+      "x4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x0c_d2_opt9.slp",
+    "cnf_gz": "proofs/ccsds_x0c_d2_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x0c_d2_unsat_k8.lrat.gz",
+    "lrat_steps": 19
+  },
+  {
+    "id": "hierocrypt_x05_unbounded",
+    "name": "hierocrypt_x05",
+    "spec": "CRYPTREC/NESSIE Hierocrypt-3 MDS GF(2^8)/(0x163) mul-by-0x05",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g9",
+      "g6",
+      "g1",
+      "g2",
+      "g7",
+      "g5",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x05_unbounded_opt10.slp",
+    "cnf_gz": "proofs/hierocrypt_x05_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x05_unbounded_unsat_k9.lrat.gz",
+    "lrat_steps": 189634
+  },
+  {
+    "id": "hierocrypt_x08_d3",
+    "name": "hierocrypt_x08",
+    "spec": "CRYPTREC/NESSIE Hierocrypt-3 MDS GF(2^8)/(0x163) mul-by-0x08",
+    "opt_k": 7,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g4",
+      "g2",
+      "g0",
+      "x1",
+      "g3",
+      "g6",
+      "g5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x08_d3_opt7.slp",
+    "cnf_gz": "proofs/hierocrypt_x08_d3_unsat_k6.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x08_d3_unsat_k6.lrat.gz",
+    "lrat_steps": 696
+  },
+  {
+    "id": "hierocrypt_x0b_d3",
+    "name": "hierocrypt_x0b",
+    "spec": "CRYPTREC/NESSIE Hierocrypt-3 MDS GF(2^8)/(0x163) mul-by-0x0b",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g7",
+      "g9",
+      "g8",
+      "g6",
+      "g2",
+      "x3",
+      "x4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x0b_d3_opt10.slp",
+    "cnf_gz": "proofs/hierocrypt_x0b_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x0b_d3_unsat_k9.lrat.gz",
+    "lrat_steps": 125854
+  },
+  {
+    "id": "hierocrypt_x0b_unbounded",
+    "name": "hierocrypt_x0b",
+    "spec": "CRYPTREC/NESSIE Hierocrypt-3 MDS GF(2^8)/(0x163) mul-by-0x0b",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g7",
+      "g9",
+      "g8",
+      "g6",
+      "g3",
+      "x3",
+      "x4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x0b_unbounded_opt10.slp",
+    "cnf_gz": "proofs/hierocrypt_x0b_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x0b_unbounded_unsat_k9.lrat.gz",
+    "lrat_steps": 145757
+  },
+  {
+    "id": "shark_x03_unbounded",
+    "name": "shark_x03",
+    "spec": "Daemen-Rijmen SHARK MDS GF(2^8)/(0x1f5) mul-by-0x03",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g0",
+      "g6",
+      "g1",
+      "g7",
+      "g8",
+      "g9",
+      "x6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/shark_x03_unbounded_opt10.slp",
+    "cnf_gz": "proofs/shark_x03_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/shark_x03_unbounded_unsat_k9.lrat.gz",
+    "lrat_steps": 131470
+  },
+  {
+    "id": "shark_x04_d3",
+    "name": "shark_x04",
+    "spec": "Daemen-Rijmen SHARK MDS GF(2^8)/(0x1f5) mul-by-0x04",
+    "opt_k": 7,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "x7",
+      "g5",
+      "g3",
+      "g6",
+      "g0",
+      "g1",
+      "g2"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/shark_x04_d3_opt7.slp",
+    "cnf_gz": "proofs/shark_x04_d3_unsat_k6.cnf.gz",
+    "lrat_gz": "proofs/shark_x04_d3_unsat_k6.lrat.gz",
+    "lrat_steps": 1610
+  },
+  {
+    "id": "shark_x05_d3",
+    "name": "shark_x05",
+    "spec": "Daemen-Rijmen SHARK MDS GF(2^8)/(0x1f5) mul-by-0x05",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g0",
+      "g7",
+      "g3",
+      "g8",
+      "g9",
+      "x4",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/shark_x05_d3_opt10.slp",
+    "cnf_gz": "proofs/shark_x05_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/shark_x05_d3_unsat_k9.lrat.gz",
+    "lrat_steps": 65250
+  },
+  {
+    "id": "shark_x08_d3",
+    "name": "shark_x08",
+    "spec": "Daemen-Rijmen SHARK MDS GF(2^8)/(0x1f5) mul-by-0x08",
+    "opt_k": 9,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g3",
+      "g5",
+      "g6",
+      "g7",
+      "g4",
+      "g0",
+      "g1"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/shark_x08_d3_opt9.slp",
+    "cnf_gz": "proofs/shark_x08_d3_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/shark_x08_d3_unsat_k8.lrat.gz",
+    "lrat_steps": 23631
+  },
+  {
+    "id": "snow3g_x03_d2",
+    "name": "snow3g_x03",
+    "spec": "3GPP/ETSI LTE/5G SNOW 3G GF(2^8)/(0x1a9) mul-by-0x03",
+    "opt_k": 9,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g0",
+      "g2",
+      "g7",
+      "g4",
+      "g8",
+      "g6",
+      "x6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_x03_d2_opt9.slp",
+    "cnf_gz": "proofs/snow3g_x03_d2_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/snow3g_x03_d2_unsat_k8.lrat.gz",
+    "lrat_steps": 12
+  },
+  {
+    "id": "snow3g_x03_d3",
+    "name": "snow3g_x03",
+    "spec": "3GPP/ETSI LTE/5G SNOW 3G GF(2^8)/(0x1a9) mul-by-0x03",
+    "opt_k": 9,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g0",
+      "g1",
+      "g8",
+      "g2",
+      "g7",
+      "g3",
+      "x6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_x03_d3_opt9.slp",
+    "cnf_gz": "proofs/snow3g_x03_d3_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/snow3g_x03_d3_unsat_k8.lrat.gz",
+    "lrat_steps": 46533
+  },
+  {
+    "id": "snow3g_x03_unbounded",
+    "name": "snow3g_x03",
+    "spec": "3GPP/ETSI LTE/5G SNOW 3G GF(2^8)/(0x1a9) mul-by-0x03",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g0",
+      "g1",
+      "g7",
+      "g3",
+      "g8",
+      "g5",
+      "x6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_x03_unbounded_opt9.slp",
+    "cnf_gz": "proofs/snow3g_x03_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/snow3g_x03_unbounded_unsat_k8.lrat.gz",
+    "lrat_steps": 45019
+  },
+  {
+    "id": "snow3g_x04_d3",
+    "name": "snow3g_x04",
+    "spec": "3GPP/ETSI LTE/5G SNOW 3G GF(2^8)/(0x1a9) mul-by-0x04",
+    "opt_k": 6,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "x7",
+      "x0",
+      "g3",
+      "g0",
+      "g4",
+      "g1",
+      "g5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/snow3g_x04_d3_opt6.slp",
+    "cnf_gz": "proofs/snow3g_x04_d3_unsat_k5.cnf.gz",
+    "lrat_gz": "proofs/snow3g_x04_d3_unsat_k5.lrat.gz",
+    "lrat_steps": 294
+  },
+  {
+    "id": "snow3g_x04_unbounded",
+    "name": "snow3g_x04",
+    "spec": "3GPP/ETSI LTE/5G SNOW 3G GF(2^8)/(0x1a9) mul-by-0x04",
+    "opt_k": 6,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "x7",
+      "x0",
+      "g3",
+      "g0",
+      "g4",
+      "g1",
+      "g5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/snow3g_x04_unbounded_opt6.slp",
+    "cnf_gz": "proofs/snow3g_x04_unbounded_unsat_k5.cnf.gz",
+    "lrat_gz": "proofs/snow3g_x04_unbounded_unsat_k5.lrat.gz",
+    "lrat_steps": 294
+  },
+  {
+    "id": "snow3g_x05_d2",
+    "name": "snow3g_x05",
+    "spec": "3GPP/ETSI LTE/5G SNOW 3G GF(2^8)/(0x1a9) mul-by-0x05",
+    "opt_k": 12,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g1",
+      "g0",
+      "g9",
+      "g7",
+      "g11",
+      "g10",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_x05_d2_opt12.slp",
+    "cnf_gz": "proofs/snow3g_x05_d2_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/snow3g_x05_d2_unsat_k11.lrat.gz",
+    "lrat_steps": 45
+  },
+  {
+    "id": "snow3g_x06_d2",
+    "name": "snow3g_x06",
+    "spec": "3GPP/ETSI LTE/5G SNOW 3G GF(2^8)/(0x1a9) mul-by-0x06",
+    "opt_k": 10,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "g1",
+      "g0",
+      "g6",
+      "g8",
+      "g7",
+      "g9",
+      "x5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_x06_d2_opt10.slp",
+    "cnf_gz": "proofs/snow3g_x06_d2_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/snow3g_x06_d2_unsat_k9.lrat.gz",
+    "lrat_steps": 23
+  },
+  {
+    "id": "snow3g_x06_unbounded",
+    "name": "snow3g_x06",
+    "spec": "3GPP/ETSI LTE/5G SNOW 3G GF(2^8)/(0x1a9) mul-by-0x06",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "g4",
+      "g0",
+      "g9",
+      "g5",
+      "g7",
+      "g6",
+      "x5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_x06_unbounded_opt10.slp",
+    "cnf_gz": "proofs/snow3g_x06_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/snow3g_x06_unbounded_unsat_k9.lrat.gz",
+    "lrat_steps": 219326
+  },
+  {
+    "id": "snow3g_x07_d2",
+    "name": "snow3g_x07",
+    "spec": "3GPP/ETSI LTE/5G SNOW 3G GF(2^8)/(0x1a9) mul-by-0x07",
+    "opt_k": 14,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g11",
+      "g8",
+      "g9",
+      "g12",
+      "g10",
+      "g13",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/snow3g_x07_d2_opt14.slp",
+    "cnf_gz": "proofs/snow3g_x07_d2_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/snow3g_x07_d2_unsat_k13.lrat.gz",
+    "lrat_steps": 42
+  },
+  {
+    "id": "snow3g_x08_d3",
+    "name": "snow3g_x08",
+    "spec": "3GPP/ETSI LTE/5G SNOW 3G GF(2^8)/(0x1a9) mul-by-0x08",
+    "opt_k": 8,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g1",
+      "x7",
+      "g7",
+      "g5",
+      "g2",
+      "g6",
+      "g3"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_x08_d3_opt8.slp",
+    "cnf_gz": "proofs/snow3g_x08_d3_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/snow3g_x08_d3_unsat_k7.lrat.gz",
+    "lrat_steps": 4328
+  },
+  {
+    "id": "snow3g_x08_unbounded",
+    "name": "snow3g_x08",
+    "spec": "3GPP/ETSI LTE/5G SNOW 3G GF(2^8)/(0x1a9) mul-by-0x08",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g1",
+      "x7",
+      "g7",
+      "g4",
+      "g2",
+      "g5",
+      "g3"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_x08_unbounded_opt8.slp",
+    "cnf_gz": "proofs/snow3g_x08_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/snow3g_x08_unbounded_unsat_k7.lrat.gz",
+    "lrat_steps": 3964
+  },
+  {
+    "id": "snow3g_x08_d2",
+    "name": "snow3g_x08",
+    "spec": "3GPP/ETSI LTE/5G SNOW 3G GF(2^8)/(0x1a9) mul-by-0x08",
+    "opt_k": 9,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g2",
+      "x7",
+      "g8",
+      "g5",
+      "g3",
+      "g6",
+      "g4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_x08_d2_opt9.slp",
+    "cnf_gz": "proofs/snow3g_x08_d2_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/snow3g_x08_d2_unsat_k8.lrat.gz",
+    "lrat_steps": 18
+  },
+  {
+    "id": "snow3g_x0c_d2",
+    "name": "snow3g_x0c",
+    "spec": "3GPP/ETSI LTE/5G SNOW 3G GF(2^8)/(0x1a9) mul-by-0x0c",
+    "opt_k": 11,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "x6",
+      "g0",
+      "g7",
+      "g8",
+      "g10",
+      "g9",
+      "g6"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/snow3g_x0c_d2_opt11.slp",
+    "cnf_gz": "proofs/snow3g_x0c_d2_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/snow3g_x0c_d2_unsat_k10.lrat.gz",
+    "lrat_steps": 44
+  }
+]

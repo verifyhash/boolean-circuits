@@ -1,0 +1,21 @@
+{
+  "title": "LRAT-Proven Exact Optimal 2-Input XOR Circuits for 28 Cryptographic 8x8 Binary Linear Layers",
+  "upload_type": "software",
+  "description": "28 provably optimal 2-input XOR (s-XOR) straight-line programs for cryptographic 8x8 binary linear layers, each verified exhaustively over all 256 inputs against its exact matrix and paired with a machine-checkable LRAT UNSAT proof certifying no (k-1)-gate circuit exists: ccsds_x03_d2 (8 XOR, 2 LRAT steps), ccsds_x05_d2 (10 XOR, 21 LRAT steps), ccsds_x06_d2 (8 XOR, 14 LRAT steps), ccsds_x09_d2 (11 XOR, 41 LRAT steps), ccsds_x0a_d2 (11 XOR, 30 LRAT steps), ccsds_x0b_d2 (15 XOR, 55 LRAT steps), ccsds_x0c_d2 (9 XOR, 19 LRAT steps), hierocrypt_x05_unbounded (10 XOR, 189,634 LRAT steps), hierocrypt_x08_d3 (7 XOR, 696 LRAT steps), hierocrypt_x0b_d3 (10 XOR, 125,854 LRAT steps), hierocrypt_x0b_unbounded (10 XOR, 145,757 LRAT steps), shark_x03_unbounded (10 XOR, 131,470 LRAT steps), shark_x04_d3 (7 XOR, 1,610 LRAT steps), shark_x05_d3 (10 XOR, 65,250 LRAT steps), shark_x08_d3 (9 XOR, 23,631 LRAT steps), snow3g_x03_d2 (9 XOR, 12 LRAT steps), snow3g_x03_d3 (9 XOR, 46,533 LRAT steps), snow3g_x03_unbounded (9 XOR, 45,019 LRAT steps), snow3g_x04_d3 (6 XOR, 294 LRAT steps), snow3g_x04_unbounded (6 XOR, 294 LRAT steps), snow3g_x05_d2 (12 XOR, 45 LRAT steps), snow3g_x06_d2 (10 XOR, 23 LRAT steps), snow3g_x06_unbounded (10 XOR, 219,326 LRAT steps), snow3g_x07_d2 (14 XOR, 42 LRAT steps), snow3g_x08_d3 (8 XOR, 4,328 LRAT steps), snow3g_x08_unbounded (8 XOR, 3,964 LRAT steps), snow3g_x08_d2 (9 XOR, 18 LRAT steps), snow3g_x0c_d2 (11 XOR, 44 LRAT steps).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.51.0",
+  "keywords": [
+    "Boolean circuits",
+    "XOR circuit optimality",
+    "LRAT UNSAT proof",
+    "cryptographic linear layers",
+    "formal verification"
+  ],
+  "access_right": "open"
+}
