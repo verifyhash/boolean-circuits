@@ -1,0 +1,3682 @@
+[
+  {
+    "id": "gf256_0x12b_x03_d2",
+    "name": "gf256_0x12b_x03",
+    "spec": "IEEE 802.11 / Classic McEliece / Goppa GF(2^8)/(0x12b) mul-by-0x03",
+    "opt_k": 10,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g7",
+      "g1",
+      "g8",
+      "g3",
+      "g9",
+      "g4",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x12b_x03_d2_opt10.slp",
+    "cnf_gz": "proofs/gf256_0x12b_x03_d2_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x12b_x03_d2_unsat_k9.lrat.gz",
+    "lrat_steps": 12
+  },
+  {
+    "id": "gf256_0x12b_x03_d3",
+    "name": "gf256_0x12b_x03",
+    "spec": "IEEE 802.11 / Classic McEliece / Goppa GF(2^8)/(0x12b) mul-by-0x03",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g7",
+      "g0",
+      "g8",
+      "g1",
+      "g9",
+      "g2",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x12b_x03_d3_opt10.slp",
+    "cnf_gz": "proofs/gf256_0x12b_x03_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x12b_x03_d3_unsat_k9.lrat.gz",
+    "lrat_steps": 89321
+  },
+  {
+    "id": "gf256_0x12b_x03_unbounded",
+    "name": "gf256_0x12b_x03",
+    "spec": "IEEE 802.11 / Classic McEliece / Goppa GF(2^8)/(0x12b) mul-by-0x03",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g6",
+      "g0",
+      "g7",
+      "g1",
+      "g9",
+      "g2",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x12b_x03_unbounded_opt10.slp",
+    "cnf_gz": "proofs/gf256_0x12b_x03_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x12b_x03_unbounded_unsat_k9.lrat.gz",
+    "lrat_steps": 152625
+  },
+  {
+    "id": "gf256_0x12b_x04_d3",
+    "name": "gf256_0x12b_x04",
+    "spec": "IEEE 802.11 / Classic McEliece / Goppa GF(2^8)/(0x12b) mul-by-0x04",
+    "opt_k": 6,
+    "max_depth": 3,
+    "realized_depth": 1,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "g5",
+      "g2",
+      "g0",
+      "g3",
+      "g1",
+      "g4",
+      "x5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x12b_x04_d3_opt6.slp",
+    "cnf_gz": "proofs/gf256_0x12b_x04_d3_unsat_k5.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x12b_x04_d3_unsat_k5.lrat.gz",
+    "lrat_steps": 703
+  },
+  {
+    "id": "gf256_0x12b_x04_unbounded",
+    "name": "gf256_0x12b_x04",
+    "spec": "IEEE 802.11 / Classic McEliece / Goppa GF(2^8)/(0x12b) mul-by-0x04",
+    "opt_k": 6,
+    "max_depth": null,
+    "realized_depth": 1,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "g5",
+      "g2",
+      "g0",
+      "g3",
+      "g1",
+      "g4",
+      "x5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x12b_x04_unbounded_opt6.slp",
+    "cnf_gz": "proofs/gf256_0x12b_x04_unbounded_unsat_k5.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x12b_x04_unbounded_unsat_k5.lrat.gz",
+    "lrat_steps": 703
+  },
+  {
+    "id": "gf256_0x12b_x05_d2",
+    "name": "gf256_0x12b_x05",
+    "spec": "IEEE 802.11 / Classic McEliece / Goppa GF(2^8)/(0x12b) mul-by-0x05",
+    "opt_k": 11,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g9",
+      "g7",
+      "g5",
+      "g8",
+      "g6",
+      "g10",
+      "g3"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x12b_x05_d2_opt11.slp",
+    "cnf_gz": "proofs/gf256_0x12b_x05_d2_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x12b_x05_d2_unsat_k10.lrat.gz",
+    "lrat_steps": 30
+  },
+  {
+    "id": "gf256_0x12b_x06_d2",
+    "name": "gf256_0x12b_x06",
+    "spec": "IEEE 802.11 / Classic McEliece / Goppa GF(2^8)/(0x12b) mul-by-0x06",
+    "opt_k": 13,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g0",
+      "g8",
+      "g11",
+      "g9",
+      "g12",
+      "g10",
+      "g5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x12b_x06_d2_opt13.slp",
+    "cnf_gz": "proofs/gf256_0x12b_x06_d2_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x12b_x06_d2_unsat_k12.lrat.gz",
+    "lrat_steps": 30
+  },
+  {
+    "id": "gf256_0x12b_x08_d2",
+    "name": "gf256_0x12b_x08",
+    "spec": "IEEE 802.11 / Classic McEliece / Goppa GF(2^8)/(0x12b) mul-by-0x08",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "g3",
+      "g5",
+      "g6",
+      "g0",
+      "g7",
+      "g1",
+      "g2"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x12b_x08_d2_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x12b_x08_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x12b_x08_d2_unsat_k7.lrat.gz",
+    "lrat_steps": 1
+  },
+  {
+    "id": "gf256_0x12b_x08_d3",
+    "name": "gf256_0x12b_x08",
+    "spec": "IEEE 802.11 / Classic McEliece / Goppa GF(2^8)/(0x12b) mul-by-0x08",
+    "opt_k": 8,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "g7",
+      "g4",
+      "g5",
+      "g0",
+      "g6",
+      "g1",
+      "g2"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x12b_x08_d3_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x12b_x08_d3_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x12b_x08_d3_unsat_k7.lrat.gz",
+    "lrat_steps": 8010
+  },
+  {
+    "id": "gf256_0x12b_x08_unbounded",
+    "name": "gf256_0x12b_x08",
+    "spec": "IEEE 802.11 / Classic McEliece / Goppa GF(2^8)/(0x12b) mul-by-0x08",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "g7",
+      "g4",
+      "g5",
+      "g0",
+      "g6",
+      "g1",
+      "g2"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x12b_x08_unbounded_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x12b_x08_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x12b_x08_unbounded_unsat_k7.lrat.gz",
+    "lrat_steps": 7771
+  },
+  {
+    "id": "gf256_0x12b_x09_d2",
+    "name": "gf256_0x12b_x09",
+    "spec": "IEEE 802.11 / Classic McEliece / Goppa GF(2^8)/(0x12b) mul-by-0x09",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g5",
+      "g7",
+      "g6",
+      "g4",
+      "g2",
+      "x3",
+      "x4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x12b_x09_d2_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x12b_x09_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x12b_x09_d2_unsat_k7.lrat.gz",
+    "lrat_steps": 30
+  },
+  {
+    "id": "gf256_0x12b_x09_d3",
+    "name": "gf256_0x12b_x09",
+    "spec": "IEEE 802.11 / Classic McEliece / Goppa GF(2^8)/(0x12b) mul-by-0x09",
+    "opt_k": 8,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g5",
+      "g6",
+      "g7",
+      "g4",
+      "g2",
+      "x3",
+      "x4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x12b_x09_d3_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x12b_x09_d3_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x12b_x09_d3_unsat_k7.lrat.gz",
+    "lrat_steps": 6572
+  },
+  {
+    "id": "gf256_0x12b_x09_unbounded",
+    "name": "gf256_0x12b_x09",
+    "spec": "IEEE 802.11 / Classic McEliece / Goppa GF(2^8)/(0x12b) mul-by-0x09",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g5",
+      "g6",
+      "g7",
+      "g4",
+      "g2",
+      "x3",
+      "x4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x12b_x09_unbounded_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x12b_x09_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x12b_x09_unbounded_unsat_k7.lrat.gz",
+    "lrat_steps": 6428
+  },
+  {
+    "id": "gf256_0x12b_x0a_d2",
+    "name": "gf256_0x12b_x0a",
+    "spec": "IEEE 802.11 / Classic McEliece / Goppa GF(2^8)/(0x12b) mul-by-0x0a",
+    "opt_k": 12,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g11",
+      "g9",
+      "g5",
+      "g7",
+      "g6",
+      "g8",
+      "g10"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x12b_x0a_d2_opt12.slp",
+    "cnf_gz": "proofs/gf256_0x12b_x0a_d2_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x12b_x0a_d2_unsat_k11.lrat.gz",
+    "lrat_steps": 39
+  },
+  {
+    "id": "gf256_0x18d_x03_d2",
+    "name": "gf256_0x18d_x03",
+    "spec": "ISO/IEC / Blu-ray / RAID / RS GF(2^8)/(0x18d) mul-by-0x03",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g0",
+      "g6",
+      "g7",
+      "g3",
+      "g4",
+      "g5",
+      "x6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x18d_x03_d2_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x18d_x03_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x18d_x03_d2_unsat_k7.lrat.gz",
+    "lrat_steps": 1
+  },
+  {
+    "id": "gf256_0x18d_x03_d3",
+    "name": "gf256_0x18d_x03",
+    "spec": "ISO/IEC / Blu-ray / RAID / RS GF(2^8)/(0x18d) mul-by-0x03",
+    "opt_k": 8,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g0",
+      "g6",
+      "g7",
+      "g1",
+      "g2",
+      "g3",
+      "x6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x18d_x03_d3_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x18d_x03_d3_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x18d_x03_d3_unsat_k7.lrat.gz",
+    "lrat_steps": 8670
+  },
+  {
+    "id": "gf256_0x18d_x03_unbounded",
+    "name": "gf256_0x18d_x03",
+    "spec": "ISO/IEC / Blu-ray / RAID / RS GF(2^8)/(0x18d) mul-by-0x03",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g0",
+      "g6",
+      "g7",
+      "g1",
+      "g2",
+      "g3",
+      "x6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x18d_x03_unbounded_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x18d_x03_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x18d_x03_unbounded_unsat_k7.lrat.gz",
+    "lrat_steps": 7263
+  },
+  {
+    "id": "gf256_0x18d_x04_d3",
+    "name": "gf256_0x18d_x04",
+    "spec": "ISO/IEC / Blu-ray / RAID / RS GF(2^8)/(0x18d) mul-by-0x04",
+    "opt_k": 5,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "x7",
+      "g3",
+      "g0",
+      "g1",
+      "x3",
+      "x4",
+      "g4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x18d_x04_d3_opt5.slp",
+    "cnf_gz": "proofs/gf256_0x18d_x04_d3_unsat_k4.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x18d_x04_d3_unsat_k4.lrat.gz",
+    "lrat_steps": 123
+  },
+  {
+    "id": "gf256_0x18d_x04_unbounded",
+    "name": "gf256_0x18d_x04",
+    "spec": "ISO/IEC / Blu-ray / RAID / RS GF(2^8)/(0x18d) mul-by-0x04",
+    "opt_k": 5,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "x7",
+      "g3",
+      "g0",
+      "g1",
+      "x3",
+      "x4",
+      "g4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x18d_x04_unbounded_opt5.slp",
+    "cnf_gz": "proofs/gf256_0x18d_x04_unbounded_unsat_k4.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x18d_x04_unbounded_unsat_k4.lrat.gz",
+    "lrat_steps": 123
+  },
+  {
+    "id": "gf256_0x18d_x05_d2",
+    "name": "gf256_0x18d_x05",
+    "spec": "ISO/IEC / Blu-ray / RAID / RS GF(2^8)/(0x18d) mul-by-0x05",
+    "opt_k": 11,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g1",
+      "g10",
+      "g7",
+      "g8",
+      "g3",
+      "g5",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x18d_x05_d2_opt11.slp",
+    "cnf_gz": "proofs/gf256_0x18d_x05_d2_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x18d_x05_d2_unsat_k10.lrat.gz",
+    "lrat_steps": 41
+  },
+  {
+    "id": "gf256_0x18d_x06_d2",
+    "name": "gf256_0x18d_x06",
+    "spec": "ISO/IEC / Blu-ray / RAID / RS GF(2^8)/(0x18d) mul-by-0x06",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "g0",
+      "g5",
+      "g7",
+      "g6",
+      "g3",
+      "g4",
+      "x5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x18d_x06_d2_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x18d_x06_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x18d_x06_d2_unsat_k7.lrat.gz",
+    "lrat_steps": 26
+  },
+  {
+    "id": "gf256_0x18d_x06_d3",
+    "name": "gf256_0x18d_x06",
+    "spec": "ISO/IEC / Blu-ray / RAID / RS GF(2^8)/(0x18d) mul-by-0x06",
+    "opt_k": 8,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "g3",
+      "g5",
+      "g7",
+      "g6",
+      "g0",
+      "g1",
+      "x5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x18d_x06_d3_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x18d_x06_d3_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x18d_x06_d3_unsat_k7.lrat.gz",
+    "lrat_steps": 8548
+  },
+  {
+    "id": "gf256_0x18d_x06_unbounded",
+    "name": "gf256_0x18d_x06",
+    "spec": "ISO/IEC / Blu-ray / RAID / RS GF(2^8)/(0x18d) mul-by-0x06",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "g3",
+      "g5",
+      "g7",
+      "g6",
+      "g0",
+      "g1",
+      "x5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x18d_x06_unbounded_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x18d_x06_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x18d_x06_unbounded_unsat_k7.lrat.gz",
+    "lrat_steps": 7591
+  },
+  {
+    "id": "gf256_0x18d_x08_d3",
+    "name": "gf256_0x18d_x08",
+    "spec": "ISO/IEC / Blu-ray / RAID / RS GF(2^8)/(0x18d) mul-by-0x08",
+    "opt_k": 7,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g3",
+      "g6",
+      "g0",
+      "g1",
+      "g2",
+      "x3",
+      "g5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x18d_x08_d3_opt7.slp",
+    "cnf_gz": "proofs/gf256_0x18d_x08_d3_unsat_k6.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x18d_x08_d3_unsat_k6.lrat.gz",
+    "lrat_steps": 1520
+  },
+  {
+    "id": "gf256_0x18d_x08_unbounded",
+    "name": "gf256_0x18d_x08",
+    "spec": "ISO/IEC / Blu-ray / RAID / RS GF(2^8)/(0x18d) mul-by-0x08",
+    "opt_k": 7,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g4",
+      "g2",
+      "g0",
+      "g1",
+      "g3",
+      "x3",
+      "g6"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x18d_x08_unbounded_opt7.slp",
+    "cnf_gz": "proofs/gf256_0x18d_x08_unbounded_unsat_k6.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x18d_x08_unbounded_unsat_k6.lrat.gz",
+    "lrat_steps": 1540
+  },
+  {
+    "id": "gf256_0x18d_x08_d2",
+    "name": "gf256_0x18d_x08",
+    "spec": "ISO/IEC / Blu-ray / RAID / RS GF(2^8)/(0x18d) mul-by-0x08",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g5",
+      "g4",
+      "g0",
+      "g1",
+      "g2",
+      "x3",
+      "g7"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x18d_x08_d2_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x18d_x08_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x18d_x08_d2_unsat_k7.lrat.gz",
+    "lrat_steps": 4
+  },
+  {
+    "id": "gf256_0x18d_x09_d2",
+    "name": "gf256_0x18d_x09",
+    "spec": "ISO/IEC / Blu-ray / RAID / RS GF(2^8)/(0x18d) mul-by-0x09",
+    "opt_k": 12,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g10",
+      "g7",
+      "g5",
+      "g6",
+      "g9",
+      "g2",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x18d_x09_d2_opt12.slp",
+    "cnf_gz": "proofs/gf256_0x18d_x09_d2_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x18d_x09_d2_unsat_k11.lrat.gz",
+    "lrat_steps": 50
+  },
+  {
+    "id": "gf256_0x18d_x0a_d2",
+    "name": "gf256_0x18d_x0a",
+    "spec": "ISO/IEC / Blu-ray / RAID / RS GF(2^8)/(0x18d) mul-by-0x0a",
+    "opt_k": 13,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g11",
+      "g12",
+      "g10",
+      "g8",
+      "g9",
+      "g3",
+      "g5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x18d_x0a_d2_opt13.slp",
+    "cnf_gz": "proofs/gf256_0x18d_x0a_d2_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x18d_x0a_d2_unsat_k12.lrat.gz",
+    "lrat_steps": 55
+  },
+  {
+    "id": "gf256_0x18d_x0c_d2",
+    "name": "gf256_0x18d_x0c",
+    "spec": "ISO/IEC / Blu-ray / RAID / RS GF(2^8)/(0x18d) mul-by-0x0c",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "x6",
+      "g6",
+      "g4",
+      "g7",
+      "g5",
+      "g3",
+      "x4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x18d_x0c_d2_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x18d_x0c_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x18d_x0c_d2_unsat_k7.lrat.gz",
+    "lrat_steps": 36
+  },
+  {
+    "id": "gf256_0x18d_x0c_d3",
+    "name": "gf256_0x18d_x0c",
+    "spec": "ISO/IEC / Blu-ray / RAID / RS GF(2^8)/(0x18d) mul-by-0x0c",
+    "opt_k": 8,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "x6",
+      "g4",
+      "g5",
+      "g7",
+      "g6",
+      "g0",
+      "x4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x18d_x0c_d3_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x18d_x0c_d3_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x18d_x0c_d3_unsat_k7.lrat.gz",
+    "lrat_steps": 9553
+  },
+  {
+    "id": "gf256_0x18d_x0c_unbounded",
+    "name": "gf256_0x18d_x0c",
+    "spec": "ISO/IEC / Blu-ray / RAID / RS GF(2^8)/(0x18d) mul-by-0x0c",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "x6",
+      "g4",
+      "g5",
+      "g7",
+      "g6",
+      "g0",
+      "x4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x18d_x0c_unbounded_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x18d_x0c_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x18d_x0c_unbounded_unsat_k7.lrat.gz",
+    "lrat_steps": 6823
+  },
+  {
+    "id": "hierocrypt_x06_d3",
+    "name": "hierocrypt_x06",
+    "spec": "CRYPTREC/NESSIE Hierocrypt-3 MDS GF(2^8)/(0x163) mul-by-0x06",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g9",
+      "g6",
+      "g0",
+      "g1",
+      "g10",
+      "g5",
+      "g8"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x06_d3_opt11.slp",
+    "cnf_gz": "proofs/hierocrypt_x06_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x06_d3_unsat_k10.lrat.gz",
+    "lrat_steps": 240399
+  }
+]

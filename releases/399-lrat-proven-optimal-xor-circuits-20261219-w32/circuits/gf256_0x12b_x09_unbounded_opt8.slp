@@ -1,0 +1,11 @@
+# IEEE 802.11 / Classic McEliece / Goppa GF(2^8)/(0x12b) mul-by-0x09 -- exact optimal 8-XOR circuit (unbounded depth, realized at depth 2)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g0, g5, g6, g7, g4, g2, x3, x4
+g0 = x0 XOR x5
+g1 = x1 XOR x6
+g2 = x2 XOR x7
+g3 = x3 XOR x7
+g4 = x4 XOR g1
+g5 = x5 XOR g1
+g6 = x6 XOR g2
+g7 = g0 XOR g3
