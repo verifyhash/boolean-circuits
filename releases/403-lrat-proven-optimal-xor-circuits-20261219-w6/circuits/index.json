@@ -1,0 +1,723 @@
+[
+  {
+    "id": "aes_gf256_x0b_d3",
+    "name": "aes_gf256_x0b",
+    "spec": "FIPS 197 \u00a75.3.3 InvMixColumns mul-by-0x0b over GF(2^8)/(0x11b)",
+    "opt_k": 15,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g13",
+      "g9",
+      "g11",
+      "g14",
+      "g12",
+      "g10",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf256_x0b_d3_opt15.slp",
+    "cnf_gz": "proofs/aes_gf256_x0b_d3_unsat_k14.cnf.gz",
+    "lrat_gz": "proofs/aes_gf256_x0b_d3_unsat_k14.lrat.xz.part00",
+    "lrat_parts": [
+      "proofs/aes_gf256_x0b_d3_unsat_k14.lrat.xz.part00",
+      "proofs/aes_gf256_x0b_d3_unsat_k14.lrat.xz.part01",
+      "proofs/aes_gf256_x0b_d3_unsat_k14.lrat.xz.part02",
+      "proofs/aes_gf256_x0b_d3_unsat_k14.lrat.xz.part03",
+      "proofs/aes_gf256_x0b_d3_unsat_k14.lrat.xz.part04",
+      "proofs/aes_gf256_x0b_d3_unsat_k14.lrat.xz.part05"
+    ],
+    "lrat_steps": 2447432
+  },
+  {
+    "id": "aes_gf256_x0e_d3",
+    "name": "aes_gf256_x0e",
+    "spec": "FIPS 197 \u00a75.3.3 InvMixColumns mul-by-0x0e over GF(2^8)/(0x11b)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g1",
+      "g6",
+      "g11",
+      "g12",
+      "g13",
+      "g9",
+      "g8"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_gf256_x0e_d3_opt14.slp",
+    "cnf_gz": "proofs/aes_gf256_x0e_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/aes_gf256_x0e_d3_unsat_k13.lrat.xz.part00",
+    "lrat_parts": [
+      "proofs/aes_gf256_x0e_d3_unsat_k13.lrat.xz.part00",
+      "proofs/aes_gf256_x0e_d3_unsat_k13.lrat.xz.part01",
+      "proofs/aes_gf256_x0e_d3_unsat_k13.lrat.xz.part02"
+    ],
+    "lrat_steps": 1231648
+  },
+  {
+    "id": "aria_sb2_aff_inv_d3",
+    "name": "aria_sb2_aff_inv",
+    "spec": "RFC 5794 / KS X 1213 ARIA SB2 inverse 8x8 affine matrix (exact inverse of A2, 256/256 verified)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g12",
+      "g13",
+      "g9",
+      "g7",
+      "g6",
+      "g4",
+      "g11",
+      "g10"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aria_sb2_aff_inv_d3_opt14.slp",
+    "cnf_gz": "proofs/aria_sb2_aff_inv_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/aria_sb2_aff_inv_d3_unsat_k13.lrat.gz",
+    "lrat_parts": [
+      "proofs/aria_sb2_aff_inv_d3_unsat_k13.lrat.gz"
+    ],
+    "lrat_steps": 299910
+  },
+  {
+    "id": "aria_sb2_aff_d3",
+    "name": "aria_sb2_aff",
+    "spec": "RFC 5794 / KS X 1213 ARIA SB2 forward 8x8 affine matrix (256/256 verified vs official SB2 LUT, c=0xe2, exp=247 mod 0x11b)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g13",
+      "g10",
+      "g11",
+      "g4",
+      "g2",
+      "g12",
+      "g9"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aria_sb2_aff_d3_opt14.slp",
+    "cnf_gz": "proofs/aria_sb2_aff_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/aria_sb2_aff_d3_unsat_k13.lrat.gz",
+    "lrat_parts": [
+      "proofs/aria_sb2_aff_d3_unsat_k13.lrat.gz"
+    ],
+    "lrat_steps": 207394
+  },
+  {
+    "id": "grostl_x07_d3",
+    "name": "grostl_x07",
+    "spec": "SHA-3 finalist Grostl MDS mul-by-0x07 over GF(2^8)/(0x11b)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g4",
+      "g12",
+      "g13",
+      "g10",
+      "g11",
+      "g7",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/grostl_x07_d3_opt14.slp",
+    "cnf_gz": "proofs/grostl_x07_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/grostl_x07_d3_unsat_k13.lrat.xz.part00",
+    "lrat_parts": [
+      "proofs/grostl_x07_d3_unsat_k13.lrat.xz.part00",
+      "proofs/grostl_x07_d3_unsat_k13.lrat.xz.part01",
+      "proofs/grostl_x07_d3_unsat_k13.lrat.xz.part02",
+      "proofs/grostl_x07_d3_unsat_k13.lrat.xz.part03"
+    ],
+    "lrat_steps": 1606473
+  },
+  {
+    "id": "kuznyechik_x94_d3",
+    "name": "kuznyechik_x94",
+    "spec": "GOST R 34.12-2015 Kuznyechik L-function mul-by-0x94 over GF(2^8)/(0x1c3)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g7",
+      "g11",
+      "g6",
+      "g10",
+      "g12",
+      "g8",
+      "g13"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_x94_d3_opt14.slp",
+    "cnf_gz": "proofs/kuznyechik_x94_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_x94_d3_unsat_k13.lrat.xz.part00",
+    "lrat_parts": [
+      "proofs/kuznyechik_x94_d3_unsat_k13.lrat.xz.part00",
+      "proofs/kuznyechik_x94_d3_unsat_k13.lrat.xz.part01",
+      "proofs/kuznyechik_x94_d3_unsat_k13.lrat.xz.part02",
+      "proofs/kuznyechik_x94_d3_unsat_k13.lrat.xz.part03"
+    ],
+    "lrat_steps": 1896255
+  }
+]

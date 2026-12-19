@@ -1,0 +1,17 @@
+# SHA-3 finalist Grostl MDS mul-by-0x07 over GF(2^8)/(0x11b) -- exact optimal 14-XOR circuit (depth <= 3, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g5, g4, g12, g13, g10, g11, g7, g8
+g0 = x0 XOR x6
+g1 = x3 XOR x6
+g2 = x5 XOR x6
+g3 = x1 XOR x7
+g4 = x1 XOR g0
+g5 = x7 XOR g0
+g6 = x4 XOR g1
+g7 = x4 XOR g2
+g8 = x7 XOR g2
+g9 = x2 XOR g3
+g10 = x2 XOR g6
+g11 = g6 XOR g8
+g12 = x0 XOR g9
+g13 = g1 XOR g9

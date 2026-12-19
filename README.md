@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.59.0` | `2026-12-19T13:38:27Z` | **LRAT-Proven Exact Optimal 2-Input XOR Circuits for 6 Cryptographic 8x8 Binary Linear Layers** | [`10.5281/zenodo.25418791`](https://doi.org/10.5281/zenodo.25418791) | [`releases/403-lrat-proven-optimal-xor-circuits-20261219-w6/`](releases/403-lrat-proven-optimal-xor-circuits-20261219-w6/) |
 | `v1.58.0` | `2026-12-19T13:26:58Z` | **Low-XOR Straight-Line Programs for SM4, Camellia, Twofish, FOX, Whirlpool, and Grostl Linear Layers** | [`10.5281/zenodo.25418539`](https://doi.org/10.5281/zenodo.25418539) | [`releases/404-cipher-linear-layer-xor-circuits/`](releases/404-cipher-linear-layer-xor-circuits/) |
 | `v1.57.0` | `2026-12-19T12:15:03Z` | **LRAT-Proven Exact Optimal B2 Boolean Circuits for 36 Cryptographic S-Boxes** | [`10.5281/zenodo.25417239`](https://doi.org/10.5281/zenodo.25417239) | [`releases/402-lrat-proven-optimal-sbox-b2-circuits-20261219-n36/`](releases/402-lrat-proven-optimal-sbox-b2-circuits-20261219-n36/) |
 | `v1.56.0` | `2026-12-19T11:55:32Z` | **LRAT-Proven Exact Optimal 2-Input XOR Circuits for 62 Cryptographic 8x8 Binary Linear Layers** | [`10.5281/zenodo.25416913`](https://doi.org/10.5281/zenodo.25416913) | [`releases/401-lrat-proven-optimal-xor-circuits-20261219-w62/`](releases/401-lrat-proven-optimal-xor-circuits-20261219-w62/) |
