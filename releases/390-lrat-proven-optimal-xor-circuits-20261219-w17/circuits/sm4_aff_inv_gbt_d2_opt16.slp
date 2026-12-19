@@ -1,0 +1,19 @@
+# GB/T 32907 / ISO/IEC 18033-3 SM4 Inverse S-box 8x8 binary affine matrix (row0=0xD3^-1, verified vs S[0..7]) -- exact optimal 16-XOR circuit (depth <= 2, realized at depth 2)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g11, g13, g8, g9, g10, g12, g15, g14
+g0 = x1 XOR x6
+g1 = x2 XOR x3
+g2 = x2 XOR x7
+g3 = x3 XOR x4
+g4 = x4 XOR x5
+g5 = x5 XOR x6
+g6 = x5 XOR x7
+g7 = x6 XOR x7
+g8 = g1 XOR x0
+g9 = g3 XOR x1
+g10 = g4 XOR x2
+g11 = g0 XOR x0
+g12 = g5 XOR x3
+g13 = g2 XOR x1
+g14 = g6 XOR x0
+g15 = g7 XOR x4

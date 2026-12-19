@@ -1,0 +1,15 @@
+# FIPS 197 §5.3.2 AES Inverse S-box 8x8 binary affine matrix (linear part) -- exact optimal 12-XOR circuit (depth <= 2, realized at depth 2)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g11, g6, g9, g4, g7, g10, g5, g8
+g0 = x0 XOR x5
+g1 = x1 XOR x4
+g2 = x2 XOR x7
+g3 = x3 XOR x6
+g4 = g0 XOR x2
+g5 = g0 XOR x3
+g6 = g3 XOR x0
+g7 = g3 XOR x1
+g8 = g1 XOR x6
+g9 = g1 XOR x7
+g10 = g2 XOR x4
+g11 = g2 XOR x5

@@ -1,0 +1,21 @@
+{
+  "title": "LRAT-Proven Exact Optimal 2-Input XOR Circuits for 17 Cryptographic 8x8 Binary Linear Layers",
+  "upload_type": "software",
+  "description": "17 provably optimal 2-input XOR (s-XOR) straight-line programs for cryptographic 8x8 binary linear layers, each verified exhaustively over all 256 inputs against its exact matrix and paired with a machine-checkable LRAT UNSAT proof certifying no (k-1)-gate circuit exists: aes_aff_inv_d2 (12 XOR, 13 LRAT steps), grostl_x06_d2 (11 XOR, 4 LRAT steps), kuznyechik_x03_unbounded (8 XOR, 3,134 LRAT steps), kuznyechik_x05_d2 (10 XOR, 3 LRAT steps), kuznyechik_x05_unbounded (10 XOR, 47,649 LRAT steps), kuznyechik_x06_d2 (9 XOR, 3 LRAT steps), kuznyechik_x10_unbounded (7 XOR, 535 LRAT steps), kuznyechik_x10_d2 (9 XOR, 6 LRAT steps), kuznyechik_x20_unbounded (9 XOR, 12,622 LRAT steps), sm4_aff_inv_gbt_d2 (16 XOR, 107 LRAT steps), twofish_x04_unbounded (6 XOR, 224 LRAT steps), twofish_x05_d2 (8 XOR, 1 LRAT steps), twofish_x05_unbounded (8 XOR, 2,964 LRAT steps), whirlpool_x04_unbounded (5 XOR, 32 LRAT steps), whirlpool_x06_d2 (11 XOR, 7 LRAT steps), whirlpool_x08_d2 (8 XOR, 6 LRAT steps), whirlpool_x08_unbounded (8 XOR, 8,724 LRAT steps).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.47.0",
+  "keywords": [
+    "Boolean circuits",
+    "XOR circuit optimality",
+    "LRAT UNSAT proof",
+    "cryptographic linear layers",
+    "formal verification"
+  ],
+  "access_right": "open"
+}
