@@ -1,0 +1,3 @@
+g0 = ANDN1(x0, x1)
+g1 = OR(x0, x2)
+g2 = ANDN2(g0, g1)

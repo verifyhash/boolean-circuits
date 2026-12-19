@@ -1,0 +1,3 @@
+g0 = XOR(x0, x2)
+g1 = XOR(x1, x3)
+g2 = NOR(g0, g1)

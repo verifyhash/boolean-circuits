@@ -1,0 +1,7 @@
+g0 = AND(x0, x2)
+g1 = AND(x0, x3)
+g2 = AND(x1, x3)
+g3 = XOR(x2, x3)
+g4 = XOR(g0, g2)
+g5 = AND(x1, g3)
+g6 = XOR(g1, g5)

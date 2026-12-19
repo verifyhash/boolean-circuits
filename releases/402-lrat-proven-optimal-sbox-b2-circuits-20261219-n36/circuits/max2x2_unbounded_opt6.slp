@@ -1,0 +1,6 @@
+g0 = ANDN1(x1, x3)
+g1 = ANDN2(x1, x3)
+g2 = OR(x1, x3)
+g3 = ANDN1(x2, g0)
+g4 = ANDN1(x0, g1)
+g5 = OR(g3, g4)

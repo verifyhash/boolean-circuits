@@ -1,0 +1,4 @@
+g0 = AND(x1, x2)
+g1 = OR(x1, x2)
+g2 = AND(x0, g1)
+g3 = OR(g0, g2)
