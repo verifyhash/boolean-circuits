@@ -1,0 +1,12 @@
+# 3GPP TS 35.221 ZUC GF((2^4)^2) tower-field isomorphism T (p4=0x13, lam=0xd, root=0x85, 65,536/65,536 verified) -- exact optimal 9-XOR circuit (unbounded depth, realized at depth 5)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g8, g2, g6, x3, g5, g1, g3, g7
+g0 = x3 XOR x4
+g1 = x5 XOR g0
+g2 = x7 XOR g0
+g3 = x2 XOR x4
+g4 = x0 XOR x2
+g5 = x6 XOR g2
+g6 = x1 XOR g5
+g7 = x2 XOR g6
+g8 = x1 XOR g4

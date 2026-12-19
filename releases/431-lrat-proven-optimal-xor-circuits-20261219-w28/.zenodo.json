@@ -1,0 +1,21 @@
+{
+  "title": "LRAT-Proven Exact Optimal 2-Input XOR Circuits for 28 Cryptographic 8x8 Binary Linear Layers",
+  "upload_type": "software",
+  "description": "28 provably optimal 2-input XOR (s-XOR) straight-line programs for cryptographic 8x8 binary linear layers, each verified exhaustively over all 256 inputs against its exact matrix and paired with a machine-checkable LRAT UNSAT proof certifying no (k-1)-gate circuit exists: aes_gf242_t_inv_unbounded (10 XOR, 35,674 LRAT steps), aes_gf242_t_inv_d3 (11 XOR, 33,841 LRAT steps), aes_gf242_t_unbounded (10 XOR, 35,348 LRAT steps), aes_gf242_t_d3 (11 XOR, 35,929 LRAT steps), aria_x2_aesni_m2_d3 (13 XOR, 128,265 LRAT steps), clefia_whirlpool_gf242_t_inv_d2 (9 XOR, 30 LRAT steps), clefia_whirlpool_gf242_t_inv_d3 (9 XOR, 3,494 LRAT steps), clefia_whirlpool_gf242_t_inv_unbounded (9 XOR, 27,736 LRAT steps), clefia_whirlpool_gf242_t_d2 (9 XOR, 30 LRAT steps), clefia_whirlpool_gf242_t_d3 (9 XOR, 4,866 LRAT steps), clefia_whirlpool_gf242_t_unbounded (9 XOR, 17,802 LRAT steps), seed_gf242_t_inv_d3 (12 XOR, 44,871 LRAT steps), seed_gf242_t_d3 (12 XOR, 306,253 LRAT steps), zuc_aesni_m2_inv_d3 (13 XOR, 208,348 LRAT steps), zuc_aesni_m2_d3 (13 XOR, 176,763 LRAT steps), zuc_aesni_phi_d3 (13 XOR, 426,201 LRAT steps), zuc_frob1_d3 (11 XOR, 27,182 LRAT steps), zuc_frob2_d3 (12 XOR, 387,478 LRAT steps), zuc_frob3_d3 (14 XOR, 363,331 LRAT steps), zuc_frob4_d3 (12 XOR, 155,359 LRAT steps), zuc_frob5_d3 (13 XOR, 242,433 LRAT steps), zuc_frob6_d3 (12 XOR, 274,721 LRAT steps), zuc_frob7_d3 (11 XOR, 28,425 LRAT steps), zuc_frob7_d2 (12 XOR, 30 LRAT steps), zuc_tower_t_inv_d3 (10 XOR, 6,522 LRAT steps), zuc_tower_t_inv_unbounded (9 XOR, 22,842 LRAT steps), zuc_tower_t_d3 (10 XOR, 19,869 LRAT steps), zuc_tower_t_unbounded (9 XOR, 7,747 LRAT steps).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.75.0",
+  "keywords": [
+    "Boolean circuits",
+    "XOR circuit optimality",
+    "LRAT UNSAT proof",
+    "cryptographic linear layers",
+    "formal verification"
+  ],
+  "access_right": "open"
+}

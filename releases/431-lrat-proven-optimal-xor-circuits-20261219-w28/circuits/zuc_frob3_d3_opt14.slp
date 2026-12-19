@@ -1,0 +1,17 @@
+# 3GPP TS 35.221 ZUC GF(2^8)/(0x18B) Itoh-Tsujii Frobenius map x -> x^8 (256/256 verified) -- exact optimal 14-XOR circuit (depth <= 3, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g13, g11, g4, g10, g7, g8, g5, g12
+g0 = x0 XOR x1
+g1 = x1 XOR x2
+g2 = x3 XOR x4
+g3 = x5 XOR x6
+g4 = x5 XOR x7
+g5 = x6 XOR x7
+g6 = x4 XOR g1
+g7 = x7 XOR g2
+g8 = x2 XOR g3
+g9 = x3 XOR g3
+g10 = x5 XOR g6
+g11 = g1 XOR g7
+g12 = g6 XOR g7
+g13 = g0 XOR g9

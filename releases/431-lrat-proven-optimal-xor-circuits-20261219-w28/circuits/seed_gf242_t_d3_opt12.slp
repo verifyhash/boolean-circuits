@@ -1,0 +1,15 @@
+# RFC 4269 / ISO Korean SEED GF((2^4)^2) polynomial tower-field isomorphism T (p4=0x13, lam=0xf, root=0x65, 65,536/65,536 verified) -- exact optimal 12-XOR circuit (depth <= 3, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g8, x6, g7, g4, g10, g11, g9, g6
+g0 = x2 XOR x4
+g1 = x3 XOR x5
+g2 = x3 XOR x7
+g3 = x0 XOR g0
+g4 = x7 XOR g0
+g5 = x2 XOR g1
+g6 = x6 XOR g1
+g7 = x1 XOR g2
+g8 = x1 XOR g3
+g9 = x1 XOR g4
+g10 = g2 XOR g5
+g11 = g0 XOR g7

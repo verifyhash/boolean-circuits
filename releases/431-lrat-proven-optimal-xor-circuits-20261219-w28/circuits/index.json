@@ -1,0 +1,3306 @@
+[
+  {
+    "id": "aes_gf242_t_inv_unbounded",
+    "name": "aes_gf242_t_inv",
+    "spec": "FIPS 197 AES (GF((2^4)^2) poly) GF((2^4)^2) inverse polynomial tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g8",
+      "g0",
+      "g5",
+      "g2",
+      "g4",
+      "g3",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf242_t_inv_unbounded_opt10.slp",
+    "cnf_gz": "proofs/aes_gf242_t_inv_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/aes_gf242_t_inv_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf242_t_inv_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 35674
+  },
+  {
+    "id": "aes_gf242_t_inv_d3",
+    "name": "aes_gf242_t_inv",
+    "spec": "FIPS 197 AES (GF((2^4)^2) poly) GF((2^4)^2) inverse polynomial tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g8",
+      "g1",
+      "g9",
+      "g6",
+      "g0",
+      "g10",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf242_t_inv_d3_opt11.slp",
+    "cnf_gz": "proofs/aes_gf242_t_inv_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf242_t_inv_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf242_t_inv_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 33841
+  },
+  {
+    "id": "aes_gf242_t_unbounded",
+    "name": "aes_gf242_t",
+    "spec": "FIPS 197 AES (GF((2^4)^2) poly) GF((2^4)^2) polynomial tower-field isomorphism T (p4=0x13, lam=0x8, root=0x22, 65,536/65,536 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g8",
+      "g3",
+      "g6",
+      "g7",
+      "g5",
+      "g2",
+      "g0"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf242_t_unbounded_opt10.slp",
+    "cnf_gz": "proofs/aes_gf242_t_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/aes_gf242_t_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf242_t_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 35348
+  },
+  {
+    "id": "aes_gf242_t_d3",
+    "name": "aes_gf242_t",
+    "spec": "FIPS 197 AES (GF((2^4)^2) poly) GF((2^4)^2) polynomial tower-field isomorphism T (p4=0x13, lam=0x8, root=0x22, 65,536/65,536 verified)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g8",
+      "g1",
+      "g10",
+      "g3",
+      "g7",
+      "g9",
+      "g2"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf242_t_d3_opt11.slp",
+    "cnf_gz": "proofs/aes_gf242_t_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf242_t_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf242_t_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 35929
+  },
+  {
+    "id": "aria_x2_aesni_m2_d3",
+    "name": "aria_x2_aesni_m2",
+    "spec": "RFC 5794 / KS X 1213 ARIA X2-via-AES-NI output bridge M2 = Frob^5 o A_AES^-1 (256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g7",
+      "g9",
+      "g11",
+      "g10",
+      "g0",
+      "g12",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aria_x2_aesni_m2_d3_opt13.slp",
+    "cnf_gz": "proofs/aria_x2_aesni_m2_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/aria_x2_aesni_m2_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/aria_x2_aesni_m2_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 128265
+  },
+  {
+    "id": "clefia_whirlpool_gf242_t_inv_d2",
+    "name": "clefia_whirlpool_gf242_t_inv",
+    "spec": "ISO CLEFIA / Whirlpool GF((2^4)^2) inverse polynomial tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 9,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g1",
+      "g0",
+      "g7",
+      "g6",
+      "x7",
+      "g8",
+      "g3"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/clefia_whirlpool_gf242_t_inv_d2_opt9.slp",
+    "cnf_gz": "proofs/clefia_whirlpool_gf242_t_inv_d2_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/clefia_whirlpool_gf242_t_inv_d2_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/clefia_whirlpool_gf242_t_inv_d2_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 30
+  },
+  {
+    "id": "clefia_whirlpool_gf242_t_inv_d3",
+    "name": "clefia_whirlpool_gf242_t_inv",
+    "spec": "ISO CLEFIA / Whirlpool GF((2^4)^2) inverse polynomial tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 9,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g3",
+      "g0",
+      "g7",
+      "g6",
+      "x7",
+      "g8",
+      "g2"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/clefia_whirlpool_gf242_t_inv_d3_opt9.slp",
+    "cnf_gz": "proofs/clefia_whirlpool_gf242_t_inv_d3_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/clefia_whirlpool_gf242_t_inv_d3_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/clefia_whirlpool_gf242_t_inv_d3_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 3494
+  },
+  {
+    "id": "clefia_whirlpool_gf242_t_inv_unbounded",
+    "name": "clefia_whirlpool_gf242_t_inv",
+    "spec": "ISO CLEFIA / Whirlpool GF((2^4)^2) inverse polynomial tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g5",
+      "g1",
+      "g7",
+      "g4",
+      "x7",
+      "g3",
+      "g0"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/clefia_whirlpool_gf242_t_inv_unbounded_opt9.slp",
+    "cnf_gz": "proofs/clefia_whirlpool_gf242_t_inv_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/clefia_whirlpool_gf242_t_inv_unbounded_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/clefia_whirlpool_gf242_t_inv_unbounded_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 27736
+  },
+  {
+    "id": "clefia_whirlpool_gf242_t_d2",
+    "name": "clefia_whirlpool_gf242_t",
+    "spec": "ISO CLEFIA / Whirlpool GF((2^4)^2) polynomial tower-field isomorphism T (p4=0x13, lam=0x9, root=0x2f, 65,536/65,536 verified)",
+    "opt_k": 9,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g1",
+      "g8",
+      "g6",
+      "g2",
+      "g5",
+      "g7",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/clefia_whirlpool_gf242_t_d2_opt9.slp",
+    "cnf_gz": "proofs/clefia_whirlpool_gf242_t_d2_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/clefia_whirlpool_gf242_t_d2_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/clefia_whirlpool_gf242_t_d2_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 30
+  },
+  {
+    "id": "clefia_whirlpool_gf242_t_d3",
+    "name": "clefia_whirlpool_gf242_t",
+    "spec": "ISO CLEFIA / Whirlpool GF((2^4)^2) polynomial tower-field isomorphism T (p4=0x13, lam=0x9, root=0x2f, 65,536/65,536 verified)",
+    "opt_k": 9,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g1",
+      "g8",
+      "g6",
+      "g3",
+      "g5",
+      "g7",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/clefia_whirlpool_gf242_t_d3_opt9.slp",
+    "cnf_gz": "proofs/clefia_whirlpool_gf242_t_d3_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/clefia_whirlpool_gf242_t_d3_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/clefia_whirlpool_gf242_t_d3_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 4866
+  },
+  {
+    "id": "clefia_whirlpool_gf242_t_unbounded",
+    "name": "clefia_whirlpool_gf242_t",
+    "spec": "ISO CLEFIA / Whirlpool GF((2^4)^2) polynomial tower-field isomorphism T (p4=0x13, lam=0x9, root=0x2f, 65,536/65,536 verified)",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g5",
+      "g8",
+      "g6",
+      "g4",
+      "g3",
+      "g1",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/clefia_whirlpool_gf242_t_unbounded_opt9.slp",
+    "cnf_gz": "proofs/clefia_whirlpool_gf242_t_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/clefia_whirlpool_gf242_t_unbounded_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/clefia_whirlpool_gf242_t_unbounded_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 17802
+  },
+  {
+    "id": "seed_gf242_t_inv_d3",
+    "name": "seed_gf242_t_inv",
+    "spec": "RFC 4269 / ISO Korean SEED GF((2^4)^2) inverse polynomial tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g3",
+      "g11",
+      "g4",
+      "g10",
+      "g8",
+      "x1",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/seed_gf242_t_inv_d3_opt12.slp",
+    "cnf_gz": "proofs/seed_gf242_t_inv_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/seed_gf242_t_inv_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/seed_gf242_t_inv_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 44871
+  },
+  {
+    "id": "seed_gf242_t_d3",
+    "name": "seed_gf242_t",
+    "spec": "RFC 4269 / ISO Korean SEED GF((2^4)^2) polynomial tower-field isomorphism T (p4=0x13, lam=0xf, root=0x65, 65,536/65,536 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "x6",
+      "g7",
+      "g4",
+      "g10",
+      "g11",
+      "g9",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/seed_gf242_t_d3_opt12.slp",
+    "cnf_gz": "proofs/seed_gf242_t_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/seed_gf242_t_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/seed_gf242_t_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 306253
+  },
+  {
+    "id": "zuc_aesni_m2_inv_d3",
+    "name": "zuc_aesni_m2_inv",
+    "spec": "3GPP TS 35.221 ZUC S1-via-AES-NI inverse output bridge M2^-1 (256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g12",
+      "g7",
+      "g3",
+      "g11",
+      "g10",
+      "g6",
+      "g2"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/zuc_aesni_m2_inv_d3_opt13.slp",
+    "cnf_gz": "proofs/zuc_aesni_m2_inv_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/zuc_aesni_m2_inv_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_aesni_m2_inv_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 208348
+  },
+  {
+    "id": "zuc_aesni_m2_d3",
+    "name": "zuc_aesni_m2",
+    "spec": "3GPP TS 35.221 ZUC S1-via-AES-NI output bridge M2 = A_ZUC o Phi^-1 o A_AES^-1 (256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g3",
+      "g9",
+      "g10",
+      "g12",
+      "g8",
+      "g4",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/zuc_aesni_m2_d3_opt13.slp",
+    "cnf_gz": "proofs/zuc_aesni_m2_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/zuc_aesni_m2_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_aesni_m2_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 176763
+  },
+  {
+    "id": "zuc_aesni_phi_d3",
+    "name": "zuc_aesni_phi",
+    "spec": "3GPP TS 35.221 ZUC S1-via-AES-NI input isomorphism Phi (root=0xd9, 0x18B->0x11B, 256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g12",
+      "g11",
+      "g4",
+      "g5",
+      "x1",
+      "g9",
+      "g10",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/zuc_aesni_phi_d3_opt13.slp",
+    "cnf_gz": "proofs/zuc_aesni_phi_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/zuc_aesni_phi_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_aesni_phi_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 426201
+  },
+  {
+    "id": "zuc_frob1_d3",
+    "name": "zuc_frob1",
+    "spec": "3GPP TS 35.221 ZUC GF(2^8)/(0x18B) Itoh-Tsujii Frobenius map x -> x^2 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g4",
+      "g2",
+      "g10",
+      "g6",
+      "g5",
+      "g7",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/zuc_frob1_d3_opt11.slp",
+    "cnf_gz": "proofs/zuc_frob1_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/zuc_frob1_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_frob1_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 27182
+  },
+  {
+    "id": "zuc_frob2_d3",
+    "name": "zuc_frob2",
+    "spec": "3GPP TS 35.221 ZUC GF(2^8)/(0x18B) Itoh-Tsujii Frobenius map x -> x^4 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g7",
+      "x5",
+      "g4",
+      "g9",
+      "x4",
+      "g10",
+      "g11"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/zuc_frob2_d3_opt12.slp",
+    "cnf_gz": "proofs/zuc_frob2_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/zuc_frob2_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_frob2_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 387478
+  },
+  {
+    "id": "zuc_frob3_d3",
+    "name": "zuc_frob3",
+    "spec": "3GPP TS 35.221 ZUC GF(2^8)/(0x18B) Itoh-Tsujii Frobenius map x -> x^8 (256/256 verified)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g13",
+      "g11",
+      "g4",
+      "g10",
+      "g7",
+      "g8",
+      "g5",
+      "g12"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/zuc_frob3_d3_opt14.slp",
+    "cnf_gz": "proofs/zuc_frob3_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/zuc_frob3_d3_unsat_k13.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_frob3_d3_unsat_k13.lrat.gz"
+    ],
+    "lrat_steps": 363331
+  },
+  {
+    "id": "zuc_frob4_d3",
+    "name": "zuc_frob4",
+    "spec": "3GPP TS 35.221 ZUC GF(2^8)/(0x18B) Itoh-Tsujii Frobenius map x -> x^16 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g4",
+      "x4",
+      "g9",
+      "x2",
+      "g10",
+      "g7",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/zuc_frob4_d3_opt12.slp",
+    "cnf_gz": "proofs/zuc_frob4_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/zuc_frob4_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_frob4_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 155359
+  },
+  {
+    "id": "zuc_frob5_d3",
+    "name": "zuc_frob5",
+    "spec": "3GPP TS 35.221 ZUC GF(2^8)/(0x18B) Itoh-Tsujii Frobenius map x -> x^32 (256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g12",
+      "g7",
+      "g9",
+      "g4",
+      "g6",
+      "g11",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/zuc_frob5_d3_opt13.slp",
+    "cnf_gz": "proofs/zuc_frob5_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/zuc_frob5_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_frob5_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 242433
+  },
+  {
+    "id": "zuc_frob6_d3",
+    "name": "zuc_frob6",
+    "spec": "3GPP TS 35.221 ZUC GF(2^8)/(0x18B) Itoh-Tsujii Frobenius map x -> x^64 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g8",
+      "g11",
+      "g7",
+      "x5",
+      "x2",
+      "g10",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/zuc_frob6_d3_opt12.slp",
+    "cnf_gz": "proofs/zuc_frob6_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/zuc_frob6_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_frob6_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 274721
+  },
+  {
+    "id": "zuc_frob7_d3",
+    "name": "zuc_frob7",
+    "spec": "3GPP TS 35.221 ZUC GF(2^8)/(0x18B) Itoh-Tsujii Frobenius map x -> x^128 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g8",
+      "g10",
+      "g9",
+      "g4",
+      "g3",
+      "g0",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/zuc_frob7_d3_opt11.slp",
+    "cnf_gz": "proofs/zuc_frob7_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/zuc_frob7_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_frob7_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 28425
+  },
+  {
+    "id": "zuc_frob7_d2",
+    "name": "zuc_frob7",
+    "spec": "3GPP TS 35.221 ZUC GF(2^8)/(0x18B) Itoh-Tsujii Frobenius map x -> x^128 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g10",
+      "g8",
+      "g11",
+      "g6",
+      "g2",
+      "g1",
+      "g9"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/zuc_frob7_d2_opt12.slp",
+    "cnf_gz": "proofs/zuc_frob7_d2_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/zuc_frob7_d2_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_frob7_d2_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 30
+  },
+  {
+    "id": "zuc_tower_t_inv_d3",
+    "name": "zuc_tower_t_inv",
+    "spec": "3GPP TS 35.221 ZUC inverse tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g2",
+      "g4",
+      "x3",
+      "g6",
+      "g9",
+      "g1",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/zuc_tower_t_inv_d3_opt10.slp",
+    "cnf_gz": "proofs/zuc_tower_t_inv_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/zuc_tower_t_inv_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_tower_t_inv_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 6522
+  },
+  {
+    "id": "zuc_tower_t_inv_unbounded",
+    "name": "zuc_tower_t_inv",
+    "spec": "3GPP TS 35.221 ZUC inverse tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g3",
+      "g1",
+      "x3",
+      "g2",
+      "g7",
+      "g6",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/zuc_tower_t_inv_unbounded_opt9.slp",
+    "cnf_gz": "proofs/zuc_tower_t_inv_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/zuc_tower_t_inv_unbounded_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_tower_t_inv_unbounded_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 22842
+  },
+  {
+    "id": "zuc_tower_t_d3",
+    "name": "zuc_tower_t",
+    "spec": "3GPP TS 35.221 ZUC GF((2^4)^2) tower-field isomorphism T (p4=0x13, lam=0xd, root=0x85, 65,536/65,536 verified)",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g6",
+      "g8",
+      "x3",
+      "g7",
+      "g5",
+      "g1",
+      "g9"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/zuc_tower_t_d3_opt10.slp",
+    "cnf_gz": "proofs/zuc_tower_t_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/zuc_tower_t_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_tower_t_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 19869
+  },
+  {
+    "id": "zuc_tower_t_unbounded",
+    "name": "zuc_tower_t",
+    "spec": "3GPP TS 35.221 ZUC GF((2^4)^2) tower-field isomorphism T (p4=0x13, lam=0xd, root=0x85, 65,536/65,536 verified)",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 5,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g2",
+      "g6",
+      "x3",
+      "g5",
+      "g1",
+      "g3",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/zuc_tower_t_unbounded_opt9.slp",
+    "cnf_gz": "proofs/zuc_tower_t_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/zuc_tower_t_unbounded_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_tower_t_unbounded_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 7747
+  }
+]

@@ -1,0 +1,12 @@
+# 3GPP TS 35.221 ZUC inverse tower-field isomorphism T^-1 (65,536/65,536 verified) -- exact optimal 9-XOR circuit (unbounded depth, realized at depth 4)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g4, g3, g1, x3, g2, g7, g6, g8
+g0 = x0 XOR x4
+g1 = x2 XOR x7
+g2 = x6 XOR g1
+g3 = x2 XOR x4
+g4 = x7 XOR g0
+g5 = x3 XOR g2
+g6 = x1 XOR x4
+g7 = x5 XOR g5
+g8 = x1 XOR g5

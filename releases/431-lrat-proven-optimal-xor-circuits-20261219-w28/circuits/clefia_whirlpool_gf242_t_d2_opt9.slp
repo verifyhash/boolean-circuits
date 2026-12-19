@@ -1,0 +1,12 @@
+# ISO CLEFIA / Whirlpool GF((2^4)^2) polynomial tower-field isomorphism T (p4=0x13, lam=0x9, root=0x2f, 65,536/65,536 verified) -- exact optimal 9-XOR circuit (depth <= 2, realized at depth 2)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g4, g1, g8, g6, g2, g5, g7, x5
+g0 = x1 XOR x3
+g1 = x1 XOR x5
+g2 = x4 XOR x7
+g3 = x5 XOR x6
+g4 = g0 XOR x0
+g5 = g0 XOR x4
+g6 = g1 XOR x2
+g7 = g3 XOR x2
+g8 = g0 XOR g2
