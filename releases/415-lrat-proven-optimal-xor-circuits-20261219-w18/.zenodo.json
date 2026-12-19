@@ -1,0 +1,21 @@
+{
+  "title": "LRAT-Proven Exact Optimal 2-Input XOR Circuits for 18 Cryptographic 8x8 Binary Linear Layers",
+  "upload_type": "software",
+  "description": "18 provably optimal 2-input XOR (s-XOR) straight-line programs for cryptographic 8x8 binary linear layers, each verified exhaustively over all 256 inputs against its exact matrix and paired with a machine-checkable LRAT UNSAT proof certifying no (k-1)-gate circuit exists: camellia_s1_f_inv_d3 (14 XOR, 107,547 LRAT steps), camellia_s1_f_inv_unbounded (8 XOR, 1,348 LRAT steps), camellia_s1_f_d2 (8 XOR, 1,716 LRAT steps), camellia_s1_f_unbounded (8 XOR, 1,716 LRAT steps), camellia_s1_h_inv_d3 (12 XOR, 28,098 LRAT steps), camellia_s1_h_inv_unbounded (8 XOR, 1,555 LRAT steps), camellia_s1_h_d2 (8 XOR, 3,043 LRAT steps), camellia_s1_h_unbounded (8 XOR, 3,043 LRAT steps), camellia_s1_iso_inv_d3 (9 XOR, 2,585 LRAT steps), camellia_s1_iso_inv_unbounded (9 XOR, 18,793 LRAT steps), camellia_s1_iso_d2 (9 XOR, 25 LRAT steps), camellia_s1_iso_d3 (9 XOR, 2,443 LRAT steps), camellia_s1_iso_unbounded (9 XOR, 38,692 LRAT steps), camellia_s1_lin_in_d3 (13 XOR, 196,384 LRAT steps), camellia_s1_lin_out_inv_unbounded (10 XOR, 211,353 LRAT steps), camellia_s1_lin_out_inv_d3 (11 XOR, 72,803 LRAT steps), camellia_s1_lin_out_d3 (10 XOR, 41,440 LRAT steps), camellia_s1_lin_out_unbounded (10 XOR, 406,580 LRAT steps).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.65.0",
+  "keywords": [
+    "Boolean circuits",
+    "XOR circuit optimality",
+    "LRAT UNSAT proof",
+    "cryptographic linear layers",
+    "formal verification"
+  ],
+  "access_right": "open"
+}

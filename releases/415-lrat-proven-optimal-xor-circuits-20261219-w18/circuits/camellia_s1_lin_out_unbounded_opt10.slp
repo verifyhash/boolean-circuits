@@ -1,0 +1,13 @@
+# RFC 3713 / ISO/IEC 18033-3 Camellia SBOX1 composite output map L_out = h o iso^-1 (256/256 verified) -- exact optimal 10-XOR circuit (unbounded depth, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: x4, g2, g7, x6, g8, g3, g4, g9
+g0 = x4 XOR x6
+g1 = x1 XOR g0
+g2 = x2 XOR x5
+g3 = g1 XOR g2
+g4 = x5 XOR g0
+g5 = x0 XOR x7
+g6 = x2 XOR x3
+g7 = x0 XOR g2
+g8 = g5 XOR g6
+g9 = x4 XOR g6

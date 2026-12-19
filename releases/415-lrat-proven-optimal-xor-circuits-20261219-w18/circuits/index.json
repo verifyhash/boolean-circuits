@@ -1,0 +1,2126 @@
+[
+  {
+    "id": "camellia_s1_f_inv_d3",
+    "name": "camellia_s1_f_inv",
+    "spec": "RFC 3713 / ISO/IEC 18033-3 Camellia SBOX1 inverse input linear map f^-1 (256/256 verified)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g13",
+      "g11",
+      "g8",
+      "g1",
+      "g10",
+      "g9",
+      "g5",
+      "g12"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/camellia_s1_f_inv_d3_opt14.slp",
+    "cnf_gz": "proofs/camellia_s1_f_inv_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/camellia_s1_f_inv_d3_unsat_k13.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_s1_f_inv_d3_unsat_k13.lrat.gz"
+    ],
+    "lrat_steps": 107547
+  },
+  {
+    "id": "camellia_s1_f_inv_unbounded",
+    "name": "camellia_s1_f_inv",
+    "spec": "RFC 3713 / ISO/IEC 18033-3 Camellia SBOX1 inverse input linear map f^-1 (256/256 verified)",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 8,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g4",
+      "g2",
+      "g0",
+      "g3",
+      "g7",
+      "g1",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/camellia_s1_f_inv_unbounded_opt8.slp",
+    "cnf_gz": "proofs/camellia_s1_f_inv_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/camellia_s1_f_inv_unbounded_unsat_k7.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_s1_f_inv_unbounded_unsat_k7.lrat.gz"
+    ],
+    "lrat_steps": 1348
+  },
+  {
+    "id": "camellia_s1_f_d2",
+    "name": "camellia_s1_f",
+    "spec": "RFC 3713 / ISO/IEC 18033-3 Camellia SBOX1 input linear map f (256/256 verified)",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g1",
+      "g6",
+      "g2",
+      "g0",
+      "g7",
+      "g3",
+      "g5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/camellia_s1_f_d2_opt8.slp",
+    "cnf_gz": "proofs/camellia_s1_f_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/camellia_s1_f_d2_unsat_k7.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_s1_f_d2_unsat_k7.lrat.gz"
+    ],
+    "lrat_steps": 1716
+  },
+  {
+    "id": "camellia_s1_f_unbounded",
+    "name": "camellia_s1_f",
+    "spec": "RFC 3713 / ISO/IEC 18033-3 Camellia SBOX1 input linear map f (256/256 verified)",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g6",
+      "g5",
+      "g4",
+      "g2",
+      "g3",
+      "g1",
+      "g0"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/camellia_s1_f_unbounded_opt8.slp",
+    "cnf_gz": "proofs/camellia_s1_f_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/camellia_s1_f_unbounded_unsat_k7.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_s1_f_unbounded_unsat_k7.lrat.gz"
+    ],
+    "lrat_steps": 1716
+  },
+  {
+    "id": "camellia_s1_h_inv_d3",
+    "name": "camellia_s1_h_inv",
+    "spec": "RFC 3713 / ISO/IEC 18033-3 Camellia SBOX1 inverse output linear map h^-1 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g10",
+      "g5",
+      "g3",
+      "g11",
+      "g8",
+      "g9",
+      "g6"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/camellia_s1_h_inv_d3_opt12.slp",
+    "cnf_gz": "proofs/camellia_s1_h_inv_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/camellia_s1_h_inv_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_s1_h_inv_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 28098
+  },
+  {
+    "id": "camellia_s1_h_inv_unbounded",
+    "name": "camellia_s1_h_inv",
+    "spec": "RFC 3713 / ISO/IEC 18033-3 Camellia SBOX1 inverse output linear map h^-1 (256/256 verified)",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 8,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g6",
+      "g4",
+      "g0",
+      "g7",
+      "g5",
+      "g3",
+      "g1"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/camellia_s1_h_inv_unbounded_opt8.slp",
+    "cnf_gz": "proofs/camellia_s1_h_inv_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/camellia_s1_h_inv_unbounded_unsat_k7.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_s1_h_inv_unbounded_unsat_k7.lrat.gz"
+    ],
+    "lrat_steps": 1555
+  },
+  {
+    "id": "camellia_s1_h_d2",
+    "name": "camellia_s1_h",
+    "spec": "RFC 3713 / ISO/IEC 18033-3 Camellia SBOX1 output linear map h (256/256 verified)",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g6",
+      "g1",
+      "g3",
+      "g0",
+      "g2",
+      "g5",
+      "g7"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/camellia_s1_h_d2_opt8.slp",
+    "cnf_gz": "proofs/camellia_s1_h_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/camellia_s1_h_d2_unsat_k7.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_s1_h_d2_unsat_k7.lrat.gz"
+    ],
+    "lrat_steps": 3043
+  },
+  {
+    "id": "camellia_s1_h_unbounded",
+    "name": "camellia_s1_h",
+    "spec": "RFC 3713 / ISO/IEC 18033-3 Camellia SBOX1 output linear map h (256/256 verified)",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g6",
+      "g5",
+      "g4",
+      "g3",
+      "g2",
+      "g0",
+      "g1"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/camellia_s1_h_unbounded_opt8.slp",
+    "cnf_gz": "proofs/camellia_s1_h_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/camellia_s1_h_unbounded_unsat_k7.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_s1_h_unbounded_unsat_k7.lrat.gz"
+    ],
+    "lrat_steps": 3043
+  },
+  {
+    "id": "camellia_s1_iso_inv_d3",
+    "name": "camellia_s1_iso_inv",
+    "spec": "RFC 3713 / NTT Camellia SBOX1 inverse tower-field basis isomorphism GF(2^8)/(0x169) -> GF(2^4)[a]",
+    "opt_k": 9,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g3",
+      "g2",
+      "g4",
+      "g8",
+      "x7",
+      "g6",
+      "g1"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/camellia_s1_iso_inv_d3_opt9.slp",
+    "cnf_gz": "proofs/camellia_s1_iso_inv_d3_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/camellia_s1_iso_inv_d3_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_s1_iso_inv_d3_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 2585
+  },
+  {
+    "id": "camellia_s1_iso_inv_unbounded",
+    "name": "camellia_s1_iso_inv",
+    "spec": "RFC 3713 / NTT Camellia SBOX1 inverse tower-field basis isomorphism GF(2^8)/(0x169) -> GF(2^4)[a]",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g3",
+      "g2",
+      "g5",
+      "g7",
+      "x7",
+      "g6",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/camellia_s1_iso_inv_unbounded_opt9.slp",
+    "cnf_gz": "proofs/camellia_s1_iso_inv_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/camellia_s1_iso_inv_unbounded_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_s1_iso_inv_unbounded_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 18793
+  },
+  {
+    "id": "camellia_s1_iso_d2",
+    "name": "camellia_s1_iso",
+    "spec": "RFC 3713 / NTT Camellia SBOX1 tower-field basis isomorphism GF(2^4)[a] -> GF(2^8)/(0x169)",
+    "opt_k": 9,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g6",
+      "g8",
+      "g7",
+      "g4",
+      "g2",
+      "g1",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/camellia_s1_iso_d2_opt9.slp",
+    "cnf_gz": "proofs/camellia_s1_iso_d2_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/camellia_s1_iso_d2_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_s1_iso_d2_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 25
+  },
+  {
+    "id": "camellia_s1_iso_d3",
+    "name": "camellia_s1_iso",
+    "spec": "RFC 3713 / NTT Camellia SBOX1 tower-field basis isomorphism GF(2^4)[a] -> GF(2^8)/(0x169)",
+    "opt_k": 9,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g7",
+      "g8",
+      "g6",
+      "g3",
+      "g4",
+      "g2",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/camellia_s1_iso_d3_opt9.slp",
+    "cnf_gz": "proofs/camellia_s1_iso_d3_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/camellia_s1_iso_d3_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_s1_iso_d3_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 2443
+  },
+  {
+    "id": "camellia_s1_iso_unbounded",
+    "name": "camellia_s1_iso",
+    "spec": "RFC 3713 / NTT Camellia SBOX1 tower-field basis isomorphism GF(2^4)[a] -> GF(2^8)/(0x169)",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g8",
+      "g5",
+      "g3",
+      "g2",
+      "g1",
+      "g0",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/camellia_s1_iso_unbounded_opt9.slp",
+    "cnf_gz": "proofs/camellia_s1_iso_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/camellia_s1_iso_unbounded_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_s1_iso_unbounded_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 38692
+  },
+  {
+    "id": "camellia_s1_lin_in_d3",
+    "name": "camellia_s1_lin_in",
+    "spec": "RFC 3713 / ISO/IEC 18033-3 Camellia SBOX1 composite input map L_in = iso o f (256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g11",
+      "g9",
+      "g12",
+      "g8",
+      "g0",
+      "g10",
+      "g7"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/camellia_s1_lin_in_d3_opt13.slp",
+    "cnf_gz": "proofs/camellia_s1_lin_in_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/camellia_s1_lin_in_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_s1_lin_in_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 196384
+  },
+  {
+    "id": "camellia_s1_lin_out_inv_unbounded",
+    "name": "camellia_s1_lin_out_inv",
+    "spec": "RFC 3713 / ISO/IEC 18033-3 Camellia SBOX1 inverse composite output map L_out^-1 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g7",
+      "g6",
+      "g9",
+      "x0",
+      "g4",
+      "x3",
+      "g8"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/camellia_s1_lin_out_inv_unbounded_opt10.slp",
+    "cnf_gz": "proofs/camellia_s1_lin_out_inv_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/camellia_s1_lin_out_inv_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_s1_lin_out_inv_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 211353
+  },
+  {
+    "id": "camellia_s1_lin_out_inv_d3",
+    "name": "camellia_s1_lin_out_inv",
+    "spec": "RFC 3713 / ISO/IEC 18033-3 Camellia SBOX1 inverse composite output map L_out^-1 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g10",
+      "g7",
+      "g9",
+      "x0",
+      "g6",
+      "x3",
+      "g8"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/camellia_s1_lin_out_inv_d3_opt11.slp",
+    "cnf_gz": "proofs/camellia_s1_lin_out_inv_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/camellia_s1_lin_out_inv_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_s1_lin_out_inv_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 72803
+  },
+  {
+    "id": "camellia_s1_lin_out_d3",
+    "name": "camellia_s1_lin_out",
+    "spec": "RFC 3713 / ISO/IEC 18033-3 Camellia SBOX1 composite output map L_out = h o iso^-1 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x4",
+      "g2",
+      "g6",
+      "x6",
+      "g8",
+      "g9",
+      "g7",
+      "g5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/camellia_s1_lin_out_d3_opt10.slp",
+    "cnf_gz": "proofs/camellia_s1_lin_out_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/camellia_s1_lin_out_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_s1_lin_out_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 41440
+  },
+  {
+    "id": "camellia_s1_lin_out_unbounded",
+    "name": "camellia_s1_lin_out",
+    "spec": "RFC 3713 / ISO/IEC 18033-3 Camellia SBOX1 composite output map L_out = h o iso^-1 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x4",
+      "g2",
+      "g7",
+      "x6",
+      "g8",
+      "g3",
+      "g4",
+      "g9"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/camellia_s1_lin_out_unbounded_opt10.slp",
+    "cnf_gz": "proofs/camellia_s1_lin_out_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/camellia_s1_lin_out_unbounded_unsat_k9.lrat.xz",
+    "lrat_parts": [
+      "proofs/camellia_s1_lin_out_unbounded_unsat_k9.lrat.xz"
+    ],
+    "lrat_steps": 406580
+  }
+]

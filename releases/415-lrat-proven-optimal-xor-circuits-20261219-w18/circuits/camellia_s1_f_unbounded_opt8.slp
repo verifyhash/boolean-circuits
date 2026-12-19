@@ -1,0 +1,11 @@
+# RFC 3713 / ISO/IEC 18033-3 Camellia SBOX1 input linear map f (256/256 verified) -- exact optimal 8-XOR circuit (unbounded depth, realized at depth 2)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g7, g6, g5, g4, g2, g3, g1, g0
+g0 = x2 XOR x6
+g1 = x1 XOR x7
+g2 = x0 XOR x5
+g3 = x3 XOR g2
+g4 = x1 XOR x4
+g5 = x3 XOR x6
+g6 = x0 XOR x7
+g7 = x2 XOR x4
