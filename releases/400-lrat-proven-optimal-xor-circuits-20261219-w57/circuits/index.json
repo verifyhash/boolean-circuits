@@ -1,0 +1,6557 @@
+[
+  {
+    "id": "gf256_0x14d_x03_d2",
+    "name": "gf256_0x14d_x03",
+    "spec": "Primitive GF(2^8)/(0x14d = x^8+x^6+x^3+x^2+1) mul-by-0x03",
+    "opt_k": 9,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g0",
+      "g6",
+      "g7",
+      "g3",
+      "g4",
+      "g8",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x14d_x03_d2_opt9.slp",
+    "cnf_gz": "proofs/gf256_0x14d_x03_d2_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x14d_x03_d2_unsat_k8.lrat.gz",
+    "lrat_steps": 1
+  },
+  {
+    "id": "gf256_0x14d_x03_d3",
+    "name": "gf256_0x14d_x03",
+    "spec": "Primitive GF(2^8)/(0x14d = x^8+x^6+x^3+x^2+1) mul-by-0x03",
+    "opt_k": 9,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g0",
+      "g6",
+      "g7",
+      "g1",
+      "g2",
+      "g8",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x14d_x03_d3_opt9.slp",
+    "cnf_gz": "proofs/gf256_0x14d_x03_d3_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x14d_x03_d3_unsat_k8.lrat.gz",
+    "lrat_steps": 23971
+  },
+  {
+    "id": "gf256_0x14d_x03_unbounded",
+    "name": "gf256_0x14d_x03",
+    "spec": "Primitive GF(2^8)/(0x14d = x^8+x^6+x^3+x^2+1) mul-by-0x03",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g0",
+      "g6",
+      "g7",
+      "g1",
+      "g2",
+      "g8",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x14d_x03_unbounded_opt9.slp",
+    "cnf_gz": "proofs/gf256_0x14d_x03_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x14d_x03_unbounded_unsat_k8.lrat.gz",
+    "lrat_steps": 22318
+  },
+  {
+    "id": "gf256_0x14d_x04_d2",
+    "name": "gf256_0x14d_x04",
+    "spec": "Primitive GF(2^8)/(0x14d = x^8+x^6+x^3+x^2+1) mul-by-0x04",
+    "opt_k": 6,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "x7",
+      "g0",
+      "g5",
+      "g2",
+      "x3",
+      "g3",
+      "g4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x14d_x04_d2_opt6.slp",
+    "cnf_gz": "proofs/gf256_0x14d_x04_d2_unsat_k5.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x14d_x04_d2_unsat_k5.lrat.gz",
+    "lrat_steps": 1
+  },
+  {
+    "id": "gf256_0x14d_x04_d3",
+    "name": "gf256_0x14d_x04",
+    "spec": "Primitive GF(2^8)/(0x14d = x^8+x^6+x^3+x^2+1) mul-by-0x04",
+    "opt_k": 6,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "x7",
+      "g0",
+      "g5",
+      "g3",
+      "x3",
+      "g1",
+      "g4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x14d_x04_d3_opt6.slp",
+    "cnf_gz": "proofs/gf256_0x14d_x04_d3_unsat_k5.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x14d_x04_d3_unsat_k5.lrat.gz",
+    "lrat_steps": 904
+  },
+  {
+    "id": "gf256_0x14d_x04_unbounded",
+    "name": "gf256_0x14d_x04",
+    "spec": "Primitive GF(2^8)/(0x14d = x^8+x^6+x^3+x^2+1) mul-by-0x04",
+    "opt_k": 6,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "x7",
+      "g0",
+      "g5",
+      "g3",
+      "x3",
+      "g2",
+      "g4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x14d_x04_unbounded_opt6.slp",
+    "cnf_gz": "proofs/gf256_0x14d_x04_unbounded_unsat_k5.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x14d_x04_unbounded_unsat_k5.lrat.gz",
+    "lrat_steps": 951
+  },
+  {
+    "id": "gf256_0x14d_x05_d2",
+    "name": "gf256_0x14d_x05",
+    "spec": "Primitive GF(2^8)/(0x14d = x^8+x^6+x^3+x^2+1) mul-by-0x05",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g1",
+      "g5",
+      "g7",
+      "g6",
+      "g2",
+      "x4",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x14d_x05_d2_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x14d_x05_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x14d_x05_d2_unsat_k7.lrat.gz",
+    "lrat_steps": 24
+  },
+  {
+    "id": "gf256_0x14d_x05_d3",
+    "name": "gf256_0x14d_x05",
+    "spec": "Primitive GF(2^8)/(0x14d = x^8+x^6+x^3+x^2+1) mul-by-0x05",
+    "opt_k": 8,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g2",
+      "g4",
+      "g7",
+      "g6",
+      "g0",
+      "x4",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x14d_x05_d3_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x14d_x05_d3_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x14d_x05_d3_unsat_k7.lrat.gz",
+    "lrat_steps": 10491
+  },
+  {
+    "id": "gf256_0x14d_x05_unbounded",
+    "name": "gf256_0x14d_x05",
+    "spec": "Primitive GF(2^8)/(0x14d = x^8+x^6+x^3+x^2+1) mul-by-0x05",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g3",
+      "g5",
+      "g6",
+      "g7",
+      "g0",
+      "x4",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x14d_x05_unbounded_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x14d_x05_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x14d_x05_unbounded_unsat_k7.lrat.gz",
+    "lrat_steps": 7128
+  },
+  {
+    "id": "gf256_0x14d_x06_d3",
+    "name": "gf256_0x14d_x06",
+    "spec": "Primitive GF(2^8)/(0x14d = x^8+x^6+x^3+x^2+1) mul-by-0x06",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g2",
+      "g6",
+      "g5",
+      "g7",
+      "g0",
+      "g9",
+      "g8"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x14d_x06_d3_opt10.slp",
+    "cnf_gz": "proofs/gf256_0x14d_x06_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x14d_x06_d3_unsat_k9.lrat.gz",
+    "lrat_steps": 98245
+  },
+  {
+    "id": "gf256_0x14d_x06_unbounded",
+    "name": "gf256_0x14d_x06",
+    "spec": "Primitive GF(2^8)/(0x14d = x^8+x^6+x^3+x^2+1) mul-by-0x06",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g2",
+      "g6",
+      "g5",
+      "g7",
+      "g0",
+      "g9",
+      "g8"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x14d_x06_unbounded_opt10.slp",
+    "cnf_gz": "proofs/gf256_0x14d_x06_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x14d_x06_unbounded_unsat_k9.lrat.gz",
+    "lrat_steps": 58612
+  },
+  {
+    "id": "gf256_0x14d_x06_d2",
+    "name": "gf256_0x14d_x06",
+    "spec": "Primitive GF(2^8)/(0x14d = x^8+x^6+x^3+x^2+1) mul-by-0x06",
+    "opt_k": 11,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g0",
+      "g8",
+      "g6",
+      "g7",
+      "g2",
+      "g10",
+      "g9"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x14d_x06_d2_opt11.slp",
+    "cnf_gz": "proofs/gf256_0x14d_x06_d2_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x14d_x06_d2_unsat_k10.lrat.gz",
+    "lrat_steps": 13
+  },
+  {
+    "id": "gf256_0x14d_x08_d2",
+    "name": "gf256_0x14d_x08",
+    "spec": "Primitive GF(2^8)/(0x14d = x^8+x^6+x^3+x^2+1) mul-by-0x08",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "x6",
+      "x5",
+      "g7",
+      "g6",
+      "g1",
+      "g5",
+      "g2"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x14d_x08_d2_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x14d_x08_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x14d_x08_d2_unsat_k7.lrat.gz",
+    "lrat_steps": 14
+  },
+  {
+    "id": "gf256_0x14d_x08_d3",
+    "name": "gf256_0x14d_x08",
+    "spec": "Primitive GF(2^8)/(0x14d = x^8+x^6+x^3+x^2+1) mul-by-0x08",
+    "opt_k": 8,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "x6",
+      "x5",
+      "g7",
+      "g6",
+      "g1",
+      "g4",
+      "g0"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x14d_x08_d3_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x14d_x08_d3_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x14d_x08_d3_unsat_k7.lrat.gz",
+    "lrat_steps": 11509
+  },
+  {
+    "id": "gf256_0x14d_x08_unbounded",
+    "name": "gf256_0x14d_x08",
+    "spec": "Primitive GF(2^8)/(0x14d = x^8+x^6+x^3+x^2+1) mul-by-0x08",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "x6",
+      "x5",
+      "g7",
+      "g4",
+      "g2",
+      "g6",
+      "g0"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x14d_x08_unbounded_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x14d_x08_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x14d_x08_unbounded_unsat_k7.lrat.gz",
+    "lrat_steps": 8700
+  },
+  {
+    "id": "gf256_0x14d_x0a_d2",
+    "name": "gf256_0x14d_x0a",
+    "spec": "Primitive GF(2^8)/(0x14d = x^8+x^6+x^3+x^2+1) mul-by-0x0a",
+    "opt_k": 9,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "g0",
+      "g7",
+      "g5",
+      "g8",
+      "g6",
+      "x3",
+      "x4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x14d_x0a_d2_opt9.slp",
+    "cnf_gz": "proofs/gf256_0x14d_x0a_d2_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x14d_x0a_d2_unsat_k8.lrat.gz",
+    "lrat_steps": 24
+  },
+  {
+    "id": "gf256_0x14d_x0a_d3",
+    "name": "gf256_0x14d_x0a",
+    "spec": "Primitive GF(2^8)/(0x14d = x^8+x^6+x^3+x^2+1) mul-by-0x0a",
+    "opt_k": 9,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "g1",
+      "g6",
+      "g8",
+      "g7",
+      "g4",
+      "x3",
+      "x4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x14d_x0a_d3_opt9.slp",
+    "cnf_gz": "proofs/gf256_0x14d_x0a_d3_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x14d_x0a_d3_unsat_k8.lrat.gz",
+    "lrat_steps": 38500
+  },
+  {
+    "id": "gf256_0x14d_x0a_unbounded",
+    "name": "gf256_0x14d_x0a",
+    "spec": "Primitive GF(2^8)/(0x14d = x^8+x^6+x^3+x^2+1) mul-by-0x0a",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "g1",
+      "g6",
+      "g4",
+      "g8",
+      "g7",
+      "x3",
+      "x4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x14d_x0a_unbounded_opt9.slp",
+    "cnf_gz": "proofs/gf256_0x14d_x0a_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x14d_x0a_unbounded_unsat_k8.lrat.gz",
+    "lrat_steps": 45101
+  },
+  {
+    "id": "gf256_0x165_x03_d2",
+    "name": "gf256_0x165_x03",
+    "spec": "Primitive GF(2^8)/(0x165 = x^8+x^6+x^5+x^2+1) mul-by-0x03",
+    "opt_k": 10,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g0",
+      "g7",
+      "g3",
+      "g4",
+      "g8",
+      "g9",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x165_x03_d2_opt10.slp",
+    "cnf_gz": "proofs/gf256_0x165_x03_d2_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x165_x03_d2_unsat_k9.lrat.gz",
+    "lrat_steps": 17
+  },
+  {
+    "id": "gf256_0x165_x03_d3",
+    "name": "gf256_0x165_x03",
+    "spec": "Primitive GF(2^8)/(0x165 = x^8+x^6+x^5+x^2+1) mul-by-0x03",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g8",
+      "g7",
+      "g0",
+      "g1",
+      "g6",
+      "g9",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x165_x03_d3_opt10.slp",
+    "cnf_gz": "proofs/gf256_0x165_x03_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x165_x03_d3_unsat_k9.lrat.gz",
+    "lrat_steps": 164191
+  },
+  {
+    "id": "gf256_0x165_x03_unbounded",
+    "name": "gf256_0x165_x03",
+    "spec": "Primitive GF(2^8)/(0x165 = x^8+x^6+x^5+x^2+1) mul-by-0x03",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g7",
+      "g6",
+      "g0",
+      "g1",
+      "g8",
+      "g9",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x165_x03_unbounded_opt10.slp",
+    "cnf_gz": "proofs/gf256_0x165_x03_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x165_x03_unbounded_unsat_k9.lrat.gz",
+    "lrat_steps": 174787
+  },
+  {
+    "id": "gf256_0x165_x04_d2",
+    "name": "gf256_0x165_x04",
+    "spec": "Primitive GF(2^8)/(0x165 = x^8+x^6+x^5+x^2+1) mul-by-0x04",
+    "opt_k": 6,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "x7",
+      "g0",
+      "g1",
+      "x2",
+      "g2",
+      "g5",
+      "g4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x165_x04_d2_opt6.slp",
+    "cnf_gz": "proofs/gf256_0x165_x04_d2_unsat_k5.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x165_x04_d2_unsat_k5.lrat.gz",
+    "lrat_steps": 1
+  },
+  {
+    "id": "gf256_0x165_x04_d3",
+    "name": "gf256_0x165_x04",
+    "spec": "Primitive GF(2^8)/(0x165 = x^8+x^6+x^5+x^2+1) mul-by-0x04",
+    "opt_k": 6,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "x7",
+      "g0",
+      "g3",
+      "x2",
+      "g1",
+      "g5",
+      "g4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x165_x04_d3_opt6.slp",
+    "cnf_gz": "proofs/gf256_0x165_x04_d3_unsat_k5.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x165_x04_d3_unsat_k5.lrat.gz",
+    "lrat_steps": 1276
+  },
+  {
+    "id": "gf256_0x165_x04_unbounded",
+    "name": "gf256_0x165_x04",
+    "spec": "Primitive GF(2^8)/(0x165 = x^8+x^6+x^5+x^2+1) mul-by-0x04",
+    "opt_k": 6,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "x7",
+      "g0",
+      "g3",
+      "x2",
+      "g1",
+      "g5",
+      "g4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x165_x04_unbounded_opt6.slp",
+    "cnf_gz": "proofs/gf256_0x165_x04_unbounded_unsat_k5.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x165_x04_unbounded_unsat_k5.lrat.gz",
+    "lrat_steps": 1273
+  },
+  {
+    "id": "gf256_0x165_x05_d2",
+    "name": "gf256_0x165_x05",
+    "spec": "Primitive GF(2^8)/(0x165 = x^8+x^6+x^5+x^2+1) mul-by-0x05",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g1",
+      "g5",
+      "g7",
+      "g2",
+      "g6",
+      "g4",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x165_x05_d2_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x165_x05_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x165_x05_d2_unsat_k7.lrat.gz",
+    "lrat_steps": 1
+  },
+  {
+    "id": "gf256_0x165_x05_d3",
+    "name": "gf256_0x165_x05",
+    "spec": "Primitive GF(2^8)/(0x165 = x^8+x^6+x^5+x^2+1) mul-by-0x05",
+    "opt_k": 8,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g3",
+      "g6",
+      "g7",
+      "g0",
+      "g5",
+      "g4",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x165_x05_d3_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x165_x05_d3_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x165_x05_d3_unsat_k7.lrat.gz",
+    "lrat_steps": 7693
+  },
+  {
+    "id": "gf256_0x165_x05_unbounded",
+    "name": "gf256_0x165_x05",
+    "spec": "Primitive GF(2^8)/(0x165 = x^8+x^6+x^5+x^2+1) mul-by-0x05",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g3",
+      "g6",
+      "g7",
+      "g0",
+      "g5",
+      "g4",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x165_x05_unbounded_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x165_x05_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x165_x05_unbounded_unsat_k7.lrat.gz",
+    "lrat_steps": 7244
+  },
+  {
+    "id": "gf256_0x165_x06_d2",
+    "name": "gf256_0x165_x06",
+    "spec": "Primitive GF(2^8)/(0x165 = x^8+x^6+x^5+x^2+1) mul-by-0x06",
+    "opt_k": 12,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g0",
+      "g9",
+      "g8",
+      "g2",
+      "g10",
+      "g7",
+      "g11"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x165_x06_d2_opt12.slp",
+    "cnf_gz": "proofs/gf256_0x165_x06_d2_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x165_x06_d2_unsat_k11.lrat.gz",
+    "lrat_steps": 15
+  },
+  {
+    "id": "gf256_0x165_x08_d2",
+    "name": "gf256_0x165_x08",
+    "spec": "Primitive GF(2^8)/(0x165 = x^8+x^6+x^5+x^2+1) mul-by-0x08",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "x6",
+      "x5",
+      "g0",
+      "g1",
+      "g5",
+      "g7",
+      "g6"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x165_x08_d2_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x165_x08_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x165_x08_d2_unsat_k7.lrat.gz",
+    "lrat_steps": 11
+  },
+  {
+    "id": "gf256_0x165_x08_d3",
+    "name": "gf256_0x165_x08",
+    "spec": "Primitive GF(2^8)/(0x165 = x^8+x^6+x^5+x^2+1) mul-by-0x08",
+    "opt_k": 8,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "x6",
+      "x5",
+      "g0",
+      "g2",
+      "g6",
+      "g7",
+      "g5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x165_x08_d3_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x165_x08_d3_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x165_x08_d3_unsat_k7.lrat.gz",
+    "lrat_steps": 12105
+  },
+  {
+    "id": "gf256_0x165_x08_unbounded",
+    "name": "gf256_0x165_x08",
+    "spec": "Primitive GF(2^8)/(0x165 = x^8+x^6+x^5+x^2+1) mul-by-0x08",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "x6",
+      "x5",
+      "g0",
+      "g2",
+      "g5",
+      "g6",
+      "g7"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x165_x08_unbounded_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x165_x08_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x165_x08_unbounded_unsat_k7.lrat.gz",
+    "lrat_steps": 8852
+  },
+  {
+    "id": "gf256_0x165_x09_d2",
+    "name": "gf256_0x165_x09",
+    "spec": "Primitive GF(2^8)/(0x165 = x^8+x^6+x^5+x^2+1) mul-by-0x09",
+    "opt_k": 11,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g0",
+      "g1",
+      "g7",
+      "g8",
+      "g2",
+      "g10",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x165_x09_d2_opt11.slp",
+    "cnf_gz": "proofs/gf256_0x165_x09_d2_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x165_x09_d2_unsat_k10.lrat.gz",
+    "lrat_steps": 38
+  },
+  {
+    "id": "gf256_0x165_x0a_d2",
+    "name": "gf256_0x165_x0a",
+    "spec": "Primitive GF(2^8)/(0x165 = x^8+x^6+x^5+x^2+1) mul-by-0x0a",
+    "opt_k": 9,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "g0",
+      "g8",
+      "g6",
+      "g7",
+      "g5",
+      "g3",
+      "g4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x165_x0a_d2_opt9.slp",
+    "cnf_gz": "proofs/gf256_0x165_x0a_d2_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x165_x0a_d2_unsat_k8.lrat.gz",
+    "lrat_steps": 16
+  },
+  {
+    "id": "gf256_0x165_x0a_d3",
+    "name": "gf256_0x165_x0a",
+    "spec": "Primitive GF(2^8)/(0x165 = x^8+x^6+x^5+x^2+1) mul-by-0x0a",
+    "opt_k": 9,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "g1",
+      "g8",
+      "g6",
+      "g7",
+      "g5",
+      "g2",
+      "g4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x165_x0a_d3_opt9.slp",
+    "cnf_gz": "proofs/gf256_0x165_x0a_d3_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x165_x0a_d3_unsat_k8.lrat.gz",
+    "lrat_steps": 27647
+  },
+  {
+    "id": "gf256_0x165_x0a_unbounded",
+    "name": "gf256_0x165_x0a",
+    "spec": "Primitive GF(2^8)/(0x165 = x^8+x^6+x^5+x^2+1) mul-by-0x0a",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "g1",
+      "g8",
+      "g6",
+      "g7",
+      "g5",
+      "g2",
+      "g4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x165_x0a_unbounded_opt9.slp",
+    "cnf_gz": "proofs/gf256_0x165_x0a_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x165_x0a_unbounded_unsat_k8.lrat.gz",
+    "lrat_steps": 27140
+  },
+  {
+    "id": "gf256_0x165_x0b_d2",
+    "name": "gf256_0x165_x0b",
+    "spec": "Primitive GF(2^8)/(0x165 = x^8+x^6+x^5+x^2+1) mul-by-0x0b",
+    "opt_k": 11,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g7",
+      "g10",
+      "g8",
+      "g9",
+      "g4",
+      "x3",
+      "x4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x165_x0b_d2_opt11.slp",
+    "cnf_gz": "proofs/gf256_0x165_x0b_d2_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x165_x0b_d2_unsat_k10.lrat.gz",
+    "lrat_steps": 38
+  },
+  {
+    "id": "gf256_0x171_x03_d2",
+    "name": "gf256_0x171_x03",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x03",
+    "opt_k": 9,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g0",
+      "g2",
+      "g3",
+      "g6",
+      "g7",
+      "g8",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x03_d2_opt9.slp",
+    "cnf_gz": "proofs/gf256_0x171_x03_d2_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x03_d2_unsat_k8.lrat.gz",
+    "lrat_steps": 1
+  },
+  {
+    "id": "gf256_0x171_x03_d3",
+    "name": "gf256_0x171_x03",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x03",
+    "opt_k": 9,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g0",
+      "g1",
+      "g2",
+      "g6",
+      "g7",
+      "g8",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x03_d3_opt9.slp",
+    "cnf_gz": "proofs/gf256_0x171_x03_d3_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x03_d3_unsat_k8.lrat.gz",
+    "lrat_steps": 23788
+  },
+  {
+    "id": "gf256_0x171_x03_unbounded",
+    "name": "gf256_0x171_x03",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x03",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g0",
+      "g1",
+      "g2",
+      "g6",
+      "g7",
+      "g8",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x03_unbounded_opt9.slp",
+    "cnf_gz": "proofs/gf256_0x171_x03_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x03_unbounded_unsat_k8.lrat.gz",
+    "lrat_steps": 24633
+  },
+  {
+    "id": "gf256_0x171_x04_d2",
+    "name": "gf256_0x171_x04",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x04",
+    "opt_k": 5,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "x7",
+      "x0",
+      "x1",
+      "g0",
+      "g3",
+      "g4",
+      "g1"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x04_d2_opt5.slp",
+    "cnf_gz": "proofs/gf256_0x171_x04_d2_unsat_k4.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x04_d2_unsat_k4.lrat.gz",
+    "lrat_steps": 1
+  },
+  {
+    "id": "gf256_0x171_x04_d3",
+    "name": "gf256_0x171_x04",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x04",
+    "opt_k": 5,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "x7",
+      "x0",
+      "x1",
+      "g0",
+      "g3",
+      "g4",
+      "g1"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x04_d3_opt5.slp",
+    "cnf_gz": "proofs/gf256_0x171_x04_d3_unsat_k4.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x04_d3_unsat_k4.lrat.gz",
+    "lrat_steps": 405
+  },
+  {
+    "id": "gf256_0x171_x04_unbounded",
+    "name": "gf256_0x171_x04",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x04",
+    "opt_k": 5,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "x7",
+      "x0",
+      "x1",
+      "g0",
+      "g3",
+      "g4",
+      "g1"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x04_unbounded_opt5.slp",
+    "cnf_gz": "proofs/gf256_0x171_x04_unbounded_unsat_k4.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x04_unbounded_unsat_k4.lrat.gz",
+    "lrat_steps": 405
+  },
+  {
+    "id": "gf256_0x171_x05_d2",
+    "name": "gf256_0x171_x05",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x05",
+    "opt_k": 10,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g3",
+      "g0",
+      "g2",
+      "g8",
+      "g9",
+      "g6",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x05_d2_opt10.slp",
+    "cnf_gz": "proofs/gf256_0x171_x05_d2_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x05_d2_unsat_k9.lrat.gz",
+    "lrat_steps": 23
+  },
+  {
+    "id": "gf256_0x171_x05_d3",
+    "name": "gf256_0x171_x05",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x05",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g8",
+      "g0",
+      "g1",
+      "g7",
+      "g9",
+      "g6",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x05_d3_opt10.slp",
+    "cnf_gz": "proofs/gf256_0x171_x05_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x05_d3_unsat_k9.lrat.gz",
+    "lrat_steps": 165340
+  },
+  {
+    "id": "gf256_0x171_x05_unbounded",
+    "name": "gf256_0x171_x05",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x05",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g8",
+      "g0",
+      "g1",
+      "g7",
+      "g9",
+      "g6",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x05_unbounded_opt10.slp",
+    "cnf_gz": "proofs/gf256_0x171_x05_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x05_unbounded_unsat_k9.lrat.gz",
+    "lrat_steps": 217855
+  },
+  {
+    "id": "gf256_0x171_x06_d2",
+    "name": "gf256_0x171_x06",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x06",
+    "opt_k": 10,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g1",
+      "g0",
+      "g2",
+      "g8",
+      "g6",
+      "g7",
+      "g9"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x06_d2_opt10.slp",
+    "cnf_gz": "proofs/gf256_0x171_x06_d2_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x06_d2_unsat_k9.lrat.gz",
+    "lrat_steps": 12
+  },
+  {
+    "id": "gf256_0x171_x06_d3",
+    "name": "gf256_0x171_x06",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x06",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g3",
+      "g0",
+      "g1",
+      "g9",
+      "g5",
+      "g6",
+      "g8"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x06_d3_opt10.slp",
+    "cnf_gz": "proofs/gf256_0x171_x06_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x06_d3_unsat_k9.lrat.gz",
+    "lrat_steps": 102258
+  },
+  {
+    "id": "gf256_0x171_x06_unbounded",
+    "name": "gf256_0x171_x06",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x06",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g3",
+      "g0",
+      "g1",
+      "g9",
+      "g5",
+      "g6",
+      "g8"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x06_unbounded_opt10.slp",
+    "cnf_gz": "proofs/gf256_0x171_x06_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x06_unbounded_unsat_k9.lrat.gz",
+    "lrat_steps": 80463
+  },
+  {
+    "id": "gf256_0x171_x08_d2",
+    "name": "gf256_0x171_x08",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x08",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "x6",
+      "x7",
+      "x0",
+      "g5",
+      "g7",
+      "g4",
+      "g6"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x08_d2_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x171_x08_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x08_d2_unsat_k7.lrat.gz",
+    "lrat_steps": 12
+  },
+  {
+    "id": "gf256_0x171_x08_d3",
+    "name": "gf256_0x171_x08",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x08",
+    "opt_k": 8,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "x6",
+      "x7",
+      "x0",
+      "g4",
+      "g6",
+      "g3",
+      "g7"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x08_d3_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x171_x08_d3_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x08_d3_unsat_k7.lrat.gz",
+    "lrat_steps": 12072
+  },
+  {
+    "id": "gf256_0x171_x08_unbounded",
+    "name": "gf256_0x171_x08",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x08",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 5,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "x6",
+      "x7",
+      "x0",
+      "g7",
+      "g3",
+      "g5",
+      "g1"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x08_unbounded_opt8.slp",
+    "cnf_gz": "proofs/gf256_0x171_x08_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x08_unbounded_unsat_k7.lrat.gz",
+    "lrat_steps": 13097
+  },
+  {
+    "id": "gf256_0x171_x09_d2",
+    "name": "gf256_0x171_x09",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x09",
+    "opt_k": 10,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g2",
+      "g3",
+      "g0",
+      "g8",
+      "g9",
+      "g4",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x09_d2_opt10.slp",
+    "cnf_gz": "proofs/gf256_0x171_x09_d2_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x09_d2_unsat_k9.lrat.gz",
+    "lrat_steps": 28
+  },
+  {
+    "id": "gf256_0x171_x09_d3",
+    "name": "gf256_0x171_x09",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x09",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g3",
+      "g5",
+      "g0",
+      "g9",
+      "g7",
+      "g2",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x09_d3_opt10.slp",
+    "cnf_gz": "proofs/gf256_0x171_x09_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x09_d3_unsat_k9.lrat.gz",
+    "lrat_steps": 118543
+  },
+  {
+    "id": "gf256_0x171_x09_unbounded",
+    "name": "gf256_0x171_x09",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x09",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g2",
+      "g4",
+      "g0",
+      "g9",
+      "g7",
+      "g1",
+      "g3"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x09_unbounded_opt10.slp",
+    "cnf_gz": "proofs/gf256_0x171_x09_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x09_unbounded_unsat_k9.lrat.gz",
+    "lrat_steps": 120544
+  },
+  {
+    "id": "gf256_0x171_x0a_d2",
+    "name": "gf256_0x171_x0a",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x0a",
+    "opt_k": 11,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "g1",
+      "g2",
+      "g0",
+      "g8",
+      "g9",
+      "g10",
+      "g6"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x0a_d2_opt11.slp",
+    "cnf_gz": "proofs/gf256_0x171_x0a_d2_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x0a_d2_unsat_k10.lrat.gz",
+    "lrat_steps": 22
+  },
+  {
+    "id": "gf256_0x171_x0b_d2",
+    "name": "gf256_0x171_x0b",
+    "spec": "Primitive GF(2^8)/(0x171 = x^8+x^6+x^5+x^4+1) mul-by-0x0b",
+    "opt_k": 13,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g10",
+      "g12",
+      "g8",
+      "g9",
+      "g11",
+      "g6",
+      "x4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/gf256_0x171_x0b_d2_opt13.slp",
+    "cnf_gz": "proofs/gf256_0x171_x0b_d2_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/gf256_0x171_x0b_d2_unsat_k12.lrat.gz",
+    "lrat_steps": 47
+  },
+  {
+    "id": "hierocrypt_x0c_d3",
+    "name": "hierocrypt_x0c",
+    "spec": "CRYPTREC/NESSIE Hierocrypt-3 MDS GF(2^8)/(0x163) mul-by-0x0c",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "x5",
+      "g3",
+      "g8",
+      "g0",
+      "g10",
+      "g6",
+      "g7"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x0c_d3_opt11.slp",
+    "cnf_gz": "proofs/hierocrypt_x0c_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x0c_d3_unsat_k10.lrat.gz",
+    "lrat_steps": 322770
+  }
+]

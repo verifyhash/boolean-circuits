@@ -1,0 +1,21 @@
+{
+  "title": "LRAT-Proven Exact Optimal 2-Input XOR Circuits for 57 Cryptographic 8x8 Binary Linear Layers",
+  "upload_type": "software",
+  "description": "57 provably optimal 2-input XOR (s-XOR) straight-line programs for cryptographic 8x8 binary linear layers, each verified exhaustively over all 256 inputs against its exact matrix and paired with a machine-checkable LRAT UNSAT proof certifying no (k-1)-gate circuit exists: gf256_0x14d_x03_d2 (9 XOR, 1 LRAT steps), gf256_0x14d_x03_d3 (9 XOR, 23,971 LRAT steps), gf256_0x14d_x03_unbounded (9 XOR, 22,318 LRAT steps), gf256_0x14d_x04_d2 (6 XOR, 1 LRAT steps), gf256_0x14d_x04_d3 (6 XOR, 904 LRAT steps), gf256_0x14d_x04_unbounded (6 XOR, 951 LRAT steps), gf256_0x14d_x05_d2 (8 XOR, 24 LRAT steps), gf256_0x14d_x05_d3 (8 XOR, 10,491 LRAT steps), gf256_0x14d_x05_unbounded (8 XOR, 7,128 LRAT steps), gf256_0x14d_x06_d3 (10 XOR, 98,245 LRAT steps), gf256_0x14d_x06_unbounded (10 XOR, 58,612 LRAT steps), gf256_0x14d_x06_d2 (11 XOR, 13 LRAT steps), gf256_0x14d_x08_d2 (8 XOR, 14 LRAT steps), gf256_0x14d_x08_d3 (8 XOR, 11,509 LRAT steps), gf256_0x14d_x08_unbounded (8 XOR, 8,700 LRAT steps), gf256_0x14d_x0a_d2 (9 XOR, 24 LRAT steps), gf256_0x14d_x0a_d3 (9 XOR, 38,500 LRAT steps), gf256_0x14d_x0a_unbounded (9 XOR, 45,101 LRAT steps), gf256_0x165_x03_d2 (10 XOR, 17 LRAT steps), gf256_0x165_x03_d3 (10 XOR, 164,191 LRAT steps), gf256_0x165_x03_unbounded (10 XOR, 174,787 LRAT steps), gf256_0x165_x04_d2 (6 XOR, 1 LRAT steps), gf256_0x165_x04_d3 (6 XOR, 1,276 LRAT steps), gf256_0x165_x04_unbounded (6 XOR, 1,273 LRAT steps), gf256_0x165_x05_d2 (8 XOR, 1 LRAT steps), gf256_0x165_x05_d3 (8 XOR, 7,693 LRAT steps), gf256_0x165_x05_unbounded (8 XOR, 7,244 LRAT steps), gf256_0x165_x06_d2 (12 XOR, 15 LRAT steps), gf256_0x165_x08_d2 (8 XOR, 11 LRAT steps), gf256_0x165_x08_d3 (8 XOR, 12,105 LRAT steps), gf256_0x165_x08_unbounded (8 XOR, 8,852 LRAT steps), gf256_0x165_x09_d2 (11 XOR, 38 LRAT steps), gf256_0x165_x0a_d2 (9 XOR, 16 LRAT steps), gf256_0x165_x0a_d3 (9 XOR, 27,647 LRAT steps), gf256_0x165_x0a_unbounded (9 XOR, 27,140 LRAT steps), gf256_0x165_x0b_d2 (11 XOR, 38 LRAT steps), gf256_0x171_x03_d2 (9 XOR, 1 LRAT steps), gf256_0x171_x03_d3 (9 XOR, 23,788 LRAT steps), gf256_0x171_x03_unbounded (9 XOR, 24,633 LRAT steps), gf256_0x171_x04_d2 (5 XOR, 1 LRAT steps), gf256_0x171_x04_d3 (5 XOR, 405 LRAT steps), gf256_0x171_x04_unbounded (5 XOR, 405 LRAT steps), gf256_0x171_x05_d2 (10 XOR, 23 LRAT steps), gf256_0x171_x05_d3 (10 XOR, 165,340 LRAT steps), gf256_0x171_x05_unbounded (10 XOR, 217,855 LRAT steps), gf256_0x171_x06_d2 (10 XOR, 12 LRAT steps), gf256_0x171_x06_d3 (10 XOR, 102,258 LRAT steps), gf256_0x171_x06_unbounded (10 XOR, 80,463 LRAT steps), gf256_0x171_x08_d2 (8 XOR, 12 LRAT steps), gf256_0x171_x08_d3 (8 XOR, 12,072 LRAT steps), gf256_0x171_x08_unbounded (8 XOR, 13,097 LRAT steps), gf256_0x171_x09_d2 (10 XOR, 28 LRAT steps), gf256_0x171_x09_d3 (10 XOR, 118,543 LRAT steps), gf256_0x171_x09_unbounded (10 XOR, 120,544 LRAT steps), gf256_0x171_x0a_d2 (11 XOR, 22 LRAT steps), gf256_0x171_x0b_d2 (13 XOR, 47 LRAT steps), hierocrypt_x0c_d3 (11 XOR, 322,770 LRAT steps).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.55.0",
+  "keywords": [
+    "Boolean circuits",
+    "XOR circuit optimality",
+    "LRAT UNSAT proof",
+    "cryptographic linear layers",
+    "formal verification"
+  ],
+  "access_right": "open"
+}
