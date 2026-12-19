@@ -1,0 +1,152 @@
+{
+  "basis": "B2",
+  "circuits": [
+    {
+      "id": "lblock_s4_inv_d4",
+      "name": "lblock_s4_inv",
+      "spec": "LBlock (Wu-Zhang, ACNS 2011) inverse 4-bit S-box S4^-1",
+      "n_in": 4,
+      "n_out": 4,
+      "lut": [
+        3,
+        8,
+        5,
+        15,
+        10,
+        1,
+        14,
+        4,
+        9,
+        11,
+        13,
+        12,
+        6,
+        7,
+        0,
+        2
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "output_names": [
+        "g7",
+        "g9",
+        "g2",
+        "g10"
+      ],
+      "optimal_k": 11,
+      "max_depth": 4,
+      "realized_depth": 4,
+      "scope": "depth<=4",
+      "lrat_steps": 1887721,
+      "slp_rel": "circuits/lblock_s4_inv_d4_opt11.slp",
+      "cnf_gz_rel": "proofs/lblock_s4_inv_d4_unsat_k10.cnf.gz",
+      "lrat_parts_rel": [
+        "proofs/lblock_s4_inv_d4_unsat_k10.lrat.xz.part00",
+        "proofs/lblock_s4_inv_d4_unsat_k10.lrat.xz.part01",
+        "proofs/lblock_s4_inv_d4_unsat_k10.lrat.xz.part02"
+      ]
+    },
+    {
+      "id": "lblock_s9_inv_d4",
+      "name": "lblock_s9_inv",
+      "spec": "LBlock (Wu-Zhang, ACNS 2011) inverse 4-bit S-box S9^-1",
+      "n_in": 4,
+      "n_out": 4,
+      "lut": [
+        3,
+        10,
+        5,
+        14,
+        8,
+        1,
+        15,
+        4,
+        9,
+        6,
+        13,
+        0,
+        11,
+        7,
+        12,
+        2
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "output_names": [
+        "g7",
+        "g9",
+        "g4",
+        "g10"
+      ],
+      "optimal_k": 11,
+      "max_depth": 4,
+      "realized_depth": 4,
+      "scope": "depth<=4",
+      "lrat_steps": 1819190,
+      "slp_rel": "circuits/lblock_s9_inv_d4_opt11.slp",
+      "cnf_gz_rel": "proofs/lblock_s9_inv_d4_unsat_k10.cnf.gz",
+      "lrat_parts_rel": [
+        "proofs/lblock_s9_inv_d4_unsat_k10.lrat.xz.part00",
+        "proofs/lblock_s9_inv_d4_unsat_k10.lrat.xz.part01",
+        "proofs/lblock_s9_inv_d4_unsat_k10.lrat.xz.part02"
+      ]
+    },
+    {
+      "id": "roadrunner_s4_d3",
+      "name": "roadrunner_s4",
+      "spec": "RoadRunneR (Baysal-Sahin, LightSec 2015) 4-bit S-box",
+      "n_in": 4,
+      "n_out": 4,
+      "lut": [
+        0,
+        8,
+        6,
+        13,
+        5,
+        15,
+        7,
+        12,
+        4,
+        14,
+        2,
+        3,
+        9,
+        1,
+        11,
+        10
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "output_names": [
+        "g5",
+        "g10",
+        "g7",
+        "g11"
+      ],
+      "optimal_k": 12,
+      "max_depth": 3,
+      "realized_depth": 3,
+      "scope": "depth<=3",
+      "lrat_steps": 1749242,
+      "slp_rel": "circuits/roadrunner_s4_d3_opt12.slp",
+      "cnf_gz_rel": "proofs/roadrunner_s4_d3_unsat_k11.cnf.gz",
+      "lrat_parts_rel": [
+        "proofs/roadrunner_s4_d3_unsat_k11.lrat.xz.part00",
+        "proofs/roadrunner_s4_d3_unsat_k11.lrat.xz.part01",
+        "proofs/roadrunner_s4_d3_unsat_k11.lrat.xz.part02"
+      ]
+    }
+  ]
+}

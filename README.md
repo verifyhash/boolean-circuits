@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.63.0` | `2026-12-19T17:15:56Z` | **LRAT-Proven Exact Optimal B2 Boolean Circuits for 3 Cryptographic S-Boxes** | [`10.5281/zenodo.25424202`](https://doi.org/10.5281/zenodo.25424202) | [`releases/412-lrat-proven-optimal-sbox-b2-circuits-20261219-n3/`](releases/412-lrat-proven-optimal-sbox-b2-circuits-20261219-n3/) |
 | `v1.62.0` | `2026-12-19T16:18:27Z` | **LRAT-Proven Exact Optimal B2 Boolean Circuits for 11 Cryptographic S-Boxes** | [`10.5281/zenodo.25422376`](https://doi.org/10.5281/zenodo.25422376) | [`releases/410-lrat-proven-optimal-sbox-b2-circuits-20261219-n11/`](releases/410-lrat-proven-optimal-sbox-b2-circuits-20261219-n11/) |
 | `v1.61.0` | `2026-12-19T16:09:24Z` | **LRAT-Proven Exact Optimal B2 Boolean Circuits for 5 Cryptographic S-Boxes** | [`10.5281/zenodo.25422156`](https://doi.org/10.5281/zenodo.25422156) | [`releases/409-lrat-proven-optimal-sbox-b2-circuits-20261219-n5/`](releases/409-lrat-proven-optimal-sbox-b2-circuits-20261219-n5/) |
 | `v1.60.0` | `2026-12-19T15:34:07Z` | **LRAT-Proven Exact Optimal B2 Boolean Circuits for 8 Cryptographic S-Boxes** | [`10.5281/zenodo.25421341`](https://doi.org/10.5281/zenodo.25421341) | [`releases/407-lrat-proven-optimal-sbox-b2-circuits-20261219-n8/`](releases/407-lrat-proven-optimal-sbox-b2-circuits-20261219-n8/) |
