@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these circuits, please cite this release."
+title: "Low-XOR Straight-Line Programs for SM4, Camellia, Twofish, FOX, Whirlpool, and Grostl Linear Layers"
+authors:
+  - name: "VerifyHash"
+url: "https://verifyhash.com"
+repository-code: "https://github.com/verifyhash/boolean-circuits"
+date-released: "2026-12-19"
+license: "MIT"
+identifiers:
+  - type: other
+    value: "verifyhash-bundle-404"
+version: "1.58.0"
+doi: "10.5281/zenodo.25418539"

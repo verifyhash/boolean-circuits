@@ -1,0 +1,22 @@
+{
+  "title": "Low-XOR Straight-Line Programs for SM4, Camellia, Twofish, FOX, Whirlpool, and Grostl Linear Layers",
+  "upload_type": "dataset",
+  "description": "13 machine-verified constructive two-input XOR straight-line programs for SM4 (L, L^-1, L', L'^-1), Camellia (P, P^-1), Twofish MDS^-1, FOX mu4^-1, Whirlpool MDS^-1, and Grostl MDS^-1 linear layers, with a zero-dependency standalone exact GF(2) verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "cryptography",
+    "SM4",
+    "Camellia",
+    "Twofish",
+    "Whirlpool",
+    "Grostl",
+    "XOR circuits",
+    "SLP"
+  ],
+  "version": "1.58.0"
+}
