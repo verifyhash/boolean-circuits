@@ -1,0 +1,12 @@
+# RFC 6114 / ISO CLEFIA S1-via-AES-NI input bridge M1 = Phi o f (root=0xfb, 0x11D->0x11B, 256/256 verified) -- exact optimal 9-XOR circuit (unbounded depth, realized at depth 4)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g8, g6, g5, g4, x2, g3, g2, g0
+g0 = x5 XOR x6
+g1 = x4 XOR g0
+g2 = x3 XOR g1
+g3 = x0 XOR g0
+g4 = x3 XOR x5
+g5 = x1 XOR g4
+g6 = x0 XOR x4
+g7 = x7 XOR g5
+g8 = x6 XOR g7

@@ -1,0 +1,15 @@
+# FIPS 197 sec 5.1.1/5.3.2 AES Inverse S-box affine matrix (depth<=3) -- exact optimal 12-XOR circuit (depth <= 3, realized at depth 2)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g7, g5, g10, g6, g8, g11, g4, g9
+g0 = x0 XOR x3
+g1 = x2 XOR x5
+g2 = x1 XOR x6
+g3 = x4 XOR x7
+g4 = x5 XOR g0
+g5 = x6 XOR g0
+g6 = x0 XOR g1
+g7 = x7 XOR g1
+g8 = x3 XOR g2
+g9 = x4 XOR g2
+g10 = x1 XOR g3
+g11 = x2 XOR g3

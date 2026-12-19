@@ -1,0 +1,1183 @@
+[
+  {
+    "id": "aes_aff_inv_d3",
+    "name": "aes_aff_inv",
+    "spec": "FIPS 197 sec 5.1.1/5.3.2 AES Inverse S-box affine matrix (depth<=3)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g5",
+      "g10",
+      "g6",
+      "g8",
+      "g11",
+      "g4",
+      "g9"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_aff_inv_d3_opt12.slp",
+    "cnf_gz": "proofs/aes_aff_inv_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aes_aff_inv_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_aff_inv_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 271605
+  },
+  {
+    "id": "clefia_aesni_m1_inv_d3",
+    "name": "clefia_aesni_m1_inv",
+    "spec": "RFC 6114 / ISO CLEFIA S1-via-AES-NI inverse input bridge M1^-1 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g0",
+      "x4",
+      "g4",
+      "g8",
+      "g6",
+      "g7",
+      "g9"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/clefia_aesni_m1_inv_d3_opt10.slp",
+    "cnf_gz": "proofs/clefia_aesni_m1_inv_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/clefia_aesni_m1_inv_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/clefia_aesni_m1_inv_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 6326
+  },
+  {
+    "id": "clefia_aesni_m1_inv_unbounded",
+    "name": "clefia_aesni_m1_inv",
+    "spec": "RFC 6114 / ISO CLEFIA S1-via-AES-NI inverse input bridge M1^-1 (256/256 verified)",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 6,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g8",
+      "x4",
+      "g1",
+      "g5",
+      "g3",
+      "g4",
+      "g7"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/clefia_aesni_m1_inv_unbounded_opt9.slp",
+    "cnf_gz": "proofs/clefia_aesni_m1_inv_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/clefia_aesni_m1_inv_unbounded_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/clefia_aesni_m1_inv_unbounded_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 13575
+  },
+  {
+    "id": "clefia_aesni_m1_d3",
+    "name": "clefia_aesni_m1",
+    "spec": "RFC 6114 / ISO CLEFIA S1-via-AES-NI input bridge M1 = Phi o f (root=0xfb, 0x11D->0x11B, 256/256 verified)",
+    "opt_k": 9,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g0",
+      "g5",
+      "g1",
+      "x2",
+      "g7",
+      "g6",
+      "g3"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/clefia_aesni_m1_d3_opt9.slp",
+    "cnf_gz": "proofs/clefia_aesni_m1_d3_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/clefia_aesni_m1_d3_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/clefia_aesni_m1_d3_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 4152
+  },
+  {
+    "id": "clefia_aesni_m1_unbounded",
+    "name": "clefia_aesni_m1",
+    "spec": "RFC 6114 / ISO CLEFIA S1-via-AES-NI input bridge M1 = Phi o f (root=0xfb, 0x11D->0x11B, 256/256 verified)",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g6",
+      "g5",
+      "g4",
+      "x2",
+      "g3",
+      "g2",
+      "g0"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/clefia_aesni_m1_unbounded_opt9.slp",
+    "cnf_gz": "proofs/clefia_aesni_m1_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/clefia_aesni_m1_unbounded_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/clefia_aesni_m1_unbounded_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 28672
+  },
+  {
+    "id": "clefia_aesni_m2_inv_d3",
+    "name": "clefia_aesni_m2_inv",
+    "spec": "RFC 6114 / ISO CLEFIA S1-via-AES-NI inverse output bridge M2^-1 (256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g12",
+      "g7",
+      "g6",
+      "g11",
+      "g8",
+      "g9",
+      "g1",
+      "g10"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/clefia_aesni_m2_inv_d3_opt13.slp",
+    "cnf_gz": "proofs/clefia_aesni_m2_inv_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/clefia_aesni_m2_inv_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/clefia_aesni_m2_inv_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 247680
+  },
+  {
+    "id": "clefia_aesni_m2_d3",
+    "name": "clefia_aesni_m2",
+    "spec": "RFC 6114 / ISO CLEFIA S1-via-AES-NI output bridge M2 = g o Phi^-1 o A_AES^-1 (root=0xfb, 256/256 verified)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g8",
+      "g6",
+      "g10",
+      "g13",
+      "g12",
+      "g11",
+      "g9"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/clefia_aesni_m2_d3_opt14.slp",
+    "cnf_gz": "proofs/clefia_aesni_m2_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/clefia_aesni_m2_d3_unsat_k13.lrat.xz.part00",
+    "lrat_parts": [
+      "proofs/clefia_aesni_m2_d3_unsat_k13.lrat.xz.part00",
+      "proofs/clefia_aesni_m2_d3_unsat_k13.lrat.xz.part01"
+    ],
+    "lrat_steps": 1065192
+  },
+  {
+    "id": "grostl_x04_d2",
+    "name": "grostl_x04",
+    "spec": "SHA-3 Finalist Grostl MDS GF(2^8) mul x0x04 mod 0x11B (completes Grostl MDS)",
+    "opt_k": 5,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "g3",
+      "g0",
+      "g1",
+      "g4",
+      "g2",
+      "x4",
+      "x5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/grostl_x04_d2_opt5.slp",
+    "cnf_gz": "proofs/grostl_x04_d2_unsat_k4.cnf.gz",
+    "lrat_gz": "proofs/grostl_x04_d2_unsat_k4.lrat.gz",
+    "lrat_parts": [
+      "proofs/grostl_x04_d2_unsat_k4.lrat.gz"
+    ],
+    "lrat_steps": 193
+  },
+  {
+    "id": "grostl_x04_d3",
+    "name": "grostl_x04",
+    "spec": "SHA-3 Finalist Grostl MDS GF(2^8) mul x0x04 mod 0x11B (completes Grostl MDS)",
+    "opt_k": 5,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "g3",
+      "g1",
+      "g0",
+      "g4",
+      "g2",
+      "x4",
+      "x5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/grostl_x04_d3_opt5.slp",
+    "cnf_gz": "proofs/grostl_x04_d3_unsat_k4.cnf.gz",
+    "lrat_gz": "proofs/grostl_x04_d3_unsat_k4.lrat.gz",
+    "lrat_parts": [
+      "proofs/grostl_x04_d3_unsat_k4.lrat.gz"
+    ],
+    "lrat_steps": 193
+  },
+  {
+    "id": "grostl_x04_unbounded",
+    "name": "grostl_x04",
+    "spec": "SHA-3 Finalist Grostl MDS GF(2^8) mul x0x04 mod 0x11B (completes Grostl MDS)",
+    "opt_k": 5,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "g1",
+      "g4",
+      "g3",
+      "g2",
+      "g0",
+      "x4",
+      "x5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/grostl_x04_unbounded_opt5.slp",
+    "cnf_gz": "proofs/grostl_x04_unbounded_unsat_k4.cnf.gz",
+    "lrat_gz": "proofs/grostl_x04_unbounded_unsat_k4.lrat.gz",
+    "lrat_parts": [
+      "proofs/grostl_x04_unbounded_unsat_k4.lrat.gz"
+    ],
+    "lrat_steps": 193
+  }
+]
