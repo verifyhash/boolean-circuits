@@ -1,0 +1,17 @@
+# GOST R 34.12-2015 Kuznyechik GF(2^8)/(0x1C3) Itoh-Tsujii Frobenius map x -> x^64 (256/256 verified) -- exact optimal 14-XOR circuit (depth <= 2, realized at depth 2)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g9, g7, g10, g13, g12, g8, g2, g11
+g0 = x0 XOR x6
+g1 = x1 XOR x7
+g2 = x2 XOR x3
+g3 = x2 XOR x5
+g4 = x2 XOR x6
+g5 = x4 XOR x5
+g6 = x6 XOR x7
+g7 = g5 XOR x3
+g8 = g4 XOR x1
+g9 = g0 XOR g3
+g10 = g2 XOR x7
+g11 = g1 XOR g3
+g12 = g4 XOR x7
+g13 = g2 XOR g6

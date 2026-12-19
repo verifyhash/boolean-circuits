@@ -1,0 +1,21 @@
+{
+  "title": "LRAT-Proven Exact Optimal 2-Input XOR Circuits for 40 Cryptographic 8x8 Binary Linear Layers",
+  "upload_type": "software",
+  "description": "40 provably optimal 2-input XOR (s-XOR) straight-line programs for cryptographic 8x8 binary linear layers, each verified exhaustively over all 256 inputs against its exact matrix and paired with a machine-checkable LRAT UNSAT proof certifying no (k-1)-gate circuit exists: kuznyechik_frob1_d2 (10 XOR, 21 LRAT steps), kuznyechik_frob1_d3 (9 XOR, 1,373 LRAT steps), kuznyechik_frob1_unbounded (9 XOR, 19,599 LRAT steps), kuznyechik_frob2_d3 (12 XOR, 35,767 LRAT steps), kuznyechik_frob3_d3 (12 XOR, 161,058 LRAT steps), kuznyechik_frob4_d3 (13 XOR, 362,117 LRAT steps), kuznyechik_frob5_d3 (13 XOR, 207,993 LRAT steps), kuznyechik_frob6_d3 (12 XOR, 212,358 LRAT steps), kuznyechik_frob6_d2 (14 XOR, 67 LRAT steps), kuznyechik_frob7_d2 (10 XOR, 34 LRAT steps), kuznyechik_frob7_d3 (9 XOR, 1,785 LRAT steps), kuznyechik_frob7_unbounded (9 XOR, 9,690 LRAT steps), kuznyechik_tower_t_inv_unbounded (11 XOR, 363,375 LRAT steps), kuznyechik_tower_t_inv_d3 (12 XOR, 83,772 LRAT steps), kuznyechik_tower_t_unbounded (11 XOR, 166,944 LRAT steps), kuznyechik_tower_t_d3 (12 XOR, 53,711 LRAT steps), snow3g_frob1_d2 (10 XOR, 18 LRAT steps), snow3g_frob1_d3 (10 XOR, 15,455 LRAT steps), snow3g_frob1_unbounded (10 XOR, 225,424 LRAT steps), snow3g_frob2_d3 (10 XOR, 7,975 LRAT steps), snow3g_frob2_unbounded (10 XOR, 124,923 LRAT steps), snow3g_frob4_unbounded (11 XOR, 82,509 LRAT steps), snow3g_frob4_d3 (13 XOR, 174,935 LRAT steps), snow3g_frob5_d3 (12 XOR, 150,064 LRAT steps), snow3g_frob6_d2 (10 XOR, 35 LRAT steps), snow3g_frob6_d3 (10 XOR, 25,987 LRAT steps), snow3g_frob6_unbounded (10 XOR, 267,747 LRAT steps), snow3g_frob7_d2 (10 XOR, 24 LRAT steps), snow3g_frob7_d3 (10 XOR, 27,875 LRAT steps), snow3g_frob7_unbounded (10 XOR, 179,290 LRAT steps), snow3g_inv02_d2 (3 XOR, 34 LRAT steps), snow3g_inv02_d3 (3 XOR, 34 LRAT steps), snow3g_inv02_unbounded (3 XOR, 34 LRAT steps), snow3g_tower_t_inv_unbounded (10 XOR, 64,365 LRAT steps), snow3g_tower_t_inv_d3 (12 XOR, 21,967 LRAT steps), snow3g_tower_t_unbounded (10 XOR, 29,050 LRAT steps), snow3g_tower_t_d3 (12 XOR, 96,595 LRAT steps), snow3g_x02_d2 (3 XOR, 34 LRAT steps), snow3g_x02_d3 (3 XOR, 34 LRAT steps), snow3g_x02_unbounded (3 XOR, 34 LRAT steps).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.76.0",
+  "keywords": [
+    "Boolean circuits",
+    "XOR circuit optimality",
+    "LRAT UNSAT proof",
+    "cryptographic linear layers",
+    "formal verification"
+  ],
+  "access_right": "open"
+}

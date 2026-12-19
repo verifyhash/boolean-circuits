@@ -1,0 +1,4722 @@
+[
+  {
+    "id": "kuznyechik_frob1_d2",
+    "name": "kuznyechik_frob1",
+    "spec": "GOST R 34.12-2015 Kuznyechik GF(2^8)/(0x1C3) Itoh-Tsujii Frobenius map x -> x^2 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g6",
+      "g7",
+      "g4",
+      "g1",
+      "g5",
+      "g9",
+      "g3"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_frob1_d2_opt10.slp",
+    "cnf_gz": "proofs/kuznyechik_frob1_d2_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_frob1_d2_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/kuznyechik_frob1_d2_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 21
+  },
+  {
+    "id": "kuznyechik_frob1_d3",
+    "name": "kuznyechik_frob1",
+    "spec": "GOST R 34.12-2015 Kuznyechik GF(2^8)/(0x1C3) Itoh-Tsujii Frobenius map x -> x^2 (256/256 verified)",
+    "opt_k": 9,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g8",
+      "g4",
+      "g1",
+      "g2",
+      "g3",
+      "g7",
+      "g0"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_frob1_d3_opt9.slp",
+    "cnf_gz": "proofs/kuznyechik_frob1_d3_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_frob1_d3_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/kuznyechik_frob1_d3_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 1373
+  },
+  {
+    "id": "kuznyechik_frob1_unbounded",
+    "name": "kuznyechik_frob1",
+    "spec": "GOST R 34.12-2015 Kuznyechik GF(2^8)/(0x1C3) Itoh-Tsujii Frobenius map x -> x^2 (256/256 verified)",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g8",
+      "g3",
+      "g6",
+      "g7",
+      "g1",
+      "g4",
+      "g0"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_frob1_unbounded_opt9.slp",
+    "cnf_gz": "proofs/kuznyechik_frob1_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_frob1_unbounded_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/kuznyechik_frob1_unbounded_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 19599
+  },
+  {
+    "id": "kuznyechik_frob2_d3",
+    "name": "kuznyechik_frob2",
+    "spec": "GOST R 34.12-2015 Kuznyechik GF(2^8)/(0x1C3) Itoh-Tsujii Frobenius map x -> x^4 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g8",
+      "g6",
+      "g1",
+      "g9",
+      "g11",
+      "g0",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_frob2_d3_opt12.slp",
+    "cnf_gz": "proofs/kuznyechik_frob2_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_frob2_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/kuznyechik_frob2_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 35767
+  },
+  {
+    "id": "kuznyechik_frob3_d3",
+    "name": "kuznyechik_frob3",
+    "spec": "GOST R 34.12-2015 Kuznyechik GF(2^8)/(0x1C3) Itoh-Tsujii Frobenius map x -> x^8 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g10",
+      "g11",
+      "g9",
+      "g7",
+      "g3",
+      "g8",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_frob3_d3_opt12.slp",
+    "cnf_gz": "proofs/kuznyechik_frob3_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_frob3_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/kuznyechik_frob3_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 161058
+  },
+  {
+    "id": "kuznyechik_frob4_d3",
+    "name": "kuznyechik_frob4",
+    "spec": "GOST R 34.12-2015 Kuznyechik GF(2^8)/(0x1C3) Itoh-Tsujii Frobenius map x -> x^16 (256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g7",
+      "g11",
+      "g12",
+      "g5",
+      "g9",
+      "x6",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_frob4_d3_opt13.slp",
+    "cnf_gz": "proofs/kuznyechik_frob4_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_frob4_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/kuznyechik_frob4_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 362117
+  },
+  {
+    "id": "kuznyechik_frob5_d3",
+    "name": "kuznyechik_frob5",
+    "spec": "GOST R 34.12-2015 Kuznyechik GF(2^8)/(0x1C3) Itoh-Tsujii Frobenius map x -> x^32 (256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g6",
+      "g12",
+      "g11",
+      "g8",
+      "g0",
+      "g9",
+      "g10"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_frob5_d3_opt13.slp",
+    "cnf_gz": "proofs/kuznyechik_frob5_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_frob5_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/kuznyechik_frob5_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 207993
+  },
+  {
+    "id": "kuznyechik_frob6_d3",
+    "name": "kuznyechik_frob6",
+    "spec": "GOST R 34.12-2015 Kuznyechik GF(2^8)/(0x1C3) Itoh-Tsujii Frobenius map x -> x^64 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g6",
+      "g4",
+      "g10",
+      "g8",
+      "g7",
+      "g0",
+      "g11"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_frob6_d3_opt12.slp",
+    "cnf_gz": "proofs/kuznyechik_frob6_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_frob6_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/kuznyechik_frob6_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 212358
+  },
+  {
+    "id": "kuznyechik_frob6_d2",
+    "name": "kuznyechik_frob6",
+    "spec": "GOST R 34.12-2015 Kuznyechik GF(2^8)/(0x1C3) Itoh-Tsujii Frobenius map x -> x^64 (256/256 verified)",
+    "opt_k": 14,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g7",
+      "g10",
+      "g13",
+      "g12",
+      "g8",
+      "g2",
+      "g11"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_frob6_d2_opt14.slp",
+    "cnf_gz": "proofs/kuznyechik_frob6_d2_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_frob6_d2_unsat_k13.lrat.gz",
+    "lrat_parts": [
+      "proofs/kuznyechik_frob6_d2_unsat_k13.lrat.gz"
+    ],
+    "lrat_steps": 67
+  },
+  {
+    "id": "kuznyechik_frob7_d2",
+    "name": "kuznyechik_frob7",
+    "spec": "GOST R 34.12-2015 Kuznyechik GF(2^8)/(0x1C3) Itoh-Tsujii Frobenius map x -> x^128 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g2",
+      "g7",
+      "g6",
+      "g5",
+      "g9",
+      "g8",
+      "g1"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_frob7_d2_opt10.slp",
+    "cnf_gz": "proofs/kuznyechik_frob7_d2_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_frob7_d2_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/kuznyechik_frob7_d2_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 34
+  },
+  {
+    "id": "kuznyechik_frob7_d3",
+    "name": "kuznyechik_frob7",
+    "spec": "GOST R 34.12-2015 Kuznyechik GF(2^8)/(0x1C3) Itoh-Tsujii Frobenius map x -> x^128 (256/256 verified)",
+    "opt_k": 9,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g1",
+      "g6",
+      "g5",
+      "g4",
+      "g8",
+      "g7",
+      "g2"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_frob7_d3_opt9.slp",
+    "cnf_gz": "proofs/kuznyechik_frob7_d3_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_frob7_d3_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/kuznyechik_frob7_d3_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 1785
+  },
+  {
+    "id": "kuznyechik_frob7_unbounded",
+    "name": "kuznyechik_frob7",
+    "spec": "GOST R 34.12-2015 Kuznyechik GF(2^8)/(0x1C3) Itoh-Tsujii Frobenius map x -> x^128 (256/256 verified)",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g7",
+      "g6",
+      "g5",
+      "g3",
+      "g2",
+      "g1",
+      "g0"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_frob7_unbounded_opt9.slp",
+    "cnf_gz": "proofs/kuznyechik_frob7_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_frob7_unbounded_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/kuznyechik_frob7_unbounded_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 9690
+  },
+  {
+    "id": "kuznyechik_tower_t_inv_unbounded",
+    "name": "kuznyechik_tower_t_inv",
+    "spec": "GOST R 34.12-2015 Kuznyechik inverse tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g2",
+      "g4",
+      "g9",
+      "g6",
+      "g7",
+      "g3",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_tower_t_inv_unbounded_opt11.slp",
+    "cnf_gz": "proofs/kuznyechik_tower_t_inv_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_tower_t_inv_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/kuznyechik_tower_t_inv_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 363375
+  },
+  {
+    "id": "kuznyechik_tower_t_inv_d3",
+    "name": "kuznyechik_tower_t_inv",
+    "spec": "GOST R 34.12-2015 Kuznyechik inverse tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g4",
+      "g2",
+      "g11",
+      "g8",
+      "g7",
+      "g3",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_tower_t_inv_d3_opt12.slp",
+    "cnf_gz": "proofs/kuznyechik_tower_t_inv_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_tower_t_inv_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/kuznyechik_tower_t_inv_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 83772
+  },
+  {
+    "id": "kuznyechik_tower_t_unbounded",
+    "name": "kuznyechik_tower_t",
+    "spec": "GOST R 34.12-2015 Kuznyechik GF((2^4)^2) tower-field isomorphism T (p4=0x13, lam=0xa, root=0xb3, 65,536/65,536 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 5,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g1",
+      "g3",
+      "g4",
+      "g7",
+      "g6",
+      "g9",
+      "g2"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_tower_t_unbounded_opt11.slp",
+    "cnf_gz": "proofs/kuznyechik_tower_t_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_tower_t_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/kuznyechik_tower_t_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 166944
+  },
+  {
+    "id": "kuznyechik_tower_t_d3",
+    "name": "kuznyechik_tower_t",
+    "spec": "GOST R 34.12-2015 Kuznyechik GF((2^4)^2) tower-field isomorphism T (p4=0x13, lam=0xa, root=0xb3, 65,536/65,536 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g5",
+      "g2",
+      "g1",
+      "g9",
+      "g10",
+      "g7",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_tower_t_d3_opt12.slp",
+    "cnf_gz": "proofs/kuznyechik_tower_t_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_tower_t_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/kuznyechik_tower_t_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 53711
+  },
+  {
+    "id": "snow3g_frob1_d2",
+    "name": "snow3g_frob1",
+    "spec": "3GPP TS 35.216 SNOW 3G GF(2^8)/(0x1A9) Itoh-Tsujii Frobenius map x -> x^2 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g5",
+      "g9",
+      "g2",
+      "g6",
+      "x4",
+      "g7",
+      "g3"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_frob1_d2_opt10.slp",
+    "cnf_gz": "proofs/snow3g_frob1_d2_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/snow3g_frob1_d2_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_frob1_d2_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 18
+  },
+  {
+    "id": "snow3g_frob1_d3",
+    "name": "snow3g_frob1",
+    "spec": "3GPP TS 35.216 SNOW 3G GF(2^8)/(0x1A9) Itoh-Tsujii Frobenius map x -> x^2 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g5",
+      "g9",
+      "g0",
+      "g7",
+      "x4",
+      "g8",
+      "g3"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_frob1_d3_opt10.slp",
+    "cnf_gz": "proofs/snow3g_frob1_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/snow3g_frob1_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_frob1_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 15455
+  },
+  {
+    "id": "snow3g_frob1_unbounded",
+    "name": "snow3g_frob1",
+    "spec": "3GPP TS 35.216 SNOW 3G GF(2^8)/(0x1A9) Itoh-Tsujii Frobenius map x -> x^2 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g7",
+      "g6",
+      "g4",
+      "g3",
+      "x4",
+      "g2",
+      "g0"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_frob1_unbounded_opt10.slp",
+    "cnf_gz": "proofs/snow3g_frob1_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/snow3g_frob1_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_frob1_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 225424
+  },
+  {
+    "id": "snow3g_frob2_d3",
+    "name": "snow3g_frob2",
+    "spec": "3GPP TS 35.216 SNOW 3G GF(2^8)/(0x1A9) Itoh-Tsujii Frobenius map x -> x^4 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "x6",
+      "g5",
+      "g8",
+      "g7",
+      "g6",
+      "g3",
+      "g1"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_frob2_d3_opt10.slp",
+    "cnf_gz": "proofs/snow3g_frob2_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/snow3g_frob2_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_frob2_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 7975
+  },
+  {
+    "id": "snow3g_frob2_unbounded",
+    "name": "snow3g_frob2",
+    "spec": "3GPP TS 35.216 SNOW 3G GF(2^8)/(0x1A9) Itoh-Tsujii Frobenius map x -> x^4 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "x6",
+      "g4",
+      "g9",
+      "g6",
+      "g3",
+      "g1",
+      "g0"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_frob2_unbounded_opt10.slp",
+    "cnf_gz": "proofs/snow3g_frob2_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/snow3g_frob2_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_frob2_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 124923
+  },
+  {
+    "id": "snow3g_frob4_unbounded",
+    "name": "snow3g_frob4",
+    "spec": "3GPP TS 35.216 SNOW 3G GF(2^8)/(0x1A9) Itoh-Tsujii Frobenius map x -> x^16 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 6,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g0",
+      "g2",
+      "g9",
+      "g7",
+      "g4",
+      "g8",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/snow3g_frob4_unbounded_opt11.slp",
+    "cnf_gz": "proofs/snow3g_frob4_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/snow3g_frob4_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_frob4_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 82509
+  },
+  {
+    "id": "snow3g_frob4_d3",
+    "name": "snow3g_frob4",
+    "spec": "3GPP TS 35.216 SNOW 3G GF(2^8)/(0x1A9) Itoh-Tsujii Frobenius map x -> x^16 (256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g3",
+      "g11",
+      "g9",
+      "g5",
+      "g6",
+      "g7",
+      "g12"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/snow3g_frob4_d3_opt13.slp",
+    "cnf_gz": "proofs/snow3g_frob4_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/snow3g_frob4_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_frob4_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 174935
+  },
+  {
+    "id": "snow3g_frob5_d3",
+    "name": "snow3g_frob5",
+    "spec": "3GPP TS 35.216 SNOW 3G GF(2^8)/(0x1A9) Itoh-Tsujii Frobenius map x -> x^32 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g6",
+      "g5",
+      "g0",
+      "g8",
+      "g7",
+      "g11",
+      "g10"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/snow3g_frob5_d3_opt12.slp",
+    "cnf_gz": "proofs/snow3g_frob5_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/snow3g_frob5_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_frob5_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 150064
+  },
+  {
+    "id": "snow3g_frob6_d2",
+    "name": "snow3g_frob6",
+    "spec": "3GPP TS 35.216 SNOW 3G GF(2^8)/(0x1A9) Itoh-Tsujii Frobenius map x -> x^64 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g5",
+      "g8",
+      "g1",
+      "g3",
+      "g9",
+      "x1",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_frob6_d2_opt10.slp",
+    "cnf_gz": "proofs/snow3g_frob6_d2_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/snow3g_frob6_d2_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_frob6_d2_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 35
+  },
+  {
+    "id": "snow3g_frob6_d3",
+    "name": "snow3g_frob6",
+    "spec": "3GPP TS 35.216 SNOW 3G GF(2^8)/(0x1A9) Itoh-Tsujii Frobenius map x -> x^64 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g4",
+      "g7",
+      "g2",
+      "g1",
+      "g8",
+      "x1",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_frob6_d3_opt10.slp",
+    "cnf_gz": "proofs/snow3g_frob6_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/snow3g_frob6_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_frob6_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 25987
+  },
+  {
+    "id": "snow3g_frob6_unbounded",
+    "name": "snow3g_frob6",
+    "spec": "3GPP TS 35.216 SNOW 3G GF(2^8)/(0x1A9) Itoh-Tsujii Frobenius map x -> x^64 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g9",
+      "g3",
+      "g1",
+      "g6",
+      "g8",
+      "x1",
+      "g2"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_frob6_unbounded_opt10.slp",
+    "cnf_gz": "proofs/snow3g_frob6_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/snow3g_frob6_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_frob6_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 267747
+  },
+  {
+    "id": "snow3g_frob7_d2",
+    "name": "snow3g_frob7",
+    "spec": "3GPP TS 35.216 SNOW 3G GF(2^8)/(0x1A9) Itoh-Tsujii Frobenius map x -> x^128 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g7",
+      "g6",
+      "g9",
+      "x5",
+      "g2",
+      "g4",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_frob7_d2_opt10.slp",
+    "cnf_gz": "proofs/snow3g_frob7_d2_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/snow3g_frob7_d2_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_frob7_d2_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 24
+  },
+  {
+    "id": "snow3g_frob7_d3",
+    "name": "snow3g_frob7",
+    "spec": "3GPP TS 35.216 SNOW 3G GF(2^8)/(0x1A9) Itoh-Tsujii Frobenius map x -> x^128 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g7",
+      "g8",
+      "g9",
+      "x5",
+      "g0",
+      "g1",
+      "g2"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_frob7_d3_opt10.slp",
+    "cnf_gz": "proofs/snow3g_frob7_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/snow3g_frob7_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_frob7_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 27875
+  },
+  {
+    "id": "snow3g_frob7_unbounded",
+    "name": "snow3g_frob7",
+    "spec": "3GPP TS 35.216 SNOW 3G GF(2^8)/(0x1A9) Itoh-Tsujii Frobenius map x -> x^128 (256/256 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g4",
+      "g9",
+      "g5",
+      "x5",
+      "g7",
+      "g1",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_frob7_unbounded_opt10.slp",
+    "cnf_gz": "proofs/snow3g_frob7_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/snow3g_frob7_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_frob7_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 179290
+  },
+  {
+    "id": "snow3g_inv02_d2",
+    "name": "snow3g_inv02",
+    "spec": "3GPP TS 35.216 SNOW 3G LFSR DIV_alpha (x0xD4 mod 0x1A9)",
+    "opt_k": 3,
+    "max_depth": 2,
+    "realized_depth": 1,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x1",
+      "x2",
+      "g0",
+      "x4",
+      "g1",
+      "x6",
+      "g2",
+      "x0"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_inv02_d2_opt3.slp",
+    "cnf_gz": "proofs/snow3g_inv02_d2_unsat_k2.cnf.gz",
+    "lrat_gz": "proofs/snow3g_inv02_d2_unsat_k2.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_inv02_d2_unsat_k2.lrat.gz"
+    ],
+    "lrat_steps": 34
+  },
+  {
+    "id": "snow3g_inv02_d3",
+    "name": "snow3g_inv02",
+    "spec": "3GPP TS 35.216 SNOW 3G LFSR DIV_alpha (x0xD4 mod 0x1A9)",
+    "opt_k": 3,
+    "max_depth": 3,
+    "realized_depth": 1,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x1",
+      "x2",
+      "g0",
+      "x4",
+      "g1",
+      "x6",
+      "g2",
+      "x0"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_inv02_d3_opt3.slp",
+    "cnf_gz": "proofs/snow3g_inv02_d3_unsat_k2.cnf.gz",
+    "lrat_gz": "proofs/snow3g_inv02_d3_unsat_k2.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_inv02_d3_unsat_k2.lrat.gz"
+    ],
+    "lrat_steps": 34
+  },
+  {
+    "id": "snow3g_inv02_unbounded",
+    "name": "snow3g_inv02",
+    "spec": "3GPP TS 35.216 SNOW 3G LFSR DIV_alpha (x0xD4 mod 0x1A9)",
+    "opt_k": 3,
+    "max_depth": null,
+    "realized_depth": 1,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x1",
+      "x2",
+      "g2",
+      "x4",
+      "g1",
+      "x6",
+      "g0",
+      "x0"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_inv02_unbounded_opt3.slp",
+    "cnf_gz": "proofs/snow3g_inv02_unbounded_unsat_k2.cnf.gz",
+    "lrat_gz": "proofs/snow3g_inv02_unbounded_unsat_k2.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_inv02_unbounded_unsat_k2.lrat.gz"
+    ],
+    "lrat_steps": 34
+  },
+  {
+    "id": "snow3g_tower_t_inv_unbounded",
+    "name": "snow3g_tower_t_inv",
+    "spec": "3GPP TS 35.216 SNOW 3G inverse tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 5,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g9",
+      "g0",
+      "g3",
+      "g6",
+      "g7",
+      "g8",
+      "g2"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_tower_t_inv_unbounded_opt10.slp",
+    "cnf_gz": "proofs/snow3g_tower_t_inv_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/snow3g_tower_t_inv_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_tower_t_inv_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 64365
+  },
+  {
+    "id": "snow3g_tower_t_inv_d3",
+    "name": "snow3g_tower_t_inv",
+    "spec": "3GPP TS 35.216 SNOW 3G inverse tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g10",
+      "g1",
+      "g4",
+      "g8",
+      "g0",
+      "g11",
+      "g9"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_tower_t_inv_d3_opt12.slp",
+    "cnf_gz": "proofs/snow3g_tower_t_inv_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/snow3g_tower_t_inv_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_tower_t_inv_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 21967
+  },
+  {
+    "id": "snow3g_tower_t_unbounded",
+    "name": "snow3g_tower_t",
+    "spec": "3GPP TS 35.216 SNOW 3G GF((2^4)^2) tower-field isomorphism T (p4=0x13, lam=0xc, root=0xef, 65,536/65,536 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 5,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g3",
+      "g1",
+      "g0",
+      "g9",
+      "g6",
+      "g2",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_tower_t_unbounded_opt10.slp",
+    "cnf_gz": "proofs/snow3g_tower_t_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/snow3g_tower_t_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_tower_t_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 29050
+  },
+  {
+    "id": "snow3g_tower_t_d3",
+    "name": "snow3g_tower_t",
+    "spec": "3GPP TS 35.216 SNOW 3G GF((2^4)^2) tower-field isomorphism T (p4=0x13, lam=0xc, root=0xef, 65,536/65,536 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g9",
+      "g4",
+      "g1",
+      "g8",
+      "g10",
+      "g5",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_tower_t_d3_opt12.slp",
+    "cnf_gz": "proofs/snow3g_tower_t_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/snow3g_tower_t_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_tower_t_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 96595
+  },
+  {
+    "id": "snow3g_x02_d2",
+    "name": "snow3g_x02",
+    "spec": "3GPP TS 35.216 SNOW 3G LFSR MUL_alpha (x0x02 mod 0x1A9)",
+    "opt_k": 3,
+    "max_depth": 2,
+    "realized_depth": 1,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x7",
+      "x0",
+      "x1",
+      "g0",
+      "x3",
+      "g1",
+      "x5",
+      "g2"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/snow3g_x02_d2_opt3.slp",
+    "cnf_gz": "proofs/snow3g_x02_d2_unsat_k2.cnf.gz",
+    "lrat_gz": "proofs/snow3g_x02_d2_unsat_k2.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_x02_d2_unsat_k2.lrat.gz"
+    ],
+    "lrat_steps": 34
+  },
+  {
+    "id": "snow3g_x02_d3",
+    "name": "snow3g_x02",
+    "spec": "3GPP TS 35.216 SNOW 3G LFSR MUL_alpha (x0x02 mod 0x1A9)",
+    "opt_k": 3,
+    "max_depth": 3,
+    "realized_depth": 1,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x7",
+      "x0",
+      "x1",
+      "g0",
+      "x3",
+      "g1",
+      "x5",
+      "g2"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/snow3g_x02_d3_opt3.slp",
+    "cnf_gz": "proofs/snow3g_x02_d3_unsat_k2.cnf.gz",
+    "lrat_gz": "proofs/snow3g_x02_d3_unsat_k2.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_x02_d3_unsat_k2.lrat.gz"
+    ],
+    "lrat_steps": 34
+  },
+  {
+    "id": "snow3g_x02_unbounded",
+    "name": "snow3g_x02",
+    "spec": "3GPP TS 35.216 SNOW 3G LFSR MUL_alpha (x0x02 mod 0x1A9)",
+    "opt_k": 3,
+    "max_depth": null,
+    "realized_depth": 1,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x7",
+      "x0",
+      "x1",
+      "g2",
+      "x3",
+      "g1",
+      "x5",
+      "g0"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/snow3g_x02_unbounded_opt3.slp",
+    "cnf_gz": "proofs/snow3g_x02_unbounded_unsat_k2.cnf.gz",
+    "lrat_gz": "proofs/snow3g_x02_unbounded_unsat_k2.lrat.gz",
+    "lrat_parts": [
+      "proofs/snow3g_x02_unbounded_unsat_k2.lrat.gz"
+    ],
+    "lrat_steps": 34
+  }
+]

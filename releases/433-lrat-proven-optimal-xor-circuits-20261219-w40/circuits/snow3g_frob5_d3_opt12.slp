@@ -1,0 +1,15 @@
+# 3GPP TS 35.216 SNOW 3G GF(2^8)/(0x1A9) Itoh-Tsujii Frobenius map x -> x^32 (256/256 verified) -- exact optimal 12-XOR circuit (depth <= 3, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g9, g6, g5, g0, g8, g7, g11, g10
+g0 = x1 XOR x2
+g1 = x2 XOR x3
+g2 = x3 XOR x4
+g3 = x5 XOR x7
+g4 = x7 XOR g0
+g5 = x5 XOR g1
+g6 = x6 XOR g2
+g7 = x1 XOR g3
+g8 = x6 XOR g3
+g9 = x0 XOR g4
+g10 = g2 XOR g4
+g11 = x2 XOR g7
