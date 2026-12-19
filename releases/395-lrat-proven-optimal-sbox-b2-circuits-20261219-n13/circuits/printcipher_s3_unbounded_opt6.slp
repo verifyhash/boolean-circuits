@@ -1,0 +1,6 @@
+g0 = AND(x0, x1)
+g1 = XOR(x2, g0)
+g2 = ORN1(x0, g1)
+g3 = NOR(x1, g1)
+g4 = XNOR(x1, g2)
+g5 = XNOR(x0, g3)

@@ -1,0 +1,6 @@
+g0 = AND(x1, x2)
+g1 = XOR(x0, g0)
+g2 = NAND(x2, g1)
+g3 = XNOR(x1, g2)
+g4 = OR(g1, g3)
+g5 = XOR(x2, g4)

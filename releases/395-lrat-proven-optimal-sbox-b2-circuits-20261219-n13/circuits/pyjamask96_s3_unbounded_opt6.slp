@@ -1,0 +1,6 @@
+g0 = NAND(x0, x2)
+g1 = XNOR(x1, g0)
+g2 = ANDN2(x0, g1)
+g3 = XNOR(x2, g2)
+g4 = ANDN2(x1, g3)
+g5 = XNOR(x0, g4)

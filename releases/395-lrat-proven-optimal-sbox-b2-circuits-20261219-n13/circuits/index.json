@@ -1,0 +1,546 @@
+{
+  "basis": "B2",
+  "circuits": [
+    {
+      "id": "gift_s4_unbounded",
+      "name": "gift_s4",
+      "spec": "CHES 2017 GIFT-64/128 4-bit S-box 1A4C6F392DB7508E",
+      "n_in": 4,
+      "n_out": 4,
+      "lut": [
+        1,
+        10,
+        4,
+        12,
+        6,
+        15,
+        3,
+        9,
+        2,
+        13,
+        11,
+        7,
+        5,
+        0,
+        8,
+        14
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "output_names": [
+        "g3",
+        "g6",
+        "g9",
+        "g7"
+      ],
+      "optimal_k": 10,
+      "max_depth": null,
+      "realized_depth": 8,
+      "scope": "unbounded",
+      "lrat_steps": 426252,
+      "slp_rel": "circuits/gift_s4_unbounded_opt10.slp",
+      "cnf_gz_rel": "proofs/gift_s4_unbounded_unsat_k9.cnf.gz",
+      "lrat_gz_rel": "proofs/gift_s4_unbounded_unsat_k9.lrat.gz"
+    },
+    {
+      "id": "keccak_chi5_d2",
+      "name": "keccak_chi5",
+      "spec": "FIPS 202 SHA-3 / Keccak 5-bit chi_5: y_i = x_i ^ ((~x_{i+1}) & x_{i+2})",
+      "n_in": 5,
+      "n_out": 5,
+      "lut": [
+        0,
+        9,
+        18,
+        11,
+        5,
+        12,
+        22,
+        15,
+        10,
+        3,
+        24,
+        1,
+        13,
+        4,
+        30,
+        7,
+        20,
+        21,
+        6,
+        23,
+        17,
+        16,
+        2,
+        19,
+        26,
+        27,
+        8,
+        25,
+        29,
+        28,
+        14,
+        31
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ],
+      "output_names": [
+        "g6",
+        "g7",
+        "g9",
+        "g8",
+        "g5"
+      ],
+      "optimal_k": 10,
+      "max_depth": 2,
+      "realized_depth": 2,
+      "scope": "depth<=2",
+      "lrat_steps": 25428,
+      "slp_rel": "circuits/keccak_chi5_d2_opt10.slp",
+      "cnf_gz_rel": "proofs/keccak_chi5_d2_unsat_k9.cnf.gz",
+      "lrat_gz_rel": "proofs/keccak_chi5_d2_unsat_k9.lrat.gz"
+    },
+    {
+      "id": "keccak_chi5_unbounded",
+      "name": "keccak_chi5",
+      "spec": "FIPS 202 SHA-3 / Keccak 5-bit chi_5: y_i = x_i ^ ((~x_{i+1}) & x_{i+2})",
+      "n_in": 5,
+      "n_out": 5,
+      "lut": [
+        0,
+        9,
+        18,
+        11,
+        5,
+        12,
+        22,
+        15,
+        10,
+        3,
+        24,
+        1,
+        13,
+        4,
+        30,
+        7,
+        20,
+        21,
+        6,
+        23,
+        17,
+        16,
+        2,
+        19,
+        26,
+        27,
+        8,
+        25,
+        29,
+        28,
+        14,
+        31
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ],
+      "output_names": [
+        "g9",
+        "g5",
+        "g7",
+        "g6",
+        "g4"
+      ],
+      "optimal_k": 10,
+      "max_depth": null,
+      "realized_depth": 4,
+      "scope": "unbounded",
+      "lrat_steps": 209601,
+      "slp_rel": "circuits/keccak_chi5_unbounded_opt10.slp",
+      "cnf_gz_rel": "proofs/keccak_chi5_unbounded_unsat_k9.cnf.gz",
+      "lrat_gz_rel": "proofs/keccak_chi5_unbounded_unsat_k9.lrat.gz"
+    },
+    {
+      "id": "noekeon_s4_unbounded",
+      "name": "noekeon_s4",
+      "spec": "NESSIE NOEKEON 4-bit S-box 7A2C48F0591E3DB6",
+      "n_in": 4,
+      "n_out": 4,
+      "lut": [
+        7,
+        10,
+        2,
+        12,
+        4,
+        8,
+        15,
+        0,
+        5,
+        9,
+        1,
+        14,
+        3,
+        13,
+        11,
+        6
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "output_names": [
+        "g9",
+        "g7",
+        "g5",
+        "g2"
+      ],
+      "optimal_k": 10,
+      "max_depth": null,
+      "realized_depth": 7,
+      "scope": "unbounded",
+      "lrat_steps": 348565,
+      "slp_rel": "circuits/noekeon_s4_unbounded_opt10.slp",
+      "cnf_gz_rel": "proofs/noekeon_s4_unbounded_unsat_k9.cnf.gz",
+      "lrat_gz_rel": "proofs/noekeon_s4_unbounded_unsat_k9.lrat.gz"
+    },
+    {
+      "id": "printcipher_s3_d2",
+      "name": "printcipher_s3",
+      "spec": "CHES 2010 PRINTcipher 3-bit S-box [0,1,3,6,7,4,5,2]",
+      "n_in": 3,
+      "n_out": 3,
+      "lut": [
+        0,
+        1,
+        3,
+        6,
+        7,
+        4,
+        5,
+        2
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2"
+      ],
+      "output_names": [
+        "g5",
+        "g4",
+        "g3"
+      ],
+      "optimal_k": 6,
+      "max_depth": 2,
+      "realized_depth": 2,
+      "scope": "depth<=2",
+      "lrat_steps": 1121,
+      "slp_rel": "circuits/printcipher_s3_d2_opt6.slp",
+      "cnf_gz_rel": "proofs/printcipher_s3_d2_unsat_k5.cnf.gz",
+      "lrat_gz_rel": "proofs/printcipher_s3_d2_unsat_k5.lrat.gz"
+    },
+    {
+      "id": "printcipher_s3_unbounded",
+      "name": "printcipher_s3",
+      "spec": "CHES 2010 PRINTcipher 3-bit S-box [0,1,3,6,7,4,5,2]",
+      "n_in": 3,
+      "n_out": 3,
+      "lut": [
+        0,
+        1,
+        3,
+        6,
+        7,
+        4,
+        5,
+        2
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2"
+      ],
+      "output_names": [
+        "g5",
+        "g4",
+        "g1"
+      ],
+      "optimal_k": 6,
+      "max_depth": null,
+      "realized_depth": 4,
+      "scope": "unbounded",
+      "lrat_steps": 4902,
+      "slp_rel": "circuits/printcipher_s3_unbounded_opt6.slp",
+      "cnf_gz_rel": "proofs/printcipher_s3_unbounded_unsat_k5.cnf.gz",
+      "lrat_gz_rel": "proofs/printcipher_s3_unbounded_unsat_k5.lrat.gz"
+    },
+    {
+      "id": "pyjamask96_s3_d2",
+      "name": "pyjamask96_s3",
+      "spec": "NIST LWC Round 2 Pyjamask-96 S3 [1,3,6,5,2,4,7,0]",
+      "n_in": 3,
+      "n_out": 3,
+      "lut": [
+        1,
+        3,
+        6,
+        5,
+        2,
+        4,
+        7,
+        0
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2"
+      ],
+      "output_names": [
+        "g3",
+        "g5",
+        "g4"
+      ],
+      "optimal_k": 6,
+      "max_depth": 2,
+      "realized_depth": 2,
+      "scope": "depth<=2",
+      "lrat_steps": 1856,
+      "slp_rel": "circuits/pyjamask96_s3_d2_opt6.slp",
+      "cnf_gz_rel": "proofs/pyjamask96_s3_d2_unsat_k5.cnf.gz",
+      "lrat_gz_rel": "proofs/pyjamask96_s3_d2_unsat_k5.lrat.gz"
+    },
+    {
+      "id": "pyjamask96_s3_unbounded",
+      "name": "pyjamask96_s3",
+      "spec": "NIST LWC Round 2 Pyjamask-96 S3 [1,3,6,5,2,4,7,0]",
+      "n_in": 3,
+      "n_out": 3,
+      "lut": [
+        1,
+        3,
+        6,
+        5,
+        2,
+        4,
+        7,
+        0
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2"
+      ],
+      "output_names": [
+        "g3",
+        "g5",
+        "g1"
+      ],
+      "optimal_k": 6,
+      "max_depth": null,
+      "realized_depth": 6,
+      "scope": "unbounded",
+      "lrat_steps": 4462,
+      "slp_rel": "circuits/pyjamask96_s3_unbounded_opt6.slp",
+      "cnf_gz_rel": "proofs/pyjamask96_s3_unbounded_unsat_k5.cnf.gz",
+      "lrat_gz_rel": "proofs/pyjamask96_s3_unbounded_unsat_k5.lrat.gz"
+    },
+    {
+      "id": "sea_s3_unbounded",
+      "name": "sea_s3",
+      "spec": "SEA (Scalable Encryption Algorithm) 3-bit S-box [0,5,6,7,4,3,1,2]",
+      "n_in": 3,
+      "n_out": 3,
+      "lut": [
+        0,
+        5,
+        6,
+        7,
+        4,
+        3,
+        1,
+        2
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2"
+      ],
+      "output_names": [
+        "g1",
+        "g3",
+        "g5"
+      ],
+      "optimal_k": 6,
+      "max_depth": null,
+      "realized_depth": 6,
+      "scope": "unbounded",
+      "lrat_steps": 2479,
+      "slp_rel": "circuits/sea_s3_unbounded_opt6.slp",
+      "cnf_gz_rel": "proofs/sea_s3_unbounded_unsat_k5.cnf.gz",
+      "lrat_gz_rel": "proofs/sea_s3_unbounded_unsat_k5.lrat.gz"
+    },
+    {
+      "id": "sea_s3_d2",
+      "name": "sea_s3",
+      "spec": "SEA (Scalable Encryption Algorithm) 3-bit S-box [0,5,6,7,4,3,1,2]",
+      "n_in": 3,
+      "n_out": 3,
+      "lut": [
+        0,
+        5,
+        6,
+        7,
+        4,
+        3,
+        1,
+        2
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2"
+      ],
+      "output_names": [
+        "g5",
+        "g6",
+        "g4"
+      ],
+      "optimal_k": 7,
+      "max_depth": 2,
+      "realized_depth": 2,
+      "scope": "depth<=2",
+      "lrat_steps": 2989,
+      "slp_rel": "circuits/sea_s3_d2_opt7.slp",
+      "cnf_gz_rel": "proofs/sea_s3_d2_unsat_k6.cnf.gz",
+      "lrat_gz_rel": "proofs/sea_s3_d2_unsat_k6.lrat.gz"
+    },
+    {
+      "id": "skinny4_s4_unbounded",
+      "name": "skinny4_s4",
+      "spec": "CRYPTO 2016 SKINNY-64 / ToSC 2019 CRAFT 4-bit S-box C6901A2B385D4E7F",
+      "n_in": 4,
+      "n_out": 4,
+      "lut": [
+        12,
+        6,
+        9,
+        0,
+        1,
+        10,
+        2,
+        11,
+        3,
+        8,
+        5,
+        13,
+        4,
+        14,
+        7,
+        15
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "output_names": [
+        "g7",
+        "g6",
+        "g2",
+        "g3"
+      ],
+      "optimal_k": 8,
+      "max_depth": null,
+      "realized_depth": 4,
+      "scope": "unbounded",
+      "lrat_steps": 15134,
+      "slp_rel": "circuits/skinny4_s4_unbounded_opt8.slp",
+      "cnf_gz_rel": "proofs/skinny4_s4_unbounded_unsat_k7.cnf.gz",
+      "lrat_gz_rel": "proofs/skinny4_s4_unbounded_unsat_k7.lrat.gz"
+    },
+    {
+      "id": "xoodyak_chi3_d2",
+      "name": "xoodyak_chi3",
+      "spec": "NIST LWC Finalist Xoodyak 3-bit nonlinear layer chi_3: y_i = x_i ^ ((~x_{i+1}) & x_{i+2})",
+      "n_in": 3,
+      "n_out": 3,
+      "lut": [
+        0,
+        3,
+        6,
+        1,
+        5,
+        4,
+        2,
+        7
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2"
+      ],
+      "output_names": [
+        "g5",
+        "g4",
+        "g3"
+      ],
+      "optimal_k": 6,
+      "max_depth": 2,
+      "realized_depth": 2,
+      "scope": "depth<=2",
+      "lrat_steps": 1474,
+      "slp_rel": "circuits/xoodyak_chi3_d2_opt6.slp",
+      "cnf_gz_rel": "proofs/xoodyak_chi3_d2_unsat_k5.cnf.gz",
+      "lrat_gz_rel": "proofs/xoodyak_chi3_d2_unsat_k5.lrat.gz"
+    },
+    {
+      "id": "xoodyak_chi3_unbounded",
+      "name": "xoodyak_chi3",
+      "spec": "NIST LWC Finalist Xoodyak 3-bit nonlinear layer chi_3: y_i = x_i ^ ((~x_{i+1}) & x_{i+2})",
+      "n_in": 3,
+      "n_out": 3,
+      "lut": [
+        0,
+        3,
+        6,
+        1,
+        5,
+        4,
+        2,
+        7
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2"
+      ],
+      "output_names": [
+        "g3",
+        "g1",
+        "g5"
+      ],
+      "optimal_k": 6,
+      "max_depth": null,
+      "realized_depth": 6,
+      "scope": "unbounded",
+      "lrat_steps": 3903,
+      "slp_rel": "circuits/xoodyak_chi3_unbounded_opt6.slp",
+      "cnf_gz_rel": "proofs/xoodyak_chi3_unbounded_unsat_k5.cnf.gz",
+      "lrat_gz_rel": "proofs/xoodyak_chi3_unbounded_unsat_k5.lrat.gz"
+    }
+  ]
+}
