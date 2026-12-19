@@ -1,0 +1,240 @@
+{
+  "basis": "B2",
+  "circuits": [
+    {
+      "id": "default_core_inv_d3",
+      "name": "default_core_inv",
+      "spec": "ASIACRYPT 2021 DEFAULT-CORE inverse 4-bit S-box (Baksi et al.)",
+      "n_in": 4,
+      "n_out": 4,
+      "lut": [
+        11,
+        0,
+        7,
+        13,
+        12,
+        15,
+        2,
+        4,
+        6,
+        1,
+        8,
+        14,
+        5,
+        10,
+        9,
+        3
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "output_names": [
+        "g8",
+        "g9",
+        "g10",
+        "g11"
+      ],
+      "optimal_k": 12,
+      "max_depth": 3,
+      "realized_depth": 3,
+      "scope": "depth<=3",
+      "lrat_steps": 647895,
+      "slp_rel": "circuits/default_core_inv_d3_opt12.slp",
+      "cnf_gz_rel": "proofs/default_core_inv_d3_unsat_k11.cnf.gz",
+      "lrat_gz_rel": "proofs/default_core_inv_d3_unsat_k11.lrat.gz"
+    },
+    {
+      "id": "default_core_d4",
+      "name": "default_core",
+      "spec": "ASIACRYPT 2021 DEFAULT-CORE 4-bit S-box (Baksi et al.)",
+      "n_in": 4,
+      "n_out": 4,
+      "lut": [
+        1,
+        9,
+        6,
+        15,
+        7,
+        12,
+        8,
+        2,
+        10,
+        14,
+        13,
+        0,
+        4,
+        3,
+        11,
+        5
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "output_names": [
+        "g10",
+        "g2",
+        "g6",
+        "g9"
+      ],
+      "optimal_k": 11,
+      "max_depth": 4,
+      "realized_depth": 4,
+      "scope": "depth<=4",
+      "lrat_steps": 1498843,
+      "slp_rel": "circuits/default_core_d4_opt11.slp",
+      "cnf_gz_rel": "proofs/default_core_d4_unsat_k10.cnf.gz",
+      "lrat_parts_rel": [
+        "proofs/default_core_d4_unsat_k10.lrat.xz.part00",
+        "proofs/default_core_d4_unsat_k10.lrat.xz.part01",
+        "proofs/default_core_d4_unsat_k10.lrat.xz.part02"
+      ]
+    },
+    {
+      "id": "default_core_d3",
+      "name": "default_core",
+      "spec": "ASIACRYPT 2021 DEFAULT-CORE 4-bit S-box (Baksi et al.)",
+      "n_in": 4,
+      "n_out": 4,
+      "lut": [
+        1,
+        9,
+        6,
+        15,
+        7,
+        12,
+        8,
+        2,
+        10,
+        14,
+        13,
+        0,
+        4,
+        3,
+        11,
+        5
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "output_names": [
+        "g8",
+        "g9",
+        "g10",
+        "g11"
+      ],
+      "optimal_k": 12,
+      "max_depth": 3,
+      "realized_depth": 3,
+      "scope": "depth<=3",
+      "lrat_steps": 1105804,
+      "slp_rel": "circuits/default_core_d3_opt12.slp",
+      "cnf_gz_rel": "proofs/default_core_d3_unsat_k11.cnf.gz",
+      "lrat_parts_rel": [
+        "proofs/default_core_d3_unsat_k11.lrat.xz.part00",
+        "proofs/default_core_d3_unsat_k11.lrat.xz.part01"
+      ]
+    },
+    {
+      "id": "knot_s4_d4",
+      "name": "knot_s4",
+      "spec": "NIST LWC Round-2 KNOT 4-bit S-box",
+      "n_in": 4,
+      "n_out": 4,
+      "lut": [
+        4,
+        0,
+        10,
+        7,
+        11,
+        14,
+        1,
+        13,
+        9,
+        15,
+        6,
+        8,
+        5,
+        2,
+        12,
+        3
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "output_names": [
+        "g10",
+        "g9",
+        "g4",
+        "g6"
+      ],
+      "optimal_k": 11,
+      "max_depth": 4,
+      "realized_depth": 4,
+      "scope": "depth<=4",
+      "lrat_steps": 1382392,
+      "slp_rel": "circuits/knot_s4_d4_opt11.slp",
+      "cnf_gz_rel": "proofs/knot_s4_d4_unsat_k10.cnf.gz",
+      "lrat_parts_rel": [
+        "proofs/knot_s4_d4_unsat_k10.lrat.xz.part00",
+        "proofs/knot_s4_d4_unsat_k10.lrat.xz.part01"
+      ]
+    },
+    {
+      "id": "pyjamask128_s4_inv_unbounded",
+      "name": "pyjamask128_s4_inv",
+      "spec": "NIST LWC Round-2 Pyjamask-128 inverse 4-bit S-box",
+      "n_in": 4,
+      "n_out": 4,
+      "lut": [
+        9,
+        14,
+        0,
+        2,
+        11,
+        13,
+        7,
+        4,
+        12,
+        3,
+        6,
+        5,
+        15,
+        1,
+        8,
+        10
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "output_names": [
+        "g9",
+        "g2",
+        "g5",
+        "g7"
+      ],
+      "optimal_k": 10,
+      "max_depth": null,
+      "realized_depth": 8,
+      "scope": "unbounded",
+      "lrat_steps": 276179,
+      "slp_rel": "circuits/pyjamask128_s4_inv_unbounded_opt10.slp",
+      "cnf_gz_rel": "proofs/pyjamask128_s4_inv_unbounded_unsat_k9.cnf.gz",
+      "lrat_gz_rel": "proofs/pyjamask128_s4_inv_unbounded_unsat_k9.lrat.gz"
+    }
+  ]
+}
