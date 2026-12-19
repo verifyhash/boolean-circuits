@@ -1,0 +1,10 @@
+# ISO/IEC 29192-2 / RFC 6114 CLEFIA S1 inverse output affine g^-1 (256/256 verified) -- exact optimal 7-XOR circuit (unbounded depth, realized at depth 4)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g6, x2, g5, g0, g2, x4, g4, g3
+g0 = x2 XOR x7
+g1 = x5 XOR g0
+g2 = x3 XOR x4
+g3 = x1 XOR g2
+g4 = g1 XOR g2
+g5 = x0 XOR g4
+g6 = x6 XOR g4

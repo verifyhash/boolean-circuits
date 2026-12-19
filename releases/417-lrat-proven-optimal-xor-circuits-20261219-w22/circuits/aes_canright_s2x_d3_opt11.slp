@@ -1,0 +1,14 @@
+# CHES 2005 Canright AES compact S-box fused inverse input S2X = A2X o A_AES^-1 -- exact optimal 11-XOR circuit (depth <= 3, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g9, g5, g8, g6, g10, g2, g7, g3
+g0 = x0 XOR x1
+g1 = x3 XOR x4
+g2 = x4 XOR x6
+g3 = x4 XOR x7
+g4 = x5 XOR x7
+g5 = x0 XOR g1
+g6 = x7 XOR g2
+g7 = g0 XOR g2
+g8 = x2 XOR g4
+g9 = x5 XOR g7
+g10 = g1 XOR g7

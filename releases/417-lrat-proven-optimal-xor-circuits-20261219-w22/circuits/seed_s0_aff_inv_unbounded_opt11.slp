@@ -1,0 +1,14 @@
+# RFC 4269 / ISO/IEC 18033-3 SEED S-box inverse affine (seed_s0_aff^-1, 256/256 verified) -- exact optimal 11-XOR circuit (unbounded depth, realized at depth 6)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g7, g0, g4, g10, g3, g9, g5, g8
+g0 = x1 XOR x7
+g1 = x3 XOR x7
+g2 = x6 XOR g1
+g3 = x2 XOR g2
+g4 = x0 XOR g3
+g5 = x4 XOR g0
+g6 = x3 XOR g5
+g7 = g4 XOR g6
+g8 = x5 XOR g6
+g9 = x2 XOR g7
+g10 = x1 XOR g8

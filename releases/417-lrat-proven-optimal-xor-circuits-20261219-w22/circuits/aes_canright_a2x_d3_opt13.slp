@@ -1,0 +1,16 @@
+# CHES 2005 Canright AES compact S-box isomorphism A2X (poly basis -> normal tower basis X) -- exact optimal 13-XOR circuit (depth <= 3, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g12, g4, x0, g11, g9, g5, g8, g10
+g0 = x0 XOR x1
+g1 = x5 XOR x6
+g2 = x2 XOR x7
+g3 = x3 XOR x7
+g4 = x0 XOR g1
+g5 = g0 XOR g1
+g6 = x6 XOR g2
+g7 = g0 XOR g3
+g8 = x4 XOR g4
+g9 = x7 XOR g4
+g10 = g2 XOR g5
+g11 = x4 XOR g7
+g12 = g6 XOR g7

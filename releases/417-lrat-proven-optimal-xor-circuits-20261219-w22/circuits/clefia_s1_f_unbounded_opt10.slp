@@ -1,0 +1,13 @@
+# ISO/IEC 29192-2 / RFC 6114 CLEFIA S1 input affine f (linear part, c=0x1E, 256/256 verified) -- exact optimal 10-XOR circuit (unbounded depth, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g8, g7, g9, g6, g3, x0, g2, g0
+g0 = x3 XOR x4
+g1 = x4 XOR x6
+g2 = x0 XOR g1
+g3 = x1 XOR x2
+g4 = x2 XOR x6
+g5 = x5 XOR g4
+g6 = x0 XOR g5
+g7 = x5 XOR x6
+g8 = x0 XOR x7
+g9 = g0 XOR g4

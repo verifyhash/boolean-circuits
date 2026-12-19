@@ -1,0 +1,14 @@
+# CHES 2005 Canright AES compact S-box fused output X2S = A_AES o X2A (verified X2S*A2X==A_AES) -- exact optimal 11-XOR circuit (unbounded depth, realized at depth 4)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g10, g9, g7, g5, g3, g2, g1, g0
+g0 = x3 XOR x5
+g1 = x3 XOR x7
+g2 = x0 XOR x6
+g3 = x7 XOR g0
+g4 = x6 XOR g3
+g5 = x4 XOR g4
+g6 = x2 XOR g0
+g7 = g2 XOR g6
+g8 = x1 XOR x4
+g9 = x5 XOR g8
+g10 = x6 XOR g8

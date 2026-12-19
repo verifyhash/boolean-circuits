@@ -1,0 +1,21 @@
+{
+  "title": "LRAT-Proven Exact Optimal 2-Input XOR Circuits for 22 Cryptographic 8x8 Binary Linear Layers",
+  "upload_type": "software",
+  "description": "22 provably optimal 2-input XOR (s-XOR) straight-line programs for cryptographic 8x8 binary linear layers, each verified exhaustively over all 256 inputs against its exact matrix and paired with a machine-checkable LRAT UNSAT proof certifying no (k-1)-gate circuit exists: aes_canright_a2x_d3 (13 XOR, 364,512 LRAT steps), aes_canright_s2x_d3 (11 XOR, 30,044 LRAT steps), aes_canright_s2x_unbounded (11 XOR, 265,683 LRAT steps), aes_canright_x2a_d3 (13 XOR, 79,054 LRAT steps), aes_canright_x2s_d3 (11 XOR, 21,777 LRAT steps), aes_canright_x2s_unbounded (11 XOR, 885,248 LRAT steps), clefia_s1_f_inv_unbounded (10 XOR, 30,609 LRAT steps), clefia_s1_f_inv_d3 (11 XOR, 36,005 LRAT steps), clefia_s1_f_d2 (10 XOR, 33 LRAT steps), clefia_s1_f_d3 (10 XOR, 8,460 LRAT steps), clefia_s1_f_unbounded (10 XOR, 567,386 LRAT steps), clefia_s1_g_inv_unbounded (7 XOR, 1,542 LRAT steps), clefia_s1_g_inv_d3 (9 XOR, 3,093 LRAT steps), clefia_s1_g_d2 (7 XOR, 1 LRAT steps), clefia_s1_g_d3 (7 XOR, 796 LRAT steps), clefia_s1_g_unbounded (7 XOR, 2,561 LRAT steps), seed_s0_aff_inv_unbounded (11 XOR, 58,198 LRAT steps), seed_s0_aff_inv_d3 (13 XOR, 169,712 LRAT steps), seed_s0_aff_d3 (11 XOR, 7,414 LRAT steps), seed_s1_aff_inv_unbounded (11 XOR, 58,156 LRAT steps), seed_s1_aff_inv_d3 (13 XOR, 168,247 LRAT steps), seed_s1_aff_d3 (11 XOR, 7,563 LRAT steps).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.67.0",
+  "keywords": [
+    "Boolean circuits",
+    "XOR circuit optimality",
+    "LRAT UNSAT proof",
+    "cryptographic linear layers",
+    "formal verification"
+  ],
+  "access_right": "open"
+}
