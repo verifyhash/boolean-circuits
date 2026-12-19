@@ -1,0 +1,14 @@
+# FIPS 197 AES GF(2^8)/(0x11B) Itoh-Tsujii Frobenius map x -> x^64 (256/256 verified, M_6*M_2=I) -- exact optimal 11-XOR circuit (unbounded depth, realized at depth 5)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g6, g10, g4, g7, g9, g0, g8, g3
+g0 = x2 XOR x6
+g1 = x5 XOR g0
+g2 = x1 XOR x6
+g3 = x7 XOR g1
+g4 = x7 XOR g2
+g5 = x3 XOR g1
+g6 = x0 XOR g2
+g7 = x1 XOR g5
+g8 = x5 XOR g7
+g9 = x6 XOR g3
+g10 = x4 XOR g5

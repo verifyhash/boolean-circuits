@@ -1,0 +1,15 @@
+# RFC 5794 / KS X 1213 ARIA S2-via-AES-NI output bridge M2 = A_ARIA2 o Frob^3 o A_AES^-1 (256/256 verified) -- exact optimal 12-XOR circuit (depth <= 3, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g4, g1, g11, g10, g6, g5, g2, g9
+g0 = x0 XOR x1
+g1 = x1 XOR x4
+g2 = x5 XOR x7
+g3 = x6 XOR g0
+g4 = x7 XOR g0
+g5 = x3 XOR g1
+g6 = x5 XOR g1
+g7 = x2 XOR g2
+g8 = x4 XOR g2
+g9 = g3 XOR g7
+g10 = g6 XOR g7
+g11 = g3 XOR g8

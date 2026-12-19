@@ -1,0 +1,14 @@
+# RFC 3713 / ISO Camellia GF(2^8)/(0x169) Itoh-Tsujii Frobenius map x -> x^64 (256/256 verified, M_6*M_2=I) -- exact optimal 11-XOR circuit (depth <= 3, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g6, g7, g2, x2, g9, g8, g10, g5
+g0 = x1 XOR x7
+g1 = x2 XOR x7
+g2 = x3 XOR x7
+g3 = x0 XOR g0
+g4 = x5 XOR g2
+g5 = x6 XOR g2
+g6 = x3 XOR g3
+g7 = x4 XOR g4
+g8 = g1 XOR g4
+g9 = g0 XOR g5
+g10 = g1 XOR g5
