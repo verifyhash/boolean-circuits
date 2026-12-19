@@ -1,0 +1,17 @@
+# RFC 3713 / ISO Camellia SBOX1-via-AES-NI output bridge M2 = h o iso^-1 o Phi^-1 o A_AES^-1 (root=0x1f, 256/256 verified) -- exact optimal 14-XOR circuit (depth <= 3, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g5, g12, g11, g2, g9, g8, g10, g13
+g0 = x0 XOR x3
+g1 = x1 XOR x4
+g2 = x2 XOR x4
+g3 = x5 XOR x6
+g4 = x7 XOR g0
+g5 = x6 XOR g1
+g6 = x7 XOR g3
+g7 = g1 XOR g3
+g8 = g1 XOR g4
+g9 = x0 XOR g5
+g10 = g0 XOR g5
+g11 = x2 XOR g6
+g12 = g2 XOR g7
+g13 = g4 XOR g7

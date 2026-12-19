@@ -1,0 +1,712 @@
+[
+  {
+    "id": "camellia_aesni_m1_inv_d3",
+    "name": "camellia_aesni_m1_inv",
+    "spec": "RFC 3713 / ISO Camellia SBOX1-via-AES-NI inverse input bridge M1^-1 (256/256 verified)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g12",
+      "g6",
+      "g3",
+      "g8",
+      "g7",
+      "g11",
+      "g10",
+      "g13"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/camellia_aesni_m1_inv_d3_opt14.slp",
+    "cnf_gz": "proofs/camellia_aesni_m1_inv_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/camellia_aesni_m1_inv_d3_unsat_k13.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_aesni_m1_inv_d3_unsat_k13.lrat.gz"
+    ],
+    "lrat_steps": 344662
+  },
+  {
+    "id": "camellia_aesni_m1_d3",
+    "name": "camellia_aesni_m1",
+    "spec": "RFC 3713 / ISO Camellia SBOX1-via-AES-NI input bridge M1 = Phi o iso o f (root=0x1f, 0x169->0x11B, 256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g9",
+      "g5",
+      "g12",
+      "g2",
+      "g7",
+      "g8",
+      "g10"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/camellia_aesni_m1_d3_opt13.slp",
+    "cnf_gz": "proofs/camellia_aesni_m1_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/camellia_aesni_m1_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_aesni_m1_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 437476
+  },
+  {
+    "id": "camellia_aesni_m2_inv_unbounded",
+    "name": "camellia_aesni_m2_inv",
+    "spec": "RFC 3713 / ISO Camellia SBOX1-via-AES-NI inverse output bridge M2^-1 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": null,
+    "realized_depth": 7,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g11",
+      "g9",
+      "g1",
+      "g10",
+      "g2",
+      "g8",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/camellia_aesni_m2_inv_unbounded_opt12.slp",
+    "cnf_gz": "proofs/camellia_aesni_m2_inv_unbounded_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/camellia_aesni_m2_inv_unbounded_unsat_k11.lrat.xz.part00",
+    "lrat_parts": [
+      "proofs/camellia_aesni_m2_inv_unbounded_unsat_k11.lrat.xz.part00",
+      "proofs/camellia_aesni_m2_inv_unbounded_unsat_k11.lrat.xz.part01"
+    ],
+    "lrat_steps": 779256
+  },
+  {
+    "id": "camellia_aesni_m2_inv_d3",
+    "name": "camellia_aesni_m2_inv",
+    "spec": "RFC 3713 / ISO Camellia SBOX1-via-AES-NI inverse output bridge M2^-1 (256/256 verified)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g11",
+      "g13",
+      "g5",
+      "g12",
+      "g6",
+      "g9",
+      "g10"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/camellia_aesni_m2_inv_d3_opt14.slp",
+    "cnf_gz": "proofs/camellia_aesni_m2_inv_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/camellia_aesni_m2_inv_d3_unsat_k13.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_aesni_m2_inv_d3_unsat_k13.lrat.gz"
+    ],
+    "lrat_steps": 134003
+  },
+  {
+    "id": "camellia_aesni_m2_unbounded",
+    "name": "camellia_aesni_m2",
+    "spec": "RFC 3713 / ISO Camellia SBOX1-via-AES-NI output bridge M2 = h o iso^-1 o Phi^-1 o A_AES^-1 (root=0x1f, 256/256 verified)",
+    "opt_k": 12,
+    "max_depth": null,
+    "realized_depth": 7,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g5",
+      "g8",
+      "g2",
+      "g7",
+      "g11",
+      "g9",
+      "g10"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/camellia_aesni_m2_unbounded_opt12.slp",
+    "cnf_gz": "proofs/camellia_aesni_m2_unbounded_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/camellia_aesni_m2_unbounded_unsat_k11.lrat.xz.part00",
+    "lrat_parts": [
+      "proofs/camellia_aesni_m2_unbounded_unsat_k11.lrat.xz.part00",
+      "proofs/camellia_aesni_m2_unbounded_unsat_k11.lrat.xz.part01"
+    ],
+    "lrat_steps": 586907
+  },
+  {
+    "id": "camellia_aesni_m2_d3",
+    "name": "camellia_aesni_m2",
+    "spec": "RFC 3713 / ISO Camellia SBOX1-via-AES-NI output bridge M2 = h o iso^-1 o Phi^-1 o A_AES^-1 (root=0x1f, 256/256 verified)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g12",
+      "g11",
+      "g2",
+      "g9",
+      "g8",
+      "g10",
+      "g13"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/camellia_aesni_m2_d3_opt14.slp",
+    "cnf_gz": "proofs/camellia_aesni_m2_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/camellia_aesni_m2_d3_unsat_k13.lrat.gz",
+    "lrat_parts": [
+      "proofs/camellia_aesni_m2_d3_unsat_k13.lrat.gz"
+    ],
+    "lrat_steps": 348600
+  }
+]
