@@ -1,0 +1,13 @@
+# Primitive GF(2^8)/(0x15f = x^8+x^6+x^4+x^3+x^2+x+1) mul-by-0x0a -- exact optimal 10-XOR circuit (unbounded depth, realized at depth 6)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: x5, g2, g6, g5, g8, g9, g1, x4
+g0 = x0 XOR x5
+g1 = x3 XOR x7
+g2 = x6 XOR g0
+g3 = x7 XOR g2
+g4 = x1 XOR g3
+g5 = x2 XOR g3
+g6 = x0 XOR g4
+g7 = g0 XOR g5
+g8 = x3 XOR g6
+g9 = x4 XOR g7

@@ -1,0 +1,17 @@
+# AES finalist Twofish MDS mul-by-0xef over GF(2^8)/(0x169) -- exact optimal 14-XOR circuit (depth <= 3, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g6, g11, g12, g8, g10, g13, g9, g7
+g0 = x0 XOR x1
+g1 = x3 XOR x4
+g2 = x0 XOR x5
+g3 = x1 XOR x5
+g4 = x0 XOR x6
+g5 = x4 XOR x6
+g6 = x2 XOR g0
+g7 = x7 XOR g0
+g8 = g1 XOR g2
+g9 = x7 XOR g4
+g10 = g3 XOR g5
+g11 = x3 XOR g6
+g12 = g1 XOR g6
+g13 = g3 XOR g9
