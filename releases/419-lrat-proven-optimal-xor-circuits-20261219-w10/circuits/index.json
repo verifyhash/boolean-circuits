@@ -1,0 +1,1182 @@
+[
+  {
+    "id": "aes_satoh_delta_inv_unbounded",
+    "name": "aes_satoh_delta_inv",
+    "spec": "ASIACRYPT 2001 Satoh et al. AES inverse tower-field isomorphism delta^-1 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g0",
+      "g9",
+      "g10",
+      "g7",
+      "g4",
+      "g1",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_satoh_delta_inv_unbounded_opt11.slp",
+    "cnf_gz": "proofs/aes_satoh_delta_inv_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_satoh_delta_inv_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_satoh_delta_inv_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 127082
+  },
+  {
+    "id": "aes_satoh_delta_inv_d3",
+    "name": "aes_satoh_delta_inv",
+    "spec": "ASIACRYPT 2001 Satoh et al. AES inverse tower-field isomorphism delta^-1 (256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g12",
+      "g2",
+      "g9",
+      "g8",
+      "g11",
+      "g6",
+      "g3",
+      "g10"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_satoh_delta_inv_d3_opt13.slp",
+    "cnf_gz": "proofs/aes_satoh_delta_inv_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/aes_satoh_delta_inv_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_satoh_delta_inv_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 107533
+  },
+  {
+    "id": "aes_satoh_delta_unbounded",
+    "name": "aes_satoh_delta",
+    "spec": "ASIACRYPT 2001 Satoh et al. AES tower-field isomorphism delta (GF(2^8)/(0x11B) -> GF(((2^2)^2)^2), 256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g1",
+      "g10",
+      "g7",
+      "g5",
+      "g4",
+      "g8",
+      "g9"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_satoh_delta_unbounded_opt11.slp",
+    "cnf_gz": "proofs/aes_satoh_delta_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_satoh_delta_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_satoh_delta_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 81216
+  },
+  {
+    "id": "aes_satoh_delta_d3",
+    "name": "aes_satoh_delta",
+    "spec": "ASIACRYPT 2001 Satoh et al. AES tower-field isomorphism delta (GF(2^8)/(0x11B) -> GF(((2^2)^2)^2), 256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g5",
+      "g10",
+      "g9",
+      "g12",
+      "g8",
+      "g11",
+      "g3"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_satoh_delta_d3_opt13.slp",
+    "cnf_gz": "proofs/aes_satoh_delta_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/aes_satoh_delta_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_satoh_delta_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 155944
+  },
+  {
+    "id": "aes_satoh_m_out_inv_d3",
+    "name": "aes_satoh_m_out_inv",
+    "spec": "ASIACRYPT 2001 Satoh et al. AES fused inverse input delta o A_AES^-1 (256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g6",
+      "g11",
+      "g4",
+      "g7",
+      "g9",
+      "g12",
+      "g8"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_satoh_m_out_inv_d3_opt13.slp",
+    "cnf_gz": "proofs/aes_satoh_m_out_inv_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/aes_satoh_m_out_inv_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_satoh_m_out_inv_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 170479
+  },
+  {
+    "id": "aes_satoh_m_out_d3",
+    "name": "aes_satoh_m_out",
+    "spec": "ASIACRYPT 2001 Satoh et al. AES fused output affine A_AES o delta^-1 (256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g3",
+      "g8",
+      "g12",
+      "g10",
+      "g4",
+      "g9",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_satoh_m_out_d3_opt13.slp",
+    "cnf_gz": "proofs/aes_satoh_m_out_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/aes_satoh_m_out_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_satoh_m_out_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 206906
+  },
+  {
+    "id": "aria_sb2_aff_inv_unbounded",
+    "name": "aria_sb2_aff_inv",
+    "spec": "RFC 5794 / KS X 1213 ARIA S-box SB2 inverse affine matrix (unbounded depth)",
+    "opt_k": 12,
+    "max_depth": null,
+    "realized_depth": 7,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g9",
+      "g5",
+      "g6",
+      "g4",
+      "g0",
+      "g11",
+      "g10"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aria_sb2_aff_inv_unbounded_opt12.slp",
+    "cnf_gz": "proofs/aria_sb2_aff_inv_unbounded_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aria_sb2_aff_inv_unbounded_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/aria_sb2_aff_inv_unbounded_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 355126
+  },
+  {
+    "id": "aria_sb2_aff_unbounded",
+    "name": "aria_sb2_aff",
+    "spec": "RFC 5794 / KS X 1213 ARIA S-box SB2 affine matrix (unbounded depth)",
+    "opt_k": 12,
+    "max_depth": null,
+    "realized_depth": 8,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g7",
+      "g11",
+      "g4",
+      "g8",
+      "g0",
+      "g6",
+      "g10"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aria_sb2_aff_unbounded_opt12.slp",
+    "cnf_gz": "proofs/aria_sb2_aff_unbounded_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aria_sb2_aff_unbounded_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/aria_sb2_aff_unbounded_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 255926
+  },
+  {
+    "id": "sm4ni_m1_inv_d3",
+    "name": "sm4ni_m1_inv",
+    "spec": "SM4-via-AES-NI (sm4ni) inverse input affine isomorphism M1^-1 (256/256 verified)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g5",
+      "g10",
+      "g9",
+      "g6",
+      "g13",
+      "g12",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/sm4ni_m1_inv_d3_opt14.slp",
+    "cnf_gz": "proofs/sm4ni_m1_inv_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/sm4ni_m1_inv_d3_unsat_k13.lrat.xz",
+    "lrat_parts": [
+      "proofs/sm4ni_m1_inv_d3_unsat_k13.lrat.xz"
+    ],
+    "lrat_steps": 499258
+  },
+  {
+    "id": "sm4ni_m1_d3",
+    "name": "sm4ni_m1",
+    "spec": "SM4-via-AES-NI (sm4ni) input affine isomorphism M1 (GB/T 32907 SM4 -> FIPS 197 AES, 256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g12",
+      "g6",
+      "g5",
+      "g8",
+      "g7",
+      "g10",
+      "g3"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/sm4ni_m1_d3_opt13.slp",
+    "cnf_gz": "proofs/sm4ni_m1_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/sm4ni_m1_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/sm4ni_m1_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 304165
+  }
+]

@@ -1,0 +1,15 @@
+# RFC 5794 / KS X 1213 ARIA S-box SB2 affine matrix (unbounded depth) -- exact optimal 12-XOR circuit (unbounded depth, realized at depth 8)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g9, g7, g11, g4, g8, g0, g6, g10
+g0 = x0 XOR x7
+g1 = x6 XOR x7
+g2 = x4 XOR x5
+g3 = g0 XOR g2
+g4 = x3 XOR g3
+g5 = x0 XOR g4
+g6 = x1 XOR g5
+g7 = x2 XOR g5
+g8 = x2 XOR g2
+g9 = g1 XOR g6
+g10 = g3 XOR g9
+g11 = x5 XOR g10

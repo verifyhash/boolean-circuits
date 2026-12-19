@@ -1,0 +1,16 @@
+# SM4-via-AES-NI (sm4ni) input affine isomorphism M1 (GB/T 32907 SM4 -> FIPS 197 AES, 256/256 verified) -- exact optimal 13-XOR circuit (depth <= 3, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g11, g12, g6, g5, g8, g7, g10, g3
+g0 = x0 XOR x2
+g1 = x1 XOR x2
+g2 = x1 XOR x3
+g3 = x2 XOR x4
+g4 = x2 XOR x5
+g5 = x5 XOR x6
+g6 = x3 XOR g0
+g7 = x4 XOR g1
+g8 = x7 XOR g2
+g9 = g0 XOR g3
+g10 = g2 XOR g4
+g11 = g1 XOR g5
+g12 = g8 XOR g9
