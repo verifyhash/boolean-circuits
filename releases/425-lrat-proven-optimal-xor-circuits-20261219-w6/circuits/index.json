@@ -1,0 +1,711 @@
+[
+  {
+    "id": "seed_s0_aesni_m1_unbounded",
+    "name": "seed_s0_aesni_m1",
+    "spec": "RFC 4269 / ISO SEED S0-via-AES-NI input bridge M1 = Phi o Frob^3 (root=0x49, 0x163->0x11B, 256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g8",
+      "g7",
+      "g2",
+      "g10",
+      "g6",
+      "g9",
+      "g1"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/seed_s0_aesni_m1_unbounded_opt11.slp",
+    "cnf_gz": "proofs/seed_s0_aesni_m1_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/seed_s0_aesni_m1_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/seed_s0_aesni_m1_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 392593
+  },
+  {
+    "id": "seed_s0_aesni_m1_d3",
+    "name": "seed_s0_aesni_m1",
+    "spec": "RFC 4269 / ISO SEED S0-via-AES-NI input bridge M1 = Phi o Frob^3 (root=0x49, 0x163->0x11B, 256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g9",
+      "g10",
+      "g3",
+      "g11",
+      "g2",
+      "g7",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/seed_s0_aesni_m1_d3_opt12.slp",
+    "cnf_gz": "proofs/seed_s0_aesni_m1_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/seed_s0_aesni_m1_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/seed_s0_aesni_m1_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 51534
+  },
+  {
+    "id": "seed_s0_aesni_m2_d3",
+    "name": "seed_s0_aesni_m2",
+    "spec": "RFC 4269 / ISO SEED S0-via-AES-NI output bridge M2 = A_S0 o Phi^-1 o A_AES^-1 (root=0x49, 256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g10",
+      "g7",
+      "x3",
+      "g12",
+      "g8",
+      "g9",
+      "g11"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/seed_s0_aesni_m2_d3_opt13.slp",
+    "cnf_gz": "proofs/seed_s0_aesni_m2_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/seed_s0_aesni_m2_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/seed_s0_aesni_m2_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 239622
+  },
+  {
+    "id": "seed_s1_aesni_m1_d3",
+    "name": "seed_s1_aesni_m1",
+    "spec": "RFC 4269 / ISO SEED S1-via-AES-NI input bridge M1 = Phi o Frob^2 (root=0x56, 0x163->0x11B, 256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g6",
+      "g1",
+      "g10",
+      "g3",
+      "g9",
+      "g8",
+      "g12"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/seed_s1_aesni_m1_d3_opt13.slp",
+    "cnf_gz": "proofs/seed_s1_aesni_m1_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/seed_s1_aesni_m1_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/seed_s1_aesni_m1_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 202402
+  },
+  {
+    "id": "seed_s1_aesni_m2_unbounded",
+    "name": "seed_s1_aesni_m2",
+    "spec": "RFC 4269 / ISO SEED S1-via-AES-NI output bridge M2 = A_S1 o Phi^-1 o A_AES^-1 (root=0x56, 256/256 verified)",
+    "opt_k": 12,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g5",
+      "g4",
+      "g6",
+      "g10",
+      "g9",
+      "g8",
+      "g11"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/seed_s1_aesni_m2_unbounded_opt12.slp",
+    "cnf_gz": "proofs/seed_s1_aesni_m2_unbounded_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/seed_s1_aesni_m2_unbounded_unsat_k11.lrat.xz.part00",
+    "lrat_parts": [
+      "proofs/seed_s1_aesni_m2_unbounded_unsat_k11.lrat.xz.part00",
+      "proofs/seed_s1_aesni_m2_unbounded_unsat_k11.lrat.xz.part01"
+    ],
+    "lrat_steps": 779547
+  },
+  {
+    "id": "seed_s1_aesni_m2_d3",
+    "name": "seed_s1_aesni_m2",
+    "spec": "RFC 4269 / ISO SEED S1-via-AES-NI output bridge M2 = A_S1 o Phi^-1 o A_AES^-1 (root=0x56, 256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g7",
+      "g8",
+      "g5",
+      "g9",
+      "g12",
+      "g6",
+      "g10"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/seed_s1_aesni_m2_d3_opt13.slp",
+    "cnf_gz": "proofs/seed_s1_aesni_m2_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/seed_s1_aesni_m2_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/seed_s1_aesni_m2_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 466014
+  }
+]

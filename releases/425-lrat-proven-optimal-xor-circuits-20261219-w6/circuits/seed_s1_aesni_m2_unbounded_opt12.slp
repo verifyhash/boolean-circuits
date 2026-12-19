@@ -1,0 +1,15 @@
+# RFC 4269 / ISO SEED S1-via-AES-NI output bridge M2 = A_S1 o Phi^-1 o A_AES^-1 (root=0x56, 256/256 verified) -- exact optimal 12-XOR circuit (unbounded depth, realized at depth 4)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g7, g5, g4, g6, g10, g9, g8, g11
+g0 = x2 XOR x7
+g1 = x0 XOR x6
+g2 = x3 XOR x4
+g3 = x1 XOR x5
+g4 = x2 XOR g1
+g5 = x1 XOR g1
+g6 = x0 XOR g3
+g7 = g2 XOR g5
+g8 = x4 XOR g6
+g9 = g0 XOR g8
+g10 = x6 XOR g0
+g11 = x0 XOR g7
