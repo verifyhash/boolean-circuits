@@ -1,0 +1,12 @@
+# NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x0c -- exact optimal 9-XOR circuit (unbounded depth, realized at depth 4)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: x5, g2, g5, g8, g6, g0, g1, x4
+g0 = x2 XOR x3
+g1 = x3 XOR x4
+g2 = x5 XOR x6
+g3 = x0 XOR x7
+g4 = x2 XOR x7
+g5 = g2 XOR g3
+g6 = x1 XOR g4
+g7 = x1 XOR g5
+g8 = x5 XOR g7

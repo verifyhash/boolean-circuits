@@ -1,0 +1,1727 @@
+[
+  {
+    "id": "ccsds_x03_d3",
+    "name": "ccsds_x03",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x03",
+    "opt_k": 8,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g6",
+      "g7",
+      "g0",
+      "g1",
+      "g2",
+      "g3",
+      "x6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x03_d3_opt8.slp",
+    "cnf_gz": "proofs/ccsds_x03_d3_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x03_d3_unsat_k7.lrat.gz",
+    "lrat_steps": 7028
+  },
+  {
+    "id": "ccsds_x03_unbounded",
+    "name": "ccsds_x03",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x03",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g5",
+      "g6",
+      "g0",
+      "g1",
+      "g2",
+      "g3",
+      "x6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x03_unbounded_opt8.slp",
+    "cnf_gz": "proofs/ccsds_x03_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x03_unbounded_unsat_k7.lrat.gz",
+    "lrat_steps": 7618
+  },
+  {
+    "id": "ccsds_x04_d3",
+    "name": "ccsds_x04",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x04",
+    "opt_k": 4,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "x6",
+      "g0",
+      "g1",
+      "x2",
+      "x3",
+      "x4",
+      "g3"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x04_d3_opt4.slp",
+    "cnf_gz": "proofs/ccsds_x04_d3_unsat_k3.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x04_d3_unsat_k3.lrat.gz",
+    "lrat_steps": 112
+  },
+  {
+    "id": "ccsds_x04_unbounded",
+    "name": "ccsds_x04",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x04",
+    "opt_k": 4,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "x6",
+      "g0",
+      "g1",
+      "x2",
+      "x3",
+      "x4",
+      "g3"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x04_unbounded_opt4.slp",
+    "cnf_gz": "proofs/ccsds_x04_unbounded_unsat_k3.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x04_unbounded_unsat_k3.lrat.gz",
+    "lrat_steps": 112
+  },
+  {
+    "id": "ccsds_x05_d3",
+    "name": "ccsds_x05",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x05",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g4",
+      "g8",
+      "g7",
+      "g1",
+      "g2",
+      "g5",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x05_d3_opt10.slp",
+    "cnf_gz": "proofs/ccsds_x05_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x05_d3_unsat_k9.lrat.gz",
+    "lrat_steps": 111354
+  },
+  {
+    "id": "ccsds_x05_unbounded",
+    "name": "ccsds_x05",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x05",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g4",
+      "g8",
+      "g7",
+      "g1",
+      "g2",
+      "g5",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x05_unbounded_opt10.slp",
+    "cnf_gz": "proofs/ccsds_x05_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x05_unbounded_unsat_k9.lrat.gz",
+    "lrat_steps": 137747
+  },
+  {
+    "id": "ccsds_x06_d3",
+    "name": "ccsds_x06",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x06",
+    "opt_k": 8,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "g7",
+      "g6",
+      "g5",
+      "g0",
+      "g1",
+      "g2",
+      "x5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x06_d3_opt8.slp",
+    "cnf_gz": "proofs/ccsds_x06_d3_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x06_d3_unsat_k7.lrat.gz",
+    "lrat_steps": 8663
+  },
+  {
+    "id": "ccsds_x06_unbounded",
+    "name": "ccsds_x06",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x06",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "g5",
+      "g7",
+      "g6",
+      "g0",
+      "g1",
+      "g2",
+      "x5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x06_unbounded_opt8.slp",
+    "cnf_gz": "proofs/ccsds_x06_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x06_unbounded_unsat_k7.lrat.gz",
+    "lrat_steps": 6387
+  },
+  {
+    "id": "ccsds_x08_d3",
+    "name": "ccsds_x08",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x08",
+    "opt_k": 5,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "x5",
+      "g2",
+      "g0",
+      "g1",
+      "x2",
+      "x3",
+      "g4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x08_d3_opt5.slp",
+    "cnf_gz": "proofs/ccsds_x08_d3_unsat_k4.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x08_d3_unsat_k4.lrat.gz",
+    "lrat_steps": 98
+  },
+  {
+    "id": "ccsds_x08_unbounded",
+    "name": "ccsds_x08",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x08",
+    "opt_k": 5,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "x5",
+      "g2",
+      "g0",
+      "g1",
+      "x2",
+      "x3",
+      "g4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x08_unbounded_opt5.slp",
+    "cnf_gz": "proofs/ccsds_x08_unbounded_unsat_k4.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x08_unbounded_unsat_k4.lrat.gz",
+    "lrat_steps": 98
+  },
+  {
+    "id": "ccsds_x08_d2",
+    "name": "ccsds_x08",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x08",
+    "opt_k": 6,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "x5",
+      "g3",
+      "g0",
+      "g1",
+      "x2",
+      "x3",
+      "g5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x08_d2_opt6.slp",
+    "cnf_gz": "proofs/ccsds_x08_d2_unsat_k5.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x08_d2_unsat_k5.lrat.gz",
+    "lrat_steps": 8
+  },
+  {
+    "id": "ccsds_x0c_d3",
+    "name": "ccsds_x0c",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x0c",
+    "opt_k": 9,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "g4",
+      "g8",
+      "g7",
+      "g6",
+      "g0",
+      "g1",
+      "x4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x0c_d3_opt9.slp",
+    "cnf_gz": "proofs/ccsds_x0c_d3_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x0c_d3_unsat_k8.lrat.gz",
+    "lrat_steps": 27375
+  },
+  {
+    "id": "ccsds_x0c_unbounded",
+    "name": "ccsds_x0c",
+    "spec": "NASA/ESA CCSDS 131.0-B Deep-Space RS GF(2^8)/(0x187) mul-by-0x0c",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "g2",
+      "g5",
+      "g8",
+      "g6",
+      "g0",
+      "g1",
+      "x4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/ccsds_x0c_unbounded_opt9.slp",
+    "cnf_gz": "proofs/ccsds_x0c_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/ccsds_x0c_unbounded_unsat_k8.lrat.gz",
+    "lrat_steps": 36982
+  },
+  {
+    "id": "snow3g_x06_d3",
+    "name": "snow3g_x06",
+    "spec": "3GPP/ETSI LTE/5G SNOW 3G GF(2^8)/(0x1a9) mul-by-0x06",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "g3",
+      "g0",
+      "g9",
+      "g5",
+      "g6",
+      "g8",
+      "x5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/snow3g_x06_d3_opt10.slp",
+    "cnf_gz": "proofs/snow3g_x06_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/snow3g_x06_d3_unsat_k9.lrat.gz",
+    "lrat_steps": 153243
+  },
+  {
+    "id": "snow3g_x09_d3",
+    "name": "snow3g_x09",
+    "spec": "3GPP/ETSI LTE/5G SNOW 3G GF(2^8)/(0x1a9) mul-by-0x09",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g4",
+      "g6",
+      "g10",
+      "g7",
+      "g1",
+      "g2",
+      "g9"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/snow3g_x09_d3_opt11.slp",
+    "cnf_gz": "proofs/snow3g_x09_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/snow3g_x09_d3_unsat_k10.lrat.gz",
+    "lrat_steps": 170802
+  }
+]
