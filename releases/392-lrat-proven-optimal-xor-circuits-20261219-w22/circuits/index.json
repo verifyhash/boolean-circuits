@@ -1,0 +1,2532 @@
+[
+  {
+    "id": "aes_gf256_x09_d3",
+    "name": "aes_gf256_x09",
+    "spec": "FIPS 197 \u00a75.3.3 InvMixColumns mul-by-0x09 over GF(2^8)/(0x11b)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g5",
+      "g6",
+      "g10",
+      "g8",
+      "g9",
+      "g7",
+      "g2"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf256_x09_d3_opt11.slp",
+    "cnf_gz": "proofs/aes_gf256_x09_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf256_x09_d3_unsat_k10.lrat.gz",
+    "lrat_steps": 70041
+  },
+  {
+    "id": "aes_gf256_x09_unbounded",
+    "name": "aes_gf256_x09",
+    "spec": "FIPS 197 \u00a75.3.3 InvMixColumns mul-by-0x09 over GF(2^8)/(0x11b)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g4",
+      "g5",
+      "g10",
+      "g7",
+      "g8",
+      "g6",
+      "g2"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf256_x09_unbounded_opt11.slp",
+    "cnf_gz": "proofs/aes_gf256_x09_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf256_x09_unbounded_unsat_k10.lrat.gz",
+    "lrat_steps": 376373
+  },
+  {
+    "id": "clefia_x0a_d3",
+    "name": "clefia_x0a",
+    "spec": "ISO/IEC 29192-2 CLEFIA M1 MDS mul-by-0x0a over GF(2^8)/(0x11d)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g1",
+      "g0",
+      "g10",
+      "g5",
+      "g9",
+      "g7",
+      "g3"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/clefia_x0a_d3_opt11.slp",
+    "cnf_gz": "proofs/clefia_x0a_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/clefia_x0a_d3_unsat_k10.lrat.gz",
+    "lrat_steps": 33496
+  },
+  {
+    "id": "grostl_x06_d3",
+    "name": "grostl_x06",
+    "spec": "SHA-3 finalist Grostl MDS mul-by-0x06 over GF(2^8)/(0x11b)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g1",
+      "g9",
+      "g8",
+      "g10",
+      "g5",
+      "g0",
+      "g2"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/grostl_x06_d3_opt11.slp",
+    "cnf_gz": "proofs/grostl_x06_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/grostl_x06_d3_unsat_k10.lrat.gz",
+    "lrat_steps": 38326
+  },
+  {
+    "id": "kuznyechik_x06_unbounded",
+    "name": "kuznyechik_x06",
+    "spec": "GOST R 34.12-2015 / RFC 7801 Kuznyechik GF(2^8)/(0x1c3) mul-by-0x06",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "g8",
+      "g7",
+      "g0",
+      "g1",
+      "g2",
+      "g6",
+      "g5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_x06_unbounded_opt9.slp",
+    "cnf_gz": "proofs/kuznyechik_x06_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_x06_unbounded_unsat_k8.lrat.gz",
+    "lrat_steps": 58153
+  },
+  {
+    "id": "kuznyechik_x07_d2",
+    "name": "kuznyechik_x07",
+    "spec": "GOST R 34.12-2015 / RFC 7801 Kuznyechik GF(2^8)/(0x1c3) mul-by-0x07",
+    "opt_k": 10,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g9",
+      "g8",
+      "g5",
+      "g6",
+      "g7",
+      "g4",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_x07_d2_opt10.slp",
+    "cnf_gz": "proofs/kuznyechik_x07_d2_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_x07_d2_unsat_k9.lrat.gz",
+    "lrat_steps": 57
+  },
+  {
+    "id": "kuznyechik_x07_unbounded",
+    "name": "kuznyechik_x07",
+    "spec": "GOST R 34.12-2015 / RFC 7801 Kuznyechik GF(2^8)/(0x1c3) mul-by-0x07",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g8",
+      "g9",
+      "g4",
+      "g5",
+      "g6",
+      "g1",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_x07_unbounded_opt10.slp",
+    "cnf_gz": "proofs/kuznyechik_x07_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_x07_unbounded_unsat_k9.lrat.gz",
+    "lrat_steps": 221656
+  },
+  {
+    "id": "kuznyechik_x85_d3",
+    "name": "kuznyechik_x85",
+    "spec": "GOST R 34.12-2015 Kuznyechik L-function mul-by-0x85 over GF(2^8)/(0x1c3)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g8",
+      "g4",
+      "g9",
+      "g5",
+      "g3",
+      "g6",
+      "g11"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_x85_d3_opt12.slp",
+    "cnf_gz": "proofs/kuznyechik_x85_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_x85_d3_unsat_k11.lrat.gz",
+    "lrat_steps": 181491
+  },
+  {
+    "id": "kuznyechik_xfc_d3",
+    "name": "kuznyechik_xfc",
+    "spec": "GOST R 34.12-2015 Kuznyechik L-function mul-by-0xfc over GF(2^8)/(0x1c3)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g5",
+      "g10",
+      "g13",
+      "g9",
+      "g11",
+      "g12",
+      "g7"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_xfc_d3_opt14.slp",
+    "cnf_gz": "proofs/kuznyechik_xfc_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_xfc_d3_unsat_k13.lrat.gz",
+    "lrat_steps": 536767
+  },
+  {
+    "id": "twofish_x03_d2",
+    "name": "twofish_x03",
+    "spec": "AES finalist Twofish GF(2^8)/(0x169) mul-by-0x03",
+    "opt_k": 10,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g0",
+      "g2",
+      "g7",
+      "g4",
+      "g8",
+      "g9",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/twofish_x03_d2_opt10.slp",
+    "cnf_gz": "proofs/twofish_x03_d2_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/twofish_x03_d2_unsat_k9.lrat.gz",
+    "lrat_steps": 38
+  },
+  {
+    "id": "twofish_x03_unbounded",
+    "name": "twofish_x03",
+    "spec": "AES finalist Twofish GF(2^8)/(0x169) mul-by-0x03",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g0",
+      "g1",
+      "g6",
+      "g2",
+      "g7",
+      "g8",
+      "g9"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/twofish_x03_unbounded_opt10.slp",
+    "cnf_gz": "proofs/twofish_x03_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/twofish_x03_unbounded_unsat_k9.lrat.gz",
+    "lrat_steps": 337302
+  },
+  {
+    "id": "twofish_x06_d2",
+    "name": "twofish_x06",
+    "spec": "AES finalist Twofish GF(2^8)/(0x169) mul-by-0x06",
+    "opt_k": 11,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g1",
+      "g0",
+      "g8",
+      "g7",
+      "g9",
+      "g6",
+      "g10"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/twofish_x06_d2_opt11.slp",
+    "cnf_gz": "proofs/twofish_x06_d2_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/twofish_x06_d2_unsat_k10.lrat.gz",
+    "lrat_steps": 24
+  },
+  {
+    "id": "twofish_x06_d3",
+    "name": "twofish_x06",
+    "spec": "AES finalist Twofish GF(2^8)/(0x169) mul-by-0x06",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g2",
+      "g0",
+      "g10",
+      "g6",
+      "g7",
+      "g5",
+      "g9"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/twofish_x06_d3_opt11.slp",
+    "cnf_gz": "proofs/twofish_x06_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/twofish_x06_d3_unsat_k10.lrat.gz",
+    "lrat_steps": 49870
+  },
+  {
+    "id": "twofish_x07_d3",
+    "name": "twofish_x07",
+    "spec": "AES finalist Twofish GF(2^8)/(0x169) mul-by-0x07",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g6",
+      "g5",
+      "g12",
+      "g10",
+      "g11",
+      "g1",
+      "g3"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/twofish_x07_d3_opt13.slp",
+    "cnf_gz": "proofs/twofish_x07_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/twofish_x07_d3_unsat_k12.lrat.gz",
+    "lrat_steps": 316694
+  },
+  {
+    "id": "twofish_x08_d2",
+    "name": "twofish_x08",
+    "spec": "AES finalist Twofish GF(2^8)/(0x169) mul-by-0x08",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "x6",
+      "x7",
+      "g5",
+      "g0",
+      "g1",
+      "g7",
+      "g6"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/twofish_x08_d2_opt8.slp",
+    "cnf_gz": "proofs/twofish_x08_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/twofish_x08_d2_unsat_k7.lrat.gz",
+    "lrat_steps": 47
+  },
+  {
+    "id": "twofish_x08_unbounded",
+    "name": "twofish_x08",
+    "spec": "AES finalist Twofish GF(2^8)/(0x169) mul-by-0x08",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "x6",
+      "x7",
+      "g6",
+      "g1",
+      "g0",
+      "g7",
+      "g5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/twofish_x08_unbounded_opt8.slp",
+    "cnf_gz": "proofs/twofish_x08_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/twofish_x08_unbounded_unsat_k7.lrat.gz",
+    "lrat_steps": 24968
+  },
+  {
+    "id": "twofish_x5b_unbounded",
+    "name": "twofish_x5b",
+    "spec": "AES finalist Twofish MDS mul-by-0x5b over GF(2^8)/(0x169)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g5",
+      "g7",
+      "g6",
+      "g8",
+      "g9",
+      "g3",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/twofish_x5b_unbounded_opt10.slp",
+    "cnf_gz": "proofs/twofish_x5b_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/twofish_x5b_unbounded_unsat_k9.lrat.gz",
+    "lrat_steps": 132189
+  },
+  {
+    "id": "whirlpool_x03_d2",
+    "name": "whirlpool_x03",
+    "spec": "ISO/IEC 10118-3 Whirlpool GF(2^8)/(0x11d) mul-by-0x03",
+    "opt_k": 10,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g0",
+      "g7",
+      "g8",
+      "g9",
+      "g4",
+      "g5",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/whirlpool_x03_d2_opt10.slp",
+    "cnf_gz": "proofs/whirlpool_x03_d2_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/whirlpool_x03_d2_unsat_k9.lrat.gz",
+    "lrat_steps": 45
+  },
+  {
+    "id": "whirlpool_x03_unbounded",
+    "name": "whirlpool_x03",
+    "spec": "ISO/IEC 10118-3 Whirlpool GF(2^8)/(0x11d) mul-by-0x03",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g0",
+      "g8",
+      "g9",
+      "g7",
+      "g2",
+      "g3",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/whirlpool_x03_unbounded_opt10.slp",
+    "cnf_gz": "proofs/whirlpool_x03_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/whirlpool_x03_unbounded_unsat_k9.lrat.gz",
+    "lrat_steps": 246040
+  },
+  {
+    "id": "whirlpool_x05_unbounded",
+    "name": "whirlpool_x05",
+    "spec": "ISO/IEC 10118-3 Whirlpool MDS mul-by-0x05 over GF(2^8)/(0x11d)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g3",
+      "g6",
+      "g7",
+      "g8",
+      "g9",
+      "g2",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/whirlpool_x05_unbounded_opt10.slp",
+    "cnf_gz": "proofs/whirlpool_x05_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/whirlpool_x05_unbounded_unsat_k9.lrat.gz",
+    "lrat_steps": 210375
+  },
+  {
+    "id": "whirlpool_x06_d3",
+    "name": "whirlpool_x06",
+    "spec": "ISO/IEC 10118-3 / CLEFIA MDS mul-by-0x06 over GF(2^8)/(0x11d)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g3",
+      "g7",
+      "g6",
+      "g10",
+      "g9",
+      "g0",
+      "g2"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/whirlpool_x06_d3_opt11.slp",
+    "cnf_gz": "proofs/whirlpool_x06_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/whirlpool_x06_d3_unsat_k10.lrat.gz",
+    "lrat_steps": 39351
+  },
+  {
+    "id": "whirlpool_x09_d3",
+    "name": "whirlpool_x09",
+    "spec": "ISO/IEC 10118-3 Whirlpool MDS mul-by-0x09 over GF(2^8)/(0x11d)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g1",
+      "g8",
+      "g7",
+      "g9",
+      "g10",
+      "g6",
+      "g3"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/whirlpool_x09_d3_opt11.slp",
+    "cnf_gz": "proofs/whirlpool_x09_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/whirlpool_x09_d3_unsat_k10.lrat.gz",
+    "lrat_steps": 52315
+  }
+]

@@ -1,0 +1,14 @@
+# ISO/IEC 10118-3 / CLEFIA MDS mul-by-0x06 over GF(2^8)/(0x11d) -- exact optimal 11-XOR circuit (depth <= 3, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g5, g3, g7, g6, g10, g9, g0, g2
+g0 = x4 XOR x5
+g1 = x1 XOR x6
+g2 = x5 XOR x6
+g3 = x0 XOR x7
+g4 = x3 XOR x7
+g5 = x6 XOR x7
+g6 = x2 XOR g1
+g7 = g1 XOR g3
+g8 = x2 XOR g4
+g9 = x4 XOR g4
+g10 = g5 XOR g8

@@ -1,0 +1,14 @@
+# AES finalist Twofish GF(2^8)/(0x169) mul-by-0x06 -- exact optimal 11-XOR circuit (depth <= 2, realized at depth 2)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g5, g1, g0, g8, g7, g9, g6, g10
+g0 = x0 XOR x1
+g1 = x0 XOR x7
+g2 = x1 XOR x2
+g3 = x3 XOR x7
+g4 = x4 XOR x6
+g5 = x6 XOR x7
+g6 = g4 XOR x5
+g7 = g3 XOR x2
+g8 = g2 XOR g5
+g9 = g3 XOR g4
+g10 = g5 XOR x5

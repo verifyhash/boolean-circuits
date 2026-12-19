@@ -1,0 +1,13 @@
+# GOST R 34.12-2015 / RFC 7801 Kuznyechik GF(2^8)/(0x1c3) mul-by-0x07 -- exact optimal 10-XOR circuit (unbounded depth, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g2, g8, g9, g4, g5, g6, g1, x5
+g0 = x2 XOR x3
+g1 = x4 XOR x5
+g2 = x0 XOR x6
+g3 = x1 XOR x7
+g4 = x1 XOR g0
+g5 = x4 XOR g0
+g6 = x3 XOR g1
+g7 = x2 XOR g3
+g8 = g2 XOR g3
+g9 = x0 XOR g7
