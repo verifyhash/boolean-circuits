@@ -1,0 +1,13 @@
+# RFC 4269 / ISO Korean SEED GF(2^8)/(0x163) Itoh-Tsujii Frobenius map x -> x^64 (256/256 verified, M_6*M_2=I) -- exact optimal 10-XOR circuit (unbounded depth, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g8, g6, g7, x3, g0, g1, g9, g4
+g0 = x2 XOR x7
+g1 = x1 XOR x5
+g2 = x0 XOR x3
+g3 = x6 XOR g2
+g4 = x2 XOR g1
+g5 = x3 XOR x4
+g6 = g0 XOR g5
+g7 = x6 XOR x7
+g8 = g3 XOR g4
+g9 = x1 XOR x6

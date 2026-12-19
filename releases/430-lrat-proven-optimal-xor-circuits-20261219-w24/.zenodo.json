@@ -1,0 +1,21 @@
+{
+  "title": "LRAT-Proven Exact Optimal 2-Input XOR Circuits for 24 Cryptographic 8x8 Binary Linear Layers",
+  "upload_type": "software",
+  "description": "24 provably optimal 2-input XOR (s-XOR) straight-line programs for cryptographic 8x8 binary linear layers, each verified exhaustively over all 256 inputs against its exact matrix and paired with a machine-checkable LRAT UNSAT proof certifying no (k-1)-gate circuit exists: clefia_whirlpool_frob1_d2 (10 XOR, 24 LRAT steps), clefia_whirlpool_frob1_d3 (9 XOR, 23,962 LRAT steps), clefia_whirlpool_frob1_unbounded (9 XOR, 126,099 LRAT steps), clefia_whirlpool_frob2_d3 (11 XOR, 55,524 LRAT steps), clefia_whirlpool_frob3_d3 (13 XOR, 294,120 LRAT steps), clefia_whirlpool_frob4_unbounded (11 XOR, 146,651 LRAT steps), clefia_whirlpool_frob4_d3 (13 XOR, 105,746 LRAT steps), clefia_whirlpool_frob5_d3 (12 XOR, 266,390 LRAT steps), clefia_whirlpool_frob6_d3 (12 XOR, 315,920 LRAT steps), clefia_whirlpool_frob7_d3 (9 XOR, 17,122 LRAT steps), clefia_whirlpool_frob7_unbounded (9 XOR, 142,972 LRAT steps), seed_frob1_d2 (10 XOR, 22 LRAT steps), seed_frob1_d3 (9 XOR, 3,832 LRAT steps), seed_frob1_unbounded (9 XOR, 29,882 LRAT steps), seed_frob2_unbounded (10 XOR, 54,774 LRAT steps), seed_frob2_d3 (12 XOR, 157,986 LRAT steps), seed_frob3_d3 (13 XOR, 57,357 LRAT steps), seed_frob4_d3 (14 XOR, 516,671 LRAT steps), seed_frob5_unbounded (12 XOR, 517,599 LRAT steps), seed_frob6_d3 (10 XOR, 5,434 LRAT steps), seed_frob6_unbounded (10 XOR, 368,946 LRAT steps), seed_frob7_d2 (9 XOR, 14 LRAT steps), seed_frob7_d3 (9 XOR, 2,714 LRAT steps), seed_frob7_unbounded (9 XOR, 32,935 LRAT steps).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.74.0",
+  "keywords": [
+    "Boolean circuits",
+    "XOR circuit optimality",
+    "LRAT UNSAT proof",
+    "cryptographic linear layers",
+    "formal verification"
+  ],
+  "access_right": "open"
+}

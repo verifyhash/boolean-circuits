@@ -1,0 +1,14 @@
+# ISO CLEFIA / Whirlpool GF(2^8)/(0x11D) Itoh-Tsujii Frobenius map x -> x^16 (256/256 verified, M_4*M_4=I) -- exact optimal 11-XOR circuit (unbounded depth, realized at depth 6)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g9, g5, g8, g6, g2, x5, g10, g3
+g0 = x5 XOR x6
+g1 = x2 XOR g0
+g2 = x4 XOR g1
+g3 = x7 XOR g1
+g4 = x0 XOR x7
+g5 = x3 XOR x4
+g6 = x1 XOR g2
+g7 = x3 XOR g6
+g8 = x6 XOR g7
+g9 = g2 XOR g4
+g10 = x2 XOR g7
