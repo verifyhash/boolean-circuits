@@ -1,0 +1,23 @@
+{
+  "title": "LRAT-Proven Exact Optimal B2 Boolean Circuits for 24 Cryptographic S-Boxes",
+  "upload_type": "software",
+  "description": "Machine-verified exact optimal B2 Boolean circuits (all 10 non-degenerate 2-input gates, no free output inversions) with full LRAT UNSAT impossibility proofs for 24 standard cryptographic S-boxes. Every witness is exhaustively verified on all 2^n inputs and paired with a gzipped DIMACS CNF + LRAT proof checked by the bundled zero-dependency Python verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.53.0",
+  "keywords": [
+    "boolean circuits",
+    "cryptographic S-box",
+    "circuit complexity",
+    "B2 basis",
+    "LRAT proof",
+    "UNSAT certificate",
+    "exact optimality"
+  ],
+  "access_right": "open"
+}
