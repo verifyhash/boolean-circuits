@@ -1,0 +1,15 @@
+# GB/T 32907 SM4 GF(2^8)/(0x1F5) Itoh-Tsujii Frobenius map x -> x^32 (256/256 verified, M_5*M_3=I) -- exact optimal 12-XOR circuit (unbounded depth, realized at depth 6)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g9, g8, g7, g6, g10, g4, g11, g3
+g0 = x1 XOR x6
+g1 = x2 XOR x3
+g2 = x5 XOR g1
+g3 = x4 XOR x6
+g4 = x1 XOR g2
+g5 = x4 XOR g2
+g6 = x7 XOR g0
+g7 = g0 XOR g1
+g8 = g5 XOR g6
+g9 = x0 XOR g5
+g10 = x2 XOR g8
+g11 = g2 XOR g10

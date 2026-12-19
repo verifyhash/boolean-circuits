@@ -1,0 +1,13 @@
+# GB/T 32907 SM4 GF(2^8)/(0x1F5) Itoh-Tsujii Frobenius map x -> x^2 (256/256 verified, M_1*M_7=I) -- exact optimal 10-XOR circuit (depth <= 2, realized at depth 2)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g0, g4, g5, g9, g8, g7, g6, g3
+g0 = x0 XOR x4
+g1 = x2 XOR x6
+g2 = x4 XOR x5
+g3 = x4 XOR x6
+g4 = x5 XOR x7
+g5 = g2 XOR x1
+g6 = g3 XOR x3
+g7 = g2 XOR x6
+g8 = g1 XOR g2
+g9 = g4 XOR x6
