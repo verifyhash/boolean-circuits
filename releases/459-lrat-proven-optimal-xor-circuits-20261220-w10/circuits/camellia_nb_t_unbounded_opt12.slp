@@ -1,0 +1,15 @@
+# RFC 3713 / ISO Camellia SBOX1 normal-basis GF(((2^2)^2)^2) (0x169) nu=1 omega=0x2 root=0x1E T (65,536/65,536 + 256/256 verified) -- exact optimal 12-XOR circuit (unbounded depth, realized at depth 6)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g1, g11, g7, g2, g10, g8, g9, g6
+g0 = x0 XOR x6
+g1 = x0 XOR x7
+g2 = x1 XOR g1
+g3 = x1 XOR x3
+g4 = x2 XOR g0
+g5 = x4 XOR g4
+g6 = x7 XOR g5
+g7 = x5 XOR g2
+g8 = x3 XOR g4
+g9 = x5 XOR g5
+g10 = g3 XOR g9
+g11 = x2 XOR g10

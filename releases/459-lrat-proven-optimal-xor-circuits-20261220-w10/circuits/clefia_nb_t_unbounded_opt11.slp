@@ -1,0 +1,14 @@
+# ISO/IEC 29192-2 / RFC 6114 CLEFIA S1 normal-basis GF(((2^2)^2)^2) (0x11D) nu=1 omega=0xB root=0x48 T (65,536/65,536 + 256/256 verified) -- exact optimal 11-XOR circuit (unbounded depth, realized at depth 4)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g7, g1, g4, g8, g9, g0, g10, g5
+g0 = x0 XOR x4
+g1 = x0 XOR x7
+g2 = x1 XOR x6
+g3 = x6 XOR g0
+g4 = x5 XOR g3
+g5 = x0 XOR x2
+g6 = x3 XOR g1
+g7 = x2 XOR g6
+g8 = g2 XOR g6
+g9 = x3 XOR g3
+g10 = x4 XOR g8

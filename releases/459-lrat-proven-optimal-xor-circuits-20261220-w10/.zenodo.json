@@ -1,0 +1,21 @@
+{
+  "title": "LRAT-Proven Exact Optimal 2-Input XOR Circuits for 10 Cryptographic 8x8 Binary Linear Layers",
+  "upload_type": "software",
+  "description": "10 provably optimal 2-input XOR (s-XOR) straight-line programs for cryptographic 8x8 binary linear layers, each verified exhaustively over all 256 inputs against its exact matrix and paired with a machine-checkable LRAT UNSAT proof certifying no (k-1)-gate circuit exists: camellia_nb_l_in_unbounded (11 XOR, 203,724 LRAT steps), camellia_nb_l_in_d3 (13 XOR, 371,213 LRAT steps), camellia_nb_t_inv_d3 (13 XOR, 99,400 LRAT steps), camellia_nb_t_unbounded (12 XOR, 541,023 LRAT steps), camellia_nb_t_d3 (14 XOR, 245,742 LRAT steps), clefia_nb_l_in_d3 (15 XOR, 524,523 LRAT steps), clefia_nb_l_out_unbounded (12 XOR, 719,007 LRAT steps), clefia_nb_t_inv_unbounded (11 XOR, 107,754 LRAT steps), clefia_nb_t_unbounded (11 XOR, 375,048 LRAT steps), clefia_nb_t_d3 (12 XOR, 29,002 LRAT steps).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.90.0",
+  "keywords": [
+    "Boolean circuits",
+    "XOR circuit optimality",
+    "LRAT UNSAT proof",
+    "cryptographic linear layers",
+    "formal verification"
+  ],
+  "access_right": "open"
+}
