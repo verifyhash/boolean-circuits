@@ -1,0 +1,1301 @@
+[
+  {
+    "id": "aes_canright_nb_o1_l_out_inv_unbounded",
+    "name": "aes_canright_nb_o1_l_out_inv",
+    "spec": "Canright (CHES 2005) AES normal-basis GF(((2^2)^2)^2) nu=1 omega=0x1 root=0x4D T o A_AES^-1 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 7,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g7",
+      "g3",
+      "g9",
+      "g4",
+      "g0",
+      "x2",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_canright_nb_o1_l_out_inv_unbounded_opt11.slp",
+    "cnf_gz": "proofs/aes_canright_nb_o1_l_out_inv_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_canright_nb_o1_l_out_inv_unbounded_unsat_k10.lrat.xz",
+    "lrat_parts": [
+      "proofs/aes_canright_nb_o1_l_out_inv_unbounded_unsat_k10.lrat.xz"
+    ],
+    "lrat_steps": 403160
+  },
+  {
+    "id": "aes_canright_nb_o1_l_out_inv_d3",
+    "name": "aes_canright_nb_o1_l_out_inv",
+    "spec": "Canright (CHES 2005) AES normal-basis GF(((2^2)^2)^2) nu=1 omega=0x1 root=0x4D T o A_AES^-1 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g9",
+      "g8",
+      "g10",
+      "g4",
+      "g2",
+      "x2",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_canright_nb_o1_l_out_inv_d3_opt12.slp",
+    "cnf_gz": "proofs/aes_canright_nb_o1_l_out_inv_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aes_canright_nb_o1_l_out_inv_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_canright_nb_o1_l_out_inv_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 90196
+  },
+  {
+    "id": "aes_canright_nb_o1_l_out_d3",
+    "name": "aes_canright_nb_o1_l_out",
+    "spec": "Canright (CHES 2005) AES normal-basis GF(((2^2)^2)^2) nu=1 omega=0x1 root=0x4D A_AES o T^-1 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g9",
+      "x6",
+      "g10",
+      "g5",
+      "g0",
+      "g11",
+      "g2"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_canright_nb_o1_l_out_d3_opt12.slp",
+    "cnf_gz": "proofs/aes_canright_nb_o1_l_out_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aes_canright_nb_o1_l_out_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_canright_nb_o1_l_out_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 131212
+  },
+  {
+    "id": "aes_canright_nb_o1_t_inv_unbounded",
+    "name": "aes_canright_nb_o1_t_inv",
+    "spec": "Canright (CHES 2005) AES normal-basis GF(((2^2)^2)^2) nu=1 omega=0x1 root=0x4D T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 12,
+    "max_depth": null,
+    "realized_depth": 8,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g10",
+      "g2",
+      "g11",
+      "g9",
+      "g4",
+      "g8",
+      "g5"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_canright_nb_o1_t_inv_unbounded_opt12.slp",
+    "cnf_gz": "proofs/aes_canright_nb_o1_t_inv_unbounded_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aes_canright_nb_o1_t_inv_unbounded_unsat_k11.lrat.xz.part00",
+    "lrat_parts": [
+      "proofs/aes_canright_nb_o1_t_inv_unbounded_unsat_k11.lrat.xz.part00",
+      "proofs/aes_canright_nb_o1_t_inv_unbounded_unsat_k11.lrat.xz.part01"
+    ],
+    "lrat_steps": 517924
+  },
+  {
+    "id": "aes_canright_nb_o1_t_inv_d3",
+    "name": "aes_canright_nb_o1_t_inv",
+    "spec": "Canright (CHES 2005) AES normal-basis GF(((2^2)^2)^2) nu=1 omega=0x1 root=0x4D T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 15,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g11",
+      "g7",
+      "g4",
+      "g12",
+      "g14",
+      "g13",
+      "g0"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_canright_nb_o1_t_inv_d3_opt15.slp",
+    "cnf_gz": "proofs/aes_canright_nb_o1_t_inv_d3_unsat_k14.cnf.gz",
+    "lrat_gz": "proofs/aes_canright_nb_o1_t_inv_d3_unsat_k14.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_canright_nb_o1_t_inv_d3_unsat_k14.lrat.gz"
+    ],
+    "lrat_steps": 278648
+  },
+  {
+    "id": "aes_canright_nb_o1_t_d3",
+    "name": "aes_canright_nb_o1_t",
+    "spec": "Canright (CHES 2005) AES normal-basis GF(((2^2)^2)^2) nu=1 omega=0x1 root=0x4D T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g12",
+      "g9",
+      "g11",
+      "g6",
+      "g2",
+      "g10",
+      "g0"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_canright_nb_o1_t_d3_opt13.slp",
+    "cnf_gz": "proofs/aes_canright_nb_o1_t_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/aes_canright_nb_o1_t_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_canright_nb_o1_t_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 106066
+  },
+  {
+    "id": "aes_canright_nb_o2_l_out_inv_d3",
+    "name": "aes_canright_nb_o2_l_out_inv",
+    "spec": "Canright (CHES 2005) AES normal-basis GF(((2^2)^2)^2) nu=1 omega=0x2 root=0x56 T o A_AES^-1 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g9",
+      "g8",
+      "g6",
+      "g3",
+      "g10",
+      "g4",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_canright_nb_o2_l_out_inv_d3_opt11.slp",
+    "cnf_gz": "proofs/aes_canright_nb_o2_l_out_inv_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_canright_nb_o2_l_out_inv_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_canright_nb_o2_l_out_inv_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 34294
+  },
+  {
+    "id": "aes_canright_nb_o2_l_out_inv_unbounded",
+    "name": "aes_canright_nb_o2_l_out_inv",
+    "spec": "Canright (CHES 2005) AES normal-basis GF(((2^2)^2)^2) nu=1 omega=0x2 root=0x56 T o A_AES^-1 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 6,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g9",
+      "g8",
+      "g6",
+      "g2",
+      "g5",
+      "g10",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_canright_nb_o2_l_out_inv_unbounded_opt11.slp",
+    "cnf_gz": "proofs/aes_canright_nb_o2_l_out_inv_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_canright_nb_o2_l_out_inv_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_canright_nb_o2_l_out_inv_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 230794
+  },
+  {
+    "id": "aes_canright_nb_o2_l_out_d3",
+    "name": "aes_canright_nb_o2_l_out",
+    "spec": "Canright (CHES 2005) AES normal-basis GF(((2^2)^2)^2) nu=1 omega=0x2 root=0x56 A_AES o T^-1 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g7",
+      "g9",
+      "g10",
+      "g6",
+      "g3",
+      "g2",
+      "g0"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_canright_nb_o2_l_out_d3_opt11.slp",
+    "cnf_gz": "proofs/aes_canright_nb_o2_l_out_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_canright_nb_o2_l_out_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_canright_nb_o2_l_out_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 20601
+  },
+  {
+    "id": "aes_canright_nb_o2_t_inv_d3",
+    "name": "aes_canright_nb_o2_t_inv",
+    "spec": "Canright (CHES 2005) AES normal-basis GF(((2^2)^2)^2) nu=1 omega=0x2 root=0x56 T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x3",
+      "g0",
+      "g8",
+      "g10",
+      "g5",
+      "g12",
+      "g11",
+      "g2"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_canright_nb_o2_t_inv_d3_opt13.slp",
+    "cnf_gz": "proofs/aes_canright_nb_o2_t_inv_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/aes_canright_nb_o2_t_inv_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_canright_nb_o2_t_inv_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 87147
+  },
+  {
+    "id": "aes_canright_nb_o2_t_d3",
+    "name": "aes_canright_nb_o2_t",
+    "spec": "Canright (CHES 2005) AES normal-basis GF(((2^2)^2)^2) nu=1 omega=0x2 root=0x56 T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g8",
+      "g12",
+      "x0",
+      "g6",
+      "g10",
+      "g11",
+      "g9"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_canright_nb_o2_t_d3_opt13.slp",
+    "cnf_gz": "proofs/aes_canright_nb_o2_t_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/aes_canright_nb_o2_t_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_canright_nb_o2_t_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 317066
+  }
+]

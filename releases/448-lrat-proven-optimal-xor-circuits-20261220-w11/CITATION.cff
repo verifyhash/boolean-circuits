@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "LRAT-Proven Exact Optimal 2-Input XOR Circuits for 11 Cryptographic 8x8 Binary Linear Layers"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.87.0"
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/verifyhash/boolean-circuits"
+doi: "10.5281/zenodo.25441365"

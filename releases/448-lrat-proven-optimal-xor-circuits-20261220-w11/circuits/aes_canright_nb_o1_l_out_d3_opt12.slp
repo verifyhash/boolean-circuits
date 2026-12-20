@@ -1,0 +1,15 @@
+# Canright (CHES 2005) AES normal-basis GF(((2^2)^2)^2) nu=1 omega=0x1 root=0x4D A_AES o T^-1 (256/256 verified) -- exact optimal 12-XOR circuit (depth <= 3, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g7, g9, x6, g10, g5, g0, g11, g2
+g0 = x2 XOR x4
+g1 = x2 XOR x6
+g2 = x1 XOR x7
+g3 = x4 XOR x7
+g4 = x5 XOR x7
+g5 = x5 XOR g0
+g6 = x3 XOR g1
+g7 = x5 XOR g1
+g8 = x0 XOR g3
+g9 = x6 XOR g4
+g10 = g2 XOR g6
+g11 = g6 XOR g8
