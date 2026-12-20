@@ -1,0 +1,14 @@
+# 3GPP TS 35.221 ZUC S1 normal-basis GF(((2^2)^2)^2) (0x18B) nu=1 omega=0x7 root=0x04 T (65,536/65,536 + 256/256 verified) -- exact optimal 11-XOR circuit (unbounded depth, realized at depth 6)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g2, g10, g8, g7, g9, g1, g4, g5
+g0 = x0 XOR x3
+g1 = x5 XOR g0
+g2 = x7 XOR g0
+g3 = x6 XOR g1
+g4 = x7 XOR g3
+g5 = x4 XOR g2
+g6 = x2 XOR g4
+g7 = x4 XOR g3
+g8 = x1 XOR g6
+g9 = x2 XOR g7
+g10 = x3 XOR g6

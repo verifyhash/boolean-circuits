@@ -1,0 +1,1537 @@
+[
+  {
+    "id": "aes_canright_nb_ob_l_out_inv_d3",
+    "name": "aes_canright_nb_ob_l_out_inv",
+    "spec": "Canright (CHES 2005) AES normal-basis GF(((2^2)^2)^2) nu=1 omega=0xB root=0xAC T o A_AES^-1 (256/256 verified)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g13",
+      "g6",
+      "g11",
+      "g12",
+      "g9",
+      "g4",
+      "g10",
+      "g3"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_canright_nb_ob_l_out_inv_d3_opt14.slp",
+    "cnf_gz": "proofs/aes_canright_nb_ob_l_out_inv_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/aes_canright_nb_ob_l_out_inv_d3_unsat_k13.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_canright_nb_ob_l_out_inv_d3_unsat_k13.lrat.gz"
+    ],
+    "lrat_steps": 375430
+  },
+  {
+    "id": "aes_canright_nb_ob_t_inv_d3",
+    "name": "aes_canright_nb_ob_t_inv",
+    "spec": "Canright (CHES 2005) AES normal-basis GF(((2^2)^2)^2) nu=1 omega=0xB root=0xAC T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g10",
+      "g8",
+      "g4",
+      "g12",
+      "g3",
+      "g2",
+      "g11"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_canright_nb_ob_t_inv_d3_opt13.slp",
+    "cnf_gz": "proofs/aes_canright_nb_ob_t_inv_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/aes_canright_nb_ob_t_inv_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_canright_nb_ob_t_inv_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 46670
+  },
+  {
+    "id": "aes_canright_nb_ob_t_unbounded",
+    "name": "aes_canright_nb_ob_t",
+    "spec": "Canright (CHES 2005) AES normal-basis GF(((2^2)^2)^2) nu=1 omega=0xB root=0xAC T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 12,
+    "max_depth": null,
+    "realized_depth": 9,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g3",
+      "g7",
+      "g10",
+      "g9",
+      "g11",
+      "g4",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_canright_nb_ob_t_unbounded_opt12.slp",
+    "cnf_gz": "proofs/aes_canright_nb_ob_t_unbounded_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aes_canright_nb_ob_t_unbounded_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_canright_nb_ob_t_unbounded_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 51094
+  },
+  {
+    "id": "seed_nb_s0_l_out_d3",
+    "name": "seed_nb_s0_l_out",
+    "spec": "RFC 4269 / ISO SEED normal-basis GF(((2^2)^2)^2) (0x163) nu=1 omega=0xB root=0x05 A_S0 o T^-1 (256/256 verified)",
+    "opt_k": 15,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g2",
+      "g11",
+      "g12",
+      "g3",
+      "g14",
+      "g10",
+      "g13"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/seed_nb_s0_l_out_d3_opt15.slp",
+    "cnf_gz": "proofs/seed_nb_s0_l_out_d3_unsat_k14.cnf.gz",
+    "lrat_gz": "proofs/seed_nb_s0_l_out_d3_unsat_k14.lrat.gz",
+    "lrat_parts": [
+      "proofs/seed_nb_s0_l_out_d3_unsat_k14.lrat.gz"
+    ],
+    "lrat_steps": 241225
+  },
+  {
+    "id": "seed_nb_s1_l_out_d3",
+    "name": "seed_nb_s1_l_out",
+    "spec": "RFC 4269 / ISO SEED normal-basis GF(((2^2)^2)^2) (0x163) nu=1 omega=0xB root=0x05 A_S1 o T^-1 (256/256 verified)",
+    "opt_k": 15,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g3",
+      "g2",
+      "g13",
+      "g11",
+      "g10",
+      "g14",
+      "g12"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/seed_nb_s1_l_out_d3_opt15.slp",
+    "cnf_gz": "proofs/seed_nb_s1_l_out_d3_unsat_k14.cnf.gz",
+    "lrat_gz": "proofs/seed_nb_s1_l_out_d3_unsat_k14.lrat.gz",
+    "lrat_parts": [
+      "proofs/seed_nb_s1_l_out_d3_unsat_k14.lrat.gz"
+    ],
+    "lrat_steps": 265971
+  },
+  {
+    "id": "seed_nb_t_inv_d3",
+    "name": "seed_nb_t_inv",
+    "spec": "RFC 4269 / ISO SEED normal-basis GF(((2^2)^2)^2) (0x163) nu=1 omega=0xB root=0x05 T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g8",
+      "g0",
+      "g11",
+      "g3",
+      "g12",
+      "g7",
+      "g10"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/seed_nb_t_inv_d3_opt13.slp",
+    "cnf_gz": "proofs/seed_nb_t_inv_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/seed_nb_t_inv_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/seed_nb_t_inv_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 175411
+  },
+  {
+    "id": "seed_nb_t_unbounded",
+    "name": "seed_nb_t",
+    "spec": "RFC 4269 / ISO SEED normal-basis GF(((2^2)^2)^2) (0x163) nu=1 omega=0xB root=0x05 T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 12,
+    "max_depth": null,
+    "realized_depth": 7,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g1",
+      "g10",
+      "g5",
+      "g4",
+      "g8",
+      "g11",
+      "g2"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/seed_nb_t_unbounded_opt12.slp",
+    "cnf_gz": "proofs/seed_nb_t_unbounded_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/seed_nb_t_unbounded_unsat_k11.lrat.xz.part00",
+    "lrat_parts": [
+      "proofs/seed_nb_t_unbounded_unsat_k11.lrat.xz.part00",
+      "proofs/seed_nb_t_unbounded_unsat_k11.lrat.xz.part01"
+    ],
+    "lrat_steps": 624856
+  },
+  {
+    "id": "sm4_nb_t_inv_d3",
+    "name": "sm4_nb_t_inv",
+    "spec": "GB/T 32907 SM4 normal-basis GF(((2^2)^2)^2) (0x1F5) nu=1 omega=0xB root=0x01 T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g7",
+      "g3",
+      "g11",
+      "g8",
+      "g9",
+      "g1",
+      "g0"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/sm4_nb_t_inv_d3_opt12.slp",
+    "cnf_gz": "proofs/sm4_nb_t_inv_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/sm4_nb_t_inv_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/sm4_nb_t_inv_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 33044
+  },
+  {
+    "id": "sm4_nb_t_unbounded",
+    "name": "sm4_nb_t",
+    "spec": "GB/T 32907 SM4 normal-basis GF(((2^2)^2)^2) (0x1F5) nu=1 omega=0xB root=0x01 T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 12,
+    "max_depth": null,
+    "realized_depth": 5,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g8",
+      "g6",
+      "g10",
+      "g1",
+      "g7",
+      "g4",
+      "g9"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/sm4_nb_t_unbounded_opt12.slp",
+    "cnf_gz": "proofs/sm4_nb_t_unbounded_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/sm4_nb_t_unbounded_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/sm4_nb_t_unbounded_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 273399
+  },
+  {
+    "id": "zuc_nb_t_inv_unbounded",
+    "name": "zuc_nb_t_inv",
+    "spec": "3GPP TS 35.221 ZUC S1 normal-basis GF(((2^2)^2)^2) (0x18B) nu=1 omega=0x7 root=0x04 T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 5,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g4",
+      "g0",
+      "g6",
+      "g1",
+      "g10",
+      "g5",
+      "g7"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/zuc_nb_t_inv_unbounded_opt11.slp",
+    "cnf_gz": "proofs/zuc_nb_t_inv_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/zuc_nb_t_inv_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_nb_t_inv_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 270069
+  },
+  {
+    "id": "zuc_nb_t_inv_d3",
+    "name": "zuc_nb_t_inv",
+    "spec": "3GPP TS 35.221 ZUC S1 normal-basis GF(((2^2)^2)^2) (0x18B) nu=1 omega=0x7 root=0x04 T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g8",
+      "g0",
+      "g7",
+      "g1",
+      "g11",
+      "g9",
+      "g10"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/zuc_nb_t_inv_d3_opt12.slp",
+    "cnf_gz": "proofs/zuc_nb_t_inv_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/zuc_nb_t_inv_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_nb_t_inv_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 97065
+  },
+  {
+    "id": "zuc_nb_t_inv_d2",
+    "name": "zuc_nb_t_inv",
+    "spec": "3GPP TS 35.221 ZUC S1 normal-basis GF(((2^2)^2)^2) (0x18B) nu=1 omega=0x7 root=0x04 T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g8",
+      "g3",
+      "g7",
+      "g0",
+      "g12",
+      "g10",
+      "g11"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/zuc_nb_t_inv_d2_opt13.slp",
+    "cnf_gz": "proofs/zuc_nb_t_inv_d2_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/zuc_nb_t_inv_d2_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_nb_t_inv_d2_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 61
+  },
+  {
+    "id": "zuc_nb_t_unbounded",
+    "name": "zuc_nb_t",
+    "spec": "3GPP TS 35.221 ZUC S1 normal-basis GF(((2^2)^2)^2) (0x18B) nu=1 omega=0x7 root=0x04 T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 6,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g10",
+      "g8",
+      "g7",
+      "g9",
+      "g1",
+      "g4",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/zuc_nb_t_unbounded_opt11.slp",
+    "cnf_gz": "proofs/zuc_nb_t_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/zuc_nb_t_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/zuc_nb_t_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 36400
+  }
+]
