@@ -1,0 +1,21 @@
+{
+  "title": "LRAT-Proven Exact Optimal 2-Input XOR Circuits for 23 Cryptographic 8x8 Binary Linear Layers",
+  "upload_type": "software",
+  "description": "23 provably optimal 2-input XOR (s-XOR) straight-line programs for cryptographic 8x8 binary linear layers, each verified exhaustively over all 256 inputs against its exact matrix and paired with a machine-checkable LRAT UNSAT proof certifying no (k-1)-gate circuit exists: aes_gf222_p2_l8_l_out_inv_unbounded (11 XOR, 197,431 LRAT steps), aes_gf222_p2_l8_l_out_inv_d3 (12 XOR, 60,020 LRAT steps), aes_gf222_p2_l8_l_out_unbounded (11 XOR, 134,449 LRAT steps), aes_gf222_p2_l8_l_out_d3 (12 XOR, 104,885 LRAT steps), aes_gf222_p2_l8_t_inv_unbounded (11 XOR, 139,613 LRAT steps), aes_gf222_p2_l8_t_inv_d3 (12 XOR, 28,342 LRAT steps), aes_gf222_p2_l8_t_d3 (11 XOR, 18,553 LRAT steps), aes_gf222_p2_l8_t_unbounded (11 XOR, 484,791 LRAT steps), aes_gf222_p3_l9_l_out_inv_d3 (13 XOR, 228,233 LRAT steps), aes_gf222_p3_l9_l_out_unbounded (11 XOR, 292,890 LRAT steps), aes_gf222_p3_l9_l_out_d3 (12 XOR, 123,752 LRAT steps), aes_gf222_p3_l9_t_inv_unbounded (10 XOR, 42,869 LRAT steps), aes_gf222_p3_l9_t_inv_d3 (11 XOR, 40,556 LRAT steps), aes_gf222_p3_l9_t_unbounded (10 XOR, 40,579 LRAT steps), aes_gf222_p3_l9_t_d3 (12 XOR, 27,577 LRAT steps), aes_gf222_p3_lb_l_out_inv_d2 (11 XOR, 52 LRAT steps), aes_gf222_p3_lb_l_out_inv_d3 (11 XOR, 33,108 LRAT steps), aes_gf222_p3_lb_l_out_unbounded (11 XOR, 167,848 LRAT steps), aes_gf222_p3_lb_l_out_d3 (13 XOR, 129,597 LRAT steps), aes_gf222_p3_lb_t_inv_unbounded (10 XOR, 112,124 LRAT steps), aes_gf222_p3_lb_t_inv_d3 (11 XOR, 35,615 LRAT steps), aes_gf222_p3_lb_t_unbounded (10 XOR, 79,845 LRAT steps), aes_gf222_p3_lb_t_d3 (11 XOR, 30,157 LRAT steps).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.86.0",
+  "keywords": [
+    "Boolean circuits",
+    "XOR circuit optimality",
+    "LRAT UNSAT proof",
+    "cryptographic linear layers",
+    "formal verification"
+  ],
+  "access_right": "open"
+}

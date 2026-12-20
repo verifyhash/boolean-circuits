@@ -1,0 +1,14 @@
+# FIPS 197 AES GF(((2^2)^2)^2) phi=2 lam=0x8 root=0x7A T (65,536/65,536 + 256/256 verified) -- exact optimal 11-XOR circuit (unbounded depth, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g1, g5, g2, g7, g10, g6, g9, g3
+g0 = x4 XOR x5
+g1 = x0 XOR x2
+g2 = x2 XOR x5
+g3 = x5 XOR x7
+g4 = x1 XOR x6
+g5 = x7 XOR g4
+g6 = g0 XOR g4
+g7 = x3 XOR g5
+g8 = x2 XOR x3
+g9 = g6 XOR g8
+g10 = x1 XOR g3

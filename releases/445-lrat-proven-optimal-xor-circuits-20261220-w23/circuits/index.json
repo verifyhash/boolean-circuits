@@ -1,0 +1,2716 @@
+[
+  {
+    "id": "aes_gf222_p2_l8_l_out_inv_unbounded",
+    "name": "aes_gf222_p2_l8_l_out_inv",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=2 lam=0x8 root=0x7A T o A_AES^-1 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g9",
+      "g2",
+      "g10",
+      "g6",
+      "g8",
+      "g1",
+      "g4"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p2_l8_l_out_inv_unbounded_opt11.slp",
+    "cnf_gz": "proofs/aes_gf222_p2_l8_l_out_inv_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p2_l8_l_out_inv_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p2_l8_l_out_inv_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 197431
+  },
+  {
+    "id": "aes_gf222_p2_l8_l_out_inv_d3",
+    "name": "aes_gf222_p2_l8_l_out_inv",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=2 lam=0x8 root=0x7A T o A_AES^-1 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g9",
+      "g0",
+      "g10",
+      "g8",
+      "g11",
+      "g1",
+      "g7"
+    ],
+    "matrix": [
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p2_l8_l_out_inv_d3_opt12.slp",
+    "cnf_gz": "proofs/aes_gf222_p2_l8_l_out_inv_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p2_l8_l_out_inv_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p2_l8_l_out_inv_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 60020
+  },
+  {
+    "id": "aes_gf222_p2_l8_l_out_unbounded",
+    "name": "aes_gf222_p2_l8_l_out",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=2 lam=0x8 root=0x7A A_AES o T^-1 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 6,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g4",
+      "g1",
+      "g5",
+      "g9",
+      "g10",
+      "g6",
+      "g3"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p2_l8_l_out_unbounded_opt11.slp",
+    "cnf_gz": "proofs/aes_gf222_p2_l8_l_out_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p2_l8_l_out_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p2_l8_l_out_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 134449
+  },
+  {
+    "id": "aes_gf222_p2_l8_l_out_d3",
+    "name": "aes_gf222_p2_l8_l_out",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=2 lam=0x8 root=0x7A A_AES o T^-1 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g5",
+      "g0",
+      "g10",
+      "g7",
+      "g11",
+      "g9",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p2_l8_l_out_d3_opt12.slp",
+    "cnf_gz": "proofs/aes_gf222_p2_l8_l_out_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p2_l8_l_out_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p2_l8_l_out_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 104885
+  },
+  {
+    "id": "aes_gf222_p2_l8_t_inv_unbounded",
+    "name": "aes_gf222_p2_l8_t_inv",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=2 lam=0x8 root=0x7A T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g4",
+      "g2",
+      "g3",
+      "g10",
+      "g5",
+      "g9",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p2_l8_t_inv_unbounded_opt11.slp",
+    "cnf_gz": "proofs/aes_gf222_p2_l8_t_inv_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p2_l8_t_inv_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p2_l8_t_inv_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 139613
+  },
+  {
+    "id": "aes_gf222_p2_l8_t_inv_d3",
+    "name": "aes_gf222_p2_l8_t_inv",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=2 lam=0x8 root=0x7A T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g4",
+      "g5",
+      "g0",
+      "g7",
+      "g9",
+      "g10",
+      "g11"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p2_l8_t_inv_d3_opt12.slp",
+    "cnf_gz": "proofs/aes_gf222_p2_l8_t_inv_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p2_l8_t_inv_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p2_l8_t_inv_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 28342
+  },
+  {
+    "id": "aes_gf222_p2_l8_t_d3",
+    "name": "aes_gf222_p2_l8_t",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=2 lam=0x8 root=0x7A T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g6",
+      "g1",
+      "g10",
+      "g7",
+      "g8",
+      "g9",
+      "g3"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p2_l8_t_d3_opt11.slp",
+    "cnf_gz": "proofs/aes_gf222_p2_l8_t_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p2_l8_t_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p2_l8_t_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 18553
+  },
+  {
+    "id": "aes_gf222_p2_l8_t_unbounded",
+    "name": "aes_gf222_p2_l8_t",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=2 lam=0x8 root=0x7A T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g5",
+      "g2",
+      "g7",
+      "g10",
+      "g6",
+      "g9",
+      "g3"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p2_l8_t_unbounded_opt11.slp",
+    "cnf_gz": "proofs/aes_gf222_p2_l8_t_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p2_l8_t_unbounded_unsat_k10.lrat.xz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p2_l8_t_unbounded_unsat_k10.lrat.xz"
+    ],
+    "lrat_steps": 484791
+  },
+  {
+    "id": "aes_gf222_p3_l9_l_out_inv_d3",
+    "name": "aes_gf222_p3_l9_l_out_inv",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=3 lam=0x9 root=0x50 T o A_AES^-1 (256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g12",
+      "g2",
+      "x7",
+      "g10",
+      "g6",
+      "g11",
+      "g0",
+      "g9"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p3_l9_l_out_inv_d3_opt13.slp",
+    "cnf_gz": "proofs/aes_gf222_p3_l9_l_out_inv_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p3_l9_l_out_inv_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p3_l9_l_out_inv_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 228233
+  },
+  {
+    "id": "aes_gf222_p3_l9_l_out_unbounded",
+    "name": "aes_gf222_p3_l9_l_out",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=3 lam=0x9 root=0x50 A_AES o T^-1 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 5,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g5",
+      "g9",
+      "g7",
+      "g4",
+      "g6",
+      "g8",
+      "x2"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p3_l9_l_out_unbounded_opt11.slp",
+    "cnf_gz": "proofs/aes_gf222_p3_l9_l_out_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p3_l9_l_out_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p3_l9_l_out_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 292890
+  },
+  {
+    "id": "aes_gf222_p3_l9_l_out_d3",
+    "name": "aes_gf222_p3_l9_l_out",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=3 lam=0x9 root=0x50 A_AES o T^-1 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g11",
+      "g8",
+      "g9",
+      "g7",
+      "g10",
+      "g2",
+      "x2"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p3_l9_l_out_d3_opt12.slp",
+    "cnf_gz": "proofs/aes_gf222_p3_l9_l_out_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p3_l9_l_out_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p3_l9_l_out_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 123752
+  },
+  {
+    "id": "aes_gf222_p3_l9_t_inv_unbounded",
+    "name": "aes_gf222_p3_l9_t_inv",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=3 lam=0x9 root=0x50 T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 5,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "x4",
+      "g1",
+      "g9",
+      "g8",
+      "g4",
+      "g5",
+      "g3"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p3_l9_t_inv_unbounded_opt10.slp",
+    "cnf_gz": "proofs/aes_gf222_p3_l9_t_inv_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p3_l9_t_inv_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p3_l9_t_inv_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 42869
+  },
+  {
+    "id": "aes_gf222_p3_l9_t_inv_d3",
+    "name": "aes_gf222_p3_l9_t_inv",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=3 lam=0x9 root=0x50 T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "x4",
+      "g0",
+      "g7",
+      "g10",
+      "g8",
+      "g5",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p3_l9_t_inv_d3_opt11.slp",
+    "cnf_gz": "proofs/aes_gf222_p3_l9_t_inv_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p3_l9_t_inv_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p3_l9_t_inv_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 40556
+  },
+  {
+    "id": "aes_gf222_p3_l9_t_unbounded",
+    "name": "aes_gf222_p3_l9_t",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=3 lam=0x9 root=0x50 T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 6,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g5",
+      "g7",
+      "g0",
+      "x1",
+      "g6",
+      "g9",
+      "g1"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p3_l9_t_unbounded_opt10.slp",
+    "cnf_gz": "proofs/aes_gf222_p3_l9_t_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p3_l9_t_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p3_l9_t_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 40579
+  },
+  {
+    "id": "aes_gf222_p3_l9_t_d3",
+    "name": "aes_gf222_p3_l9_t",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=3 lam=0x9 root=0x50 T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g8",
+      "g11",
+      "g0",
+      "x1",
+      "g9",
+      "g7",
+      "g3"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p3_l9_t_d3_opt12.slp",
+    "cnf_gz": "proofs/aes_gf222_p3_l9_t_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p3_l9_t_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p3_l9_t_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 27577
+  },
+  {
+    "id": "aes_gf222_p3_lb_l_out_inv_d2",
+    "name": "aes_gf222_p3_lb_l_out_inv",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=3 lam=0xB root=0x59 T o A_AES^-1 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g7",
+      "g3",
+      "g6",
+      "g8",
+      "g9",
+      "g0",
+      "g10"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p3_lb_l_out_inv_d2_opt11.slp",
+    "cnf_gz": "proofs/aes_gf222_p3_lb_l_out_inv_d2_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p3_lb_l_out_inv_d2_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p3_lb_l_out_inv_d2_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 52
+  },
+  {
+    "id": "aes_gf222_p3_lb_l_out_inv_d3",
+    "name": "aes_gf222_p3_lb_l_out_inv",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=3 lam=0xB root=0x59 T o A_AES^-1 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g6",
+      "g0",
+      "g8",
+      "g5",
+      "g10",
+      "g1",
+      "g9"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p3_lb_l_out_inv_d3_opt11.slp",
+    "cnf_gz": "proofs/aes_gf222_p3_lb_l_out_inv_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p3_lb_l_out_inv_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p3_lb_l_out_inv_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 33108
+  },
+  {
+    "id": "aes_gf222_p3_lb_l_out_unbounded",
+    "name": "aes_gf222_p3_lb_l_out",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=3 lam=0xB root=0x59 A_AES o T^-1 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 5,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g4",
+      "g9",
+      "g8",
+      "g2",
+      "g10",
+      "g1",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p3_lb_l_out_unbounded_opt11.slp",
+    "cnf_gz": "proofs/aes_gf222_p3_lb_l_out_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p3_lb_l_out_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p3_lb_l_out_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 167848
+  },
+  {
+    "id": "aes_gf222_p3_lb_l_out_d3",
+    "name": "aes_gf222_p3_lb_l_out",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=3 lam=0xB root=0x59 A_AES o T^-1 (256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g0",
+      "g4",
+      "g9",
+      "g8",
+      "g12",
+      "g3",
+      "g10"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p3_lb_l_out_d3_opt13.slp",
+    "cnf_gz": "proofs/aes_gf222_p3_lb_l_out_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p3_lb_l_out_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p3_lb_l_out_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 129597
+  },
+  {
+    "id": "aes_gf222_p3_lb_t_inv_unbounded",
+    "name": "aes_gf222_p3_lb_t_inv",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=3 lam=0xB root=0x59 T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 6,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "x4",
+      "g3",
+      "g0",
+      "g9",
+      "g2",
+      "g8",
+      "g1"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p3_lb_t_inv_unbounded_opt10.slp",
+    "cnf_gz": "proofs/aes_gf222_p3_lb_t_inv_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p3_lb_t_inv_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p3_lb_t_inv_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 112124
+  },
+  {
+    "id": "aes_gf222_p3_lb_t_inv_d3",
+    "name": "aes_gf222_p3_lb_t_inv",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=3 lam=0xB root=0x59 T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "x4",
+      "g7",
+      "g0",
+      "g9",
+      "g5",
+      "g10",
+      "g3"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p3_lb_t_inv_d3_opt11.slp",
+    "cnf_gz": "proofs/aes_gf222_p3_lb_t_inv_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p3_lb_t_inv_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p3_lb_t_inv_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 35615
+  },
+  {
+    "id": "aes_gf222_p3_lb_t_unbounded",
+    "name": "aes_gf222_p3_lb_t",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=3 lam=0xB root=0x59 T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 6,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g1",
+      "g0",
+      "g7",
+      "x1",
+      "g8",
+      "g9",
+      "g2"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p3_lb_t_unbounded_opt10.slp",
+    "cnf_gz": "proofs/aes_gf222_p3_lb_t_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p3_lb_t_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p3_lb_t_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 79845
+  },
+  {
+    "id": "aes_gf222_p3_lb_t_d3",
+    "name": "aes_gf222_p3_lb_t",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) phi=3 lam=0xB root=0x59 T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g5",
+      "g1",
+      "g7",
+      "x1",
+      "g8",
+      "g9",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_p3_lb_t_d3_opt11.slp",
+    "cnf_gz": "proofs/aes_gf222_p3_lb_t_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_p3_lb_t_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_p3_lb_t_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 30157
+  }
+]
