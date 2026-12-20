@@ -1,0 +1,2480 @@
+[
+  {
+    "id": "aria_x2_aesni_m2_inv_unbounded",
+    "name": "aria_x2_aesni_m2_inv",
+    "spec": "RFC 5794 / KS X 1213 ARIA X2-via-AES-NI inverse output bridge M2^-1 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g8",
+      "g10",
+      "g11",
+      "g7",
+      "g9",
+      "g4",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aria_x2_aesni_m2_inv_unbounded_opt12.slp",
+    "cnf_gz": "proofs/aria_x2_aesni_m2_inv_unbounded_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aria_x2_aesni_m2_inv_unbounded_unsat_k11.lrat.xz",
+    "lrat_parts": [
+      "proofs/aria_x2_aesni_m2_inv_unbounded_unsat_k11.lrat.xz"
+    ],
+    "lrat_steps": 535451
+  },
+  {
+    "id": "aria_x2_aesni_m2_inv_d3",
+    "name": "aria_x2_aesni_m2_inv",
+    "spec": "RFC 5794 / KS X 1213 ARIA X2-via-AES-NI inverse output bridge M2^-1 (256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g11",
+      "g10",
+      "g9",
+      "g12",
+      "g5",
+      "g6",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aria_x2_aesni_m2_inv_d3_opt13.slp",
+    "cnf_gz": "proofs/aria_x2_aesni_m2_inv_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/aria_x2_aesni_m2_inv_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/aria_x2_aesni_m2_inv_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 493654
+  },
+  {
+    "id": "hierocrypt_x02_d2",
+    "name": "hierocrypt_x02",
+    "spec": "CRYPTREC Hierocrypt-3 GF(2^8) mul x0x02 mod 0x163",
+    "opt_k": 3,
+    "max_depth": 2,
+    "realized_depth": 1,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x7",
+      "g0",
+      "x1",
+      "x2",
+      "x3",
+      "g1",
+      "g2",
+      "x6"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x02_d2_opt3.slp",
+    "cnf_gz": "proofs/hierocrypt_x02_d2_unsat_k2.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x02_d2_unsat_k2.lrat.gz",
+    "lrat_parts": [
+      "proofs/hierocrypt_x02_d2_unsat_k2.lrat.gz"
+    ],
+    "lrat_steps": 34
+  },
+  {
+    "id": "hierocrypt_x02_d3",
+    "name": "hierocrypt_x02",
+    "spec": "CRYPTREC Hierocrypt-3 GF(2^8) mul x0x02 mod 0x163",
+    "opt_k": 3,
+    "max_depth": 3,
+    "realized_depth": 1,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x7",
+      "g0",
+      "x1",
+      "x2",
+      "x3",
+      "g1",
+      "g2",
+      "x6"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x02_d3_opt3.slp",
+    "cnf_gz": "proofs/hierocrypt_x02_d3_unsat_k2.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x02_d3_unsat_k2.lrat.gz",
+    "lrat_parts": [
+      "proofs/hierocrypt_x02_d3_unsat_k2.lrat.gz"
+    ],
+    "lrat_steps": 34
+  },
+  {
+    "id": "hierocrypt_x02_unbounded",
+    "name": "hierocrypt_x02",
+    "spec": "CRYPTREC Hierocrypt-3 GF(2^8) mul x0x02 mod 0x163",
+    "opt_k": 3,
+    "max_depth": null,
+    "realized_depth": 1,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x7",
+      "g2",
+      "x1",
+      "x2",
+      "x3",
+      "g1",
+      "g0",
+      "x6"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x02_unbounded_opt3.slp",
+    "cnf_gz": "proofs/hierocrypt_x02_unbounded_unsat_k2.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x02_unbounded_unsat_k2.lrat.gz",
+    "lrat_parts": [
+      "proofs/hierocrypt_x02_unbounded_unsat_k2.lrat.gz"
+    ],
+    "lrat_steps": 34
+  },
+  {
+    "id": "hierocrypt_x07_d3",
+    "name": "hierocrypt_x07",
+    "spec": "CRYPTREC Hierocrypt-3 GF(2^8) mul x0x07 mod 0x163",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g9",
+      "g12",
+      "g5",
+      "g7",
+      "g11",
+      "g2",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x07_d3_opt13.slp",
+    "cnf_gz": "proofs/hierocrypt_x07_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x07_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/hierocrypt_x07_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 287578
+  },
+  {
+    "id": "hierocrypt_x09_d2",
+    "name": "hierocrypt_x09",
+    "spec": "CRYPTREC Hierocrypt-3 GF(2^8) mul x0x09 mod 0x163",
+    "opt_k": 11,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g10",
+      "g9",
+      "g6",
+      "g0",
+      "g2",
+      "g8",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x09_d2_opt11.slp",
+    "cnf_gz": "proofs/hierocrypt_x09_d2_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x09_d2_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/hierocrypt_x09_d2_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 30
+  },
+  {
+    "id": "hierocrypt_x09_d3",
+    "name": "hierocrypt_x09",
+    "spec": "CRYPTREC Hierocrypt-3 GF(2^8) mul x0x09 mod 0x163",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g10",
+      "g7",
+      "g6",
+      "g0",
+      "g3",
+      "g9",
+      "g1"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x09_d3_opt11.slp",
+    "cnf_gz": "proofs/hierocrypt_x09_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x09_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/hierocrypt_x09_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 25371
+  },
+  {
+    "id": "hierocrypt_x0d_d2",
+    "name": "hierocrypt_x0d",
+    "spec": "CRYPTREC Hierocrypt-3 GF(2^8) mul x0x0D mod 0x163",
+    "opt_k": 16,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g14",
+      "g2",
+      "g10",
+      "g12",
+      "g9",
+      "g13",
+      "g11",
+      "g15"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x0d_d2_opt16.slp",
+    "cnf_gz": "proofs/hierocrypt_x0d_d2_unsat_k15.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x0d_d2_unsat_k15.lrat.gz",
+    "lrat_parts": [
+      "proofs/hierocrypt_x0d_d2_unsat_k15.lrat.gz"
+    ],
+    "lrat_steps": 93
+  },
+  {
+    "id": "hierocrypt_x0e_d3",
+    "name": "hierocrypt_x0e",
+    "spec": "CRYPTREC Hierocrypt-3 GF(2^8) mul x0x0E mod 0x163",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g10",
+      "g6",
+      "g11",
+      "g7",
+      "g12",
+      "g8",
+      "g3"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x0e_d3_opt13.slp",
+    "cnf_gz": "proofs/hierocrypt_x0e_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x0e_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/hierocrypt_x0e_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 259312
+  },
+  {
+    "id": "shark_x02_d2",
+    "name": "shark_x02",
+    "spec": "IACR SHARK (Daemen-Rijmen-Preneel 1996) GF(2^8) mul x0x02 mod 0x1F5",
+    "opt_k": 5,
+    "max_depth": 2,
+    "realized_depth": 1,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x7",
+      "x0",
+      "g0",
+      "x2",
+      "g1",
+      "g2",
+      "g3",
+      "g4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/shark_x02_d2_opt5.slp",
+    "cnf_gz": "proofs/shark_x02_d2_unsat_k4.cnf.gz",
+    "lrat_gz": "proofs/shark_x02_d2_unsat_k4.lrat.gz",
+    "lrat_parts": [
+      "proofs/shark_x02_d2_unsat_k4.lrat.gz"
+    ],
+    "lrat_steps": 88
+  },
+  {
+    "id": "shark_x02_d3",
+    "name": "shark_x02",
+    "spec": "IACR SHARK (Daemen-Rijmen-Preneel 1996) GF(2^8) mul x0x02 mod 0x1F5",
+    "opt_k": 5,
+    "max_depth": 3,
+    "realized_depth": 1,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x7",
+      "x0",
+      "g0",
+      "x2",
+      "g1",
+      "g2",
+      "g3",
+      "g4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/shark_x02_d3_opt5.slp",
+    "cnf_gz": "proofs/shark_x02_d3_unsat_k4.cnf.gz",
+    "lrat_gz": "proofs/shark_x02_d3_unsat_k4.lrat.gz",
+    "lrat_parts": [
+      "proofs/shark_x02_d3_unsat_k4.lrat.gz"
+    ],
+    "lrat_steps": 88
+  },
+  {
+    "id": "shark_x02_unbounded",
+    "name": "shark_x02",
+    "spec": "IACR SHARK (Daemen-Rijmen-Preneel 1996) GF(2^8) mul x0x02 mod 0x1F5",
+    "opt_k": 5,
+    "max_depth": null,
+    "realized_depth": 1,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x7",
+      "x0",
+      "g4",
+      "x2",
+      "g3",
+      "g2",
+      "g1",
+      "g0"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/shark_x02_unbounded_opt5.slp",
+    "cnf_gz": "proofs/shark_x02_unbounded_unsat_k4.cnf.gz",
+    "lrat_gz": "proofs/shark_x02_unbounded_unsat_k4.lrat.gz",
+    "lrat_parts": [
+      "proofs/shark_x02_unbounded_unsat_k4.lrat.gz"
+    ],
+    "lrat_steps": 88
+  },
+  {
+    "id": "shark_x09_d3",
+    "name": "shark_x09",
+    "spec": "IACR SHARK (Daemen-Rijmen-Preneel 1996) GF(2^8) mul x0x09 mod 0x1F5",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g9",
+      "g8",
+      "g10",
+      "g11",
+      "g3",
+      "g7",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/shark_x09_d3_opt12.slp",
+    "cnf_gz": "proofs/shark_x09_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/shark_x09_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/shark_x09_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 179211
+  },
+  {
+    "id": "shark_x0a_d3",
+    "name": "shark_x0a",
+    "spec": "IACR SHARK (Daemen-Rijmen-Preneel 1996) GF(2^8) mul x0x0A mod 0x1F5",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g5",
+      "g6",
+      "g8",
+      "g9",
+      "g4",
+      "g3",
+      "g10"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/shark_x0a_d3_opt11.slp",
+    "cnf_gz": "proofs/shark_x0a_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/shark_x0a_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/shark_x0a_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 43963
+  },
+  {
+    "id": "shark_x0a_unbounded",
+    "name": "shark_x0a",
+    "spec": "IACR SHARK (Daemen-Rijmen-Preneel 1996) GF(2^8) mul x0x0A mod 0x1F5",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g1",
+      "g7",
+      "g2",
+      "g9",
+      "g4",
+      "g6",
+      "g10"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/shark_x0a_unbounded_opt11.slp",
+    "cnf_gz": "proofs/shark_x0a_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/shark_x0a_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/shark_x0a_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 241291
+  },
+  {
+    "id": "shark_x0a_d2",
+    "name": "shark_x0a",
+    "spec": "IACR SHARK (Daemen-Rijmen-Preneel 1996) GF(2^8) mul x0x0A mod 0x1F5",
+    "opt_k": 13,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g9",
+      "g7",
+      "g10",
+      "g8",
+      "g6",
+      "g3",
+      "g12"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/shark_x0a_d2_opt13.slp",
+    "cnf_gz": "proofs/shark_x0a_d2_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/shark_x0a_d2_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/shark_x0a_d2_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 21
+  },
+  {
+    "id": "shark_x0b_d3",
+    "name": "shark_x0b",
+    "spec": "IACR SHARK (Daemen-Rijmen-Preneel 1996) GF(2^8) mul x0x0B mod 0x1F5",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g13",
+      "g8",
+      "g12",
+      "g11",
+      "g2",
+      "g6",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/shark_x0b_d3_opt14.slp",
+    "cnf_gz": "proofs/shark_x0b_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/shark_x0b_d3_unsat_k13.lrat.xz",
+    "lrat_parts": [
+      "proofs/shark_x0b_d3_unsat_k13.lrat.xz"
+    ],
+    "lrat_steps": 507296
+  },
+  {
+    "id": "shark_x0c_d3",
+    "name": "shark_x0c",
+    "spec": "IACR SHARK (Daemen-Rijmen-Preneel 1996) GF(2^8) mul x0x0C mod 0x1F5",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "x6",
+      "g0",
+      "g8",
+      "g7",
+      "g11",
+      "g10",
+      "g4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/shark_x0c_d3_opt12.slp",
+    "cnf_gz": "proofs/shark_x0c_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/shark_x0c_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/shark_x0c_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 116881
+  },
+  {
+    "id": "shark_x0d_d2",
+    "name": "shark_x0d",
+    "spec": "IACR SHARK (Daemen-Rijmen-Preneel 1996) GF(2^8) mul x0x0D mod 0x1F5",
+    "opt_k": 14,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g3",
+      "g7",
+      "g10",
+      "g8",
+      "g12",
+      "g9",
+      "g13"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/shark_x0d_d2_opt14.slp",
+    "cnf_gz": "proofs/shark_x0d_d2_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/shark_x0d_d2_unsat_k13.lrat.gz",
+    "lrat_parts": [
+      "proofs/shark_x0d_d2_unsat_k13.lrat.gz"
+    ],
+    "lrat_steps": 59
+  },
+  {
+    "id": "shark_x0e_d3",
+    "name": "shark_x0e",
+    "spec": "IACR SHARK (Daemen-Rijmen-Preneel 1996) GF(2^8) mul x0x0E mod 0x1F5",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "g1",
+      "g10",
+      "g9",
+      "g11",
+      "g12",
+      "g6",
+      "g3"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/shark_x0e_d3_opt13.slp",
+    "cnf_gz": "proofs/shark_x0e_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/shark_x0e_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/shark_x0e_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 239215
+  }
+]
