@@ -1,0 +1,478 @@
+[
+  {
+    "id": "aes_gf222_l_out_d3",
+    "name": "aes_gf222_l_out",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) fused output affine A_AES o T^-1 (phi=2, lam=0x9, 256/256 verified)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g11",
+      "g5",
+      "g13",
+      "g12",
+      "g10",
+      "g7",
+      "g9"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_l_out_d3_opt14.slp",
+    "cnf_gz": "proofs/aes_gf222_l_out_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_l_out_d3_unsat_k13.lrat.xz.part00",
+    "lrat_parts": [
+      "proofs/aes_gf222_l_out_d3_unsat_k13.lrat.xz.part00",
+      "proofs/aes_gf222_l_out_d3_unsat_k13.lrat.xz.part01"
+    ],
+    "lrat_steps": 838585
+  },
+  {
+    "id": "seed_gf242_t_inv_unbounded",
+    "name": "seed_gf242_t_inv",
+    "spec": "RFC 4269 / ISO Korean SEED GF((2^4)^2) inverse tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g0",
+      "g10",
+      "g1",
+      "g9",
+      "g4",
+      "x1",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/seed_gf242_t_inv_unbounded_opt11.slp",
+    "cnf_gz": "proofs/seed_gf242_t_inv_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/seed_gf242_t_inv_unbounded_unsat_k10.lrat.xz.part00",
+    "lrat_parts": [
+      "proofs/seed_gf242_t_inv_unbounded_unsat_k10.lrat.xz.part00",
+      "proofs/seed_gf242_t_inv_unbounded_unsat_k10.lrat.xz.part01"
+    ],
+    "lrat_steps": 614014
+  },
+  {
+    "id": "seed_gf242_t_unbounded",
+    "name": "seed_gf242_t",
+    "spec": "RFC 4269 / ISO Korean SEED GF((2^4)^2) polynomial tower-field isomorphism T (65,536/65,536 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 5,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "x6",
+      "g6",
+      "g3",
+      "g9",
+      "g7",
+      "g4",
+      "g10"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/seed_gf242_t_unbounded_opt11.slp",
+    "cnf_gz": "proofs/seed_gf242_t_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/seed_gf242_t_unbounded_unsat_k10.lrat.xz.part00",
+    "lrat_parts": [
+      "proofs/seed_gf242_t_unbounded_unsat_k10.lrat.xz.part00",
+      "proofs/seed_gf242_t_unbounded_unsat_k10.lrat.xz.part01"
+    ],
+    "lrat_steps": 488615
+  },
+  {
+    "id": "snow3g_frob3_d3",
+    "name": "snow3g_frob3",
+    "spec": "3GPP TS 35.216 SNOW 3G GF(2^8)/(0x1A9) Itoh-Tsujii Frobenius x -> x^8 (completes 7/7 SNOW 3G Frobenius d<=3!)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g12",
+      "g9",
+      "g4",
+      "g11",
+      "g6",
+      "g10",
+      "g7",
+      "g13"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/snow3g_frob3_d3_opt14.slp",
+    "cnf_gz": "proofs/snow3g_frob3_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/snow3g_frob3_d3_unsat_k13.lrat.xz.part00",
+    "lrat_parts": [
+      "proofs/snow3g_frob3_d3_unsat_k13.lrat.xz.part00",
+      "proofs/snow3g_frob3_d3_unsat_k13.lrat.xz.part01"
+    ],
+    "lrat_steps": 570291
+  }
+]
