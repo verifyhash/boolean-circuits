@@ -1,0 +1,359 @@
+[
+  {
+    "id": "fox_frob6_unbounded",
+    "name": "fox_frob6",
+    "spec": "IACR FOX / IDEA-NXT GF(2^8)/(0x1E7) Itoh-Tsujii Frobenius x -> x^64 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g9",
+      "g6",
+      "g7",
+      "g3",
+      "g8",
+      "g2",
+      "g0"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/fox_frob6_unbounded_opt11.slp",
+    "cnf_gz": "proofs/fox_frob6_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/fox_frob6_unbounded_unsat_k10.lrat.xz.part00",
+    "lrat_parts": [
+      "proofs/fox_frob6_unbounded_unsat_k10.lrat.xz.part00",
+      "proofs/fox_frob6_unbounded_unsat_k10.lrat.xz.part01"
+    ],
+    "lrat_steps": 718882
+  },
+  {
+    "id": "kalyna_inv_x49_d3",
+    "name": "kalyna_inv_x49",
+    "spec": "DSTU 7624:2014 Kalyna MDS^-1 GF(2^8) mul x0x49 mod 0x11D",
+    "opt_k": 15,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g9",
+      "g11",
+      "g0",
+      "g14",
+      "g12",
+      "g13",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/kalyna_inv_x49_d3_opt15.slp",
+    "cnf_gz": "proofs/kalyna_inv_x49_d3_unsat_k14.cnf.gz",
+    "lrat_gz": "proofs/kalyna_inv_x49_d3_unsat_k14.lrat.xz.part00",
+    "lrat_parts": [
+      "proofs/kalyna_inv_x49_d3_unsat_k14.lrat.xz.part00",
+      "proofs/kalyna_inv_x49_d3_unsat_k14.lrat.xz.part01"
+    ],
+    "lrat_steps": 932508
+  },
+  {
+    "id": "kuznyechik_frob5_unbounded",
+    "name": "kuznyechik_frob5",
+    "spec": "GOST R 34.12-2015 Kuznyechik GF(2^8)/(0x1C3) Itoh-Tsujii Frobenius x -> x^32 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": null,
+    "realized_depth": 5,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g6",
+      "g9",
+      "g4",
+      "g11",
+      "g7",
+      "g3",
+      "g10"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/kuznyechik_frob5_unbounded_opt12.slp",
+    "cnf_gz": "proofs/kuznyechik_frob5_unbounded_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/kuznyechik_frob5_unbounded_unsat_k11.lrat.xz.part00",
+    "lrat_parts": [
+      "proofs/kuznyechik_frob5_unbounded_unsat_k11.lrat.xz.part00",
+      "proofs/kuznyechik_frob5_unbounded_unsat_k11.lrat.xz.part01"
+    ],
+    "lrat_steps": 704869
+  }
+]

@@ -1,0 +1,15 @@
+# GOST R 34.12-2015 Kuznyechik GF(2^8)/(0x1C3) Itoh-Tsujii Frobenius x -> x^32 (256/256 verified) -- exact optimal 12-XOR circuit (unbounded depth, realized at depth 5)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g1, g6, g9, g4, g11, g7, g3, g10
+g0 = x4 XOR x7
+g1 = x0 XOR g0
+g2 = x3 XOR x6
+g3 = g0 XOR g2
+g4 = x5 XOR g3
+g5 = x1 XOR g2
+g6 = x7 XOR g5
+g7 = x2 XOR x4
+g8 = x6 XOR g6
+g9 = x4 XOR g5
+g10 = g7 XOR g8
+g11 = g4 XOR g5
