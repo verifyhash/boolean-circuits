@@ -1,0 +1,1300 @@
+[
+  {
+    "id": "clefia_x02_d2",
+    "name": "clefia_x02",
+    "spec": "ISO/IEC 29192-2 / RFC 6114 CLEFIA M0/M1 (and DSTU 7624 Kalyna / Whirlpool) GF(2^8) mul x0x02 mod 0x11D",
+    "opt_k": 3,
+    "max_depth": 2,
+    "realized_depth": 1,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x7",
+      "x0",
+      "g0",
+      "g1",
+      "g2",
+      "x4",
+      "x5",
+      "x6"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/clefia_x02_d2_opt3.slp",
+    "cnf_gz": "proofs/clefia_x02_d2_unsat_k2.cnf.gz",
+    "lrat_gz": "proofs/clefia_x02_d2_unsat_k2.lrat.gz",
+    "lrat_parts": [
+      "proofs/clefia_x02_d2_unsat_k2.lrat.gz"
+    ],
+    "lrat_steps": 34
+  },
+  {
+    "id": "clefia_x02_d3",
+    "name": "clefia_x02",
+    "spec": "ISO/IEC 29192-2 / RFC 6114 CLEFIA M0/M1 (and DSTU 7624 Kalyna / Whirlpool) GF(2^8) mul x0x02 mod 0x11D",
+    "opt_k": 3,
+    "max_depth": 3,
+    "realized_depth": 1,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x7",
+      "x0",
+      "g0",
+      "g1",
+      "g2",
+      "x4",
+      "x5",
+      "x6"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/clefia_x02_d3_opt3.slp",
+    "cnf_gz": "proofs/clefia_x02_d3_unsat_k2.cnf.gz",
+    "lrat_gz": "proofs/clefia_x02_d3_unsat_k2.lrat.gz",
+    "lrat_parts": [
+      "proofs/clefia_x02_d3_unsat_k2.lrat.gz"
+    ],
+    "lrat_steps": 34
+  },
+  {
+    "id": "clefia_x02_unbounded",
+    "name": "clefia_x02",
+    "spec": "ISO/IEC 29192-2 / RFC 6114 CLEFIA M0/M1 (and DSTU 7624 Kalyna / Whirlpool) GF(2^8) mul x0x02 mod 0x11D",
+    "opt_k": 3,
+    "max_depth": null,
+    "realized_depth": 1,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x7",
+      "x0",
+      "g2",
+      "g1",
+      "g0",
+      "x4",
+      "x5",
+      "x6"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/clefia_x02_unbounded_opt3.slp",
+    "cnf_gz": "proofs/clefia_x02_unbounded_unsat_k2.cnf.gz",
+    "lrat_gz": "proofs/clefia_x02_unbounded_unsat_k2.lrat.gz",
+    "lrat_parts": [
+      "proofs/clefia_x02_unbounded_unsat_k2.lrat.gz"
+    ],
+    "lrat_steps": 34
+  },
+  {
+    "id": "grostl_inv_x53_d3",
+    "name": "grostl_inv_x53",
+    "spec": "SHA-3 Finalist Grostl MDS^-1 GF(2^8) mul x0x53 mod 0x11B",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g11",
+      "g10",
+      "g7",
+      "g0",
+      "g1",
+      "g4",
+      "g9"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/grostl_inv_x53_d3_opt12.slp",
+    "cnf_gz": "proofs/grostl_inv_x53_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/grostl_inv_x53_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/grostl_inv_x53_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 44897
+  },
+  {
+    "id": "grostl_inv_x53_unbounded",
+    "name": "grostl_inv_x53",
+    "spec": "SHA-3 Finalist Grostl MDS^-1 GF(2^8) mul x0x53 mod 0x11B",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 5,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g7",
+      "g8",
+      "g4",
+      "g3",
+      "g0",
+      "g5",
+      "g1"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/grostl_inv_x53_unbounded_opt9.slp",
+    "cnf_gz": "proofs/grostl_inv_x53_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/grostl_inv_x53_unbounded_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/grostl_inv_x53_unbounded_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 7286
+  },
+  {
+    "id": "grostl_inv_x5a_unbounded",
+    "name": "grostl_inv_x5a",
+    "spec": "SHA-3 Finalist Grostl MDS^-1 GF(2^8) mul x0x5A mod 0x11B",
+    "opt_k": 12,
+    "max_depth": null,
+    "realized_depth": 7,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g11",
+      "g4",
+      "x0",
+      "g5",
+      "g10",
+      "g9",
+      "g6"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/grostl_inv_x5a_unbounded_opt12.slp",
+    "cnf_gz": "proofs/grostl_inv_x5a_unbounded_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/grostl_inv_x5a_unbounded_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/grostl_inv_x5a_unbounded_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 315439
+  },
+  {
+    "id": "kalyna_inv_x76_unbounded",
+    "name": "kalyna_inv_x76",
+    "spec": "DSTU 7624:2014 Kalyna MDS^-1 GF(2^8) mul x0x76 mod 0x11D",
+    "opt_k": 12,
+    "max_depth": null,
+    "realized_depth": 5,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g6",
+      "g8",
+      "g2",
+      "g9",
+      "g11",
+      "g10",
+      "g7"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/kalyna_inv_x76_unbounded_opt12.slp",
+    "cnf_gz": "proofs/kalyna_inv_x76_unbounded_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/kalyna_inv_x76_unbounded_unsat_k11.lrat.xz",
+    "lrat_parts": [
+      "proofs/kalyna_inv_x76_unbounded_unsat_k11.lrat.xz"
+    ],
+    "lrat_steps": 532053
+  },
+  {
+    "id": "kalyna_inv_x76_d3",
+    "name": "kalyna_inv_x76",
+    "spec": "DSTU 7624:2014 Kalyna MDS^-1 GF(2^8) mul x0x76 mod 0x11D",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g6",
+      "g13",
+      "g3",
+      "g11",
+      "g10",
+      "g12",
+      "g9"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/kalyna_inv_x76_d3_opt14.slp",
+    "cnf_gz": "proofs/kalyna_inv_x76_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/kalyna_inv_x76_d3_unsat_k13.lrat.gz",
+    "lrat_parts": [
+      "proofs/kalyna_inv_x76_d3_unsat_k13.lrat.gz"
+    ],
+    "lrat_steps": 441558
+  },
+  {
+    "id": "kalyna_inv_xad_d2",
+    "name": "kalyna_inv_xad",
+    "spec": "DSTU 7624:2014 Kalyna MDS^-1 GF(2^8) mul x0xAD mod 0x11D",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g5",
+      "g6",
+      "g7",
+      "x7",
+      "x0",
+      "x1",
+      "g0"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/kalyna_inv_xad_d2_opt8.slp",
+    "cnf_gz": "proofs/kalyna_inv_xad_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/kalyna_inv_xad_d2_unsat_k7.lrat.gz",
+    "lrat_parts": [
+      "proofs/kalyna_inv_xad_d2_unsat_k7.lrat.gz"
+    ],
+    "lrat_steps": 30
+  },
+  {
+    "id": "kalyna_inv_xad_d3",
+    "name": "kalyna_inv_xad",
+    "spec": "DSTU 7624:2014 Kalyna MDS^-1 GF(2^8) mul x0xAD mod 0x11D",
+    "opt_k": 8,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g7",
+      "g6",
+      "g5",
+      "x7",
+      "x0",
+      "x1",
+      "g1"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/kalyna_inv_xad_d3_opt8.slp",
+    "cnf_gz": "proofs/kalyna_inv_xad_d3_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/kalyna_inv_xad_d3_unsat_k7.lrat.gz",
+    "lrat_parts": [
+      "proofs/kalyna_inv_xad_d3_unsat_k7.lrat.gz"
+    ],
+    "lrat_steps": 7201
+  },
+  {
+    "id": "kalyna_inv_xad_unbounded",
+    "name": "kalyna_inv_xad",
+    "spec": "DSTU 7624:2014 Kalyna MDS^-1 GF(2^8) mul x0xAD mod 0x11D",
+    "opt_k": 8,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g5",
+      "g3",
+      "g1",
+      "x7",
+      "x0",
+      "x1",
+      "g0"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/kalyna_inv_xad_unbounded_opt8.slp",
+    "cnf_gz": "proofs/kalyna_inv_xad_unbounded_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/kalyna_inv_xad_unbounded_unsat_k7.lrat.gz",
+    "lrat_parts": [
+      "proofs/kalyna_inv_xad_unbounded_unsat_k7.lrat.gz"
+    ],
+    "lrat_steps": 17555
+  }
+]
