@@ -1,0 +1,15 @@
+# FIPS 197 AES GF(((2^2)^2)^2) fused output affine A_AES o T^-1 (phi=2, lam=0x9, 256/256 verified) -- exact optimal 12-XOR circuit (unbounded depth, realized at depth 6)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g2, g7, g8, g4, g6, g10, g11, g9
+g0 = x2 XOR x7
+g1 = x0 XOR g0
+g2 = x4 XOR g1
+g3 = x2 XOR x3
+g4 = x6 XOR g2
+g5 = x5 XOR g1
+g6 = g3 XOR g4
+g7 = x1 XOR g2
+g8 = g0 XOR g7
+g9 = x0 XOR g4
+g10 = g5 XOR g6
+g11 = x2 XOR g9

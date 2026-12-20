@@ -1,0 +1,12 @@
+# IACR FOX / IDEA-NXT inverse tower-field isomorphism T^-1 (65,536/65,536 verified) -- exact optimal 9-XOR circuit (unbounded depth, realized at depth 4)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g1, g0, g8, g5, g7, g6, g3, x1
+g0 = x3 XOR x6
+g1 = x0 XOR x5
+g2 = x3 XOR x5
+g3 = x4 XOR g2
+g4 = x1 XOR g0
+g5 = x3 XOR x7
+g6 = x2 XOR g4
+g7 = x5 XOR g6
+g8 = x4 XOR g4

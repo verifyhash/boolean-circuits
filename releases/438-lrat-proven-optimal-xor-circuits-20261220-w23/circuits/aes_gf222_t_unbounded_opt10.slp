@@ -1,0 +1,13 @@
+# FIPS 197 AES GF(((2^2)^2)^2) polynomial tower-field isomorphism T (phi=2, lam=0x9, root=0x73, 65,536/65,536 verified) -- exact optimal 10-XOR circuit (unbounded depth, realized at depth 4)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g9, g4, g3, g0, g6, g5, g8, g2
+g0 = x2 XOR x4
+g1 = x5 XOR x6
+g2 = x5 XOR x7
+g3 = x2 XOR x7
+g4 = x1 XOR x4
+g5 = g1 XOR g4
+g6 = x1 XOR g2
+g7 = x2 XOR g5
+g8 = x3 XOR g7
+g9 = x0 XOR g7

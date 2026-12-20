@@ -1,0 +1,2716 @@
+[
+  {
+    "id": "aes_gf222_l_out_inv_d3",
+    "name": "aes_gf222_l_out_inv",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) inverse fused output affine T o A_AES^-1 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g0",
+      "g4",
+      "g9",
+      "g11",
+      "g10",
+      "g2",
+      "g8"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_l_out_inv_d3_opt12.slp",
+    "cnf_gz": "proofs/aes_gf222_l_out_inv_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_l_out_inv_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_l_out_inv_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 20229
+  },
+  {
+    "id": "aes_gf222_l_out_unbounded",
+    "name": "aes_gf222_l_out",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) fused output affine A_AES o T^-1 (phi=2, lam=0x9, 256/256 verified)",
+    "opt_k": 12,
+    "max_depth": null,
+    "realized_depth": 6,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g7",
+      "g8",
+      "g4",
+      "g6",
+      "g10",
+      "g11",
+      "g9"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_l_out_unbounded_opt12.slp",
+    "cnf_gz": "proofs/aes_gf222_l_out_unbounded_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_l_out_unbounded_unsat_k11.lrat.xz",
+    "lrat_parts": [
+      "proofs/aes_gf222_l_out_unbounded_unsat_k11.lrat.xz"
+    ],
+    "lrat_steps": 439619
+  },
+  {
+    "id": "aes_gf222_t_inv_unbounded",
+    "name": "aes_gf222_t_inv",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) inverse polynomial tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 6,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g0",
+      "g2",
+      "g7",
+      "g1",
+      "g8",
+      "g9",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_t_inv_unbounded_opt10.slp",
+    "cnf_gz": "proofs/aes_gf222_t_inv_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_t_inv_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_t_inv_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 16926
+  },
+  {
+    "id": "aes_gf222_t_inv_d3",
+    "name": "aes_gf222_t_inv",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) inverse polynomial tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g5",
+      "g8",
+      "g12",
+      "g7",
+      "g6",
+      "g10",
+      "g9"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_t_inv_d3_opt13.slp",
+    "cnf_gz": "proofs/aes_gf222_t_inv_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_t_inv_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_t_inv_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 182671
+  },
+  {
+    "id": "aes_gf222_t_unbounded",
+    "name": "aes_gf222_t",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) polynomial tower-field isomorphism T (phi=2, lam=0x9, root=0x73, 65,536/65,536 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g4",
+      "g3",
+      "g0",
+      "g6",
+      "g5",
+      "g8",
+      "g2"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_t_unbounded_opt10.slp",
+    "cnf_gz": "proofs/aes_gf222_t_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_t_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_t_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 60680
+  },
+  {
+    "id": "aes_gf222_t_d3",
+    "name": "aes_gf222_t",
+    "spec": "FIPS 197 AES GF(((2^2)^2)^2) polynomial tower-field isomorphism T (phi=2, lam=0x9, root=0x73, 65,536/65,536 verified)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g2",
+      "g5",
+      "g3",
+      "g8",
+      "g7",
+      "g10",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf222_t_d3_opt11.slp",
+    "cnf_gz": "proofs/aes_gf222_t_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf222_t_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf222_t_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 7646
+  },
+  {
+    "id": "fox_frob1_d2",
+    "name": "fox_frob1",
+    "spec": "IACR FOX / IDEA-NXT GF(2^8)/(0x1E7) Itoh-Tsujii Frobenius map x -> x^2 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g6",
+      "g10",
+      "x6",
+      "g7",
+      "g3",
+      "g5",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/fox_frob1_d2_opt11.slp",
+    "cnf_gz": "proofs/fox_frob1_d2_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/fox_frob1_d2_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/fox_frob1_d2_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 27
+  },
+  {
+    "id": "fox_frob1_d3",
+    "name": "fox_frob1",
+    "spec": "IACR FOX / IDEA-NXT GF(2^8)/(0x1E7) Itoh-Tsujii Frobenius map x -> x^2 (256/256 verified)",
+    "opt_k": 9,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g5",
+      "g8",
+      "x6",
+      "g4",
+      "g2",
+      "g3",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/fox_frob1_d3_opt9.slp",
+    "cnf_gz": "proofs/fox_frob1_d3_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/fox_frob1_d3_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/fox_frob1_d3_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 10410
+  },
+  {
+    "id": "fox_frob1_unbounded",
+    "name": "fox_frob1",
+    "spec": "IACR FOX / IDEA-NXT GF(2^8)/(0x1E7) Itoh-Tsujii Frobenius map x -> x^2 (256/256 verified)",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g6",
+      "g2",
+      "x6",
+      "g7",
+      "g0",
+      "g8",
+      "g1"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/fox_frob1_unbounded_opt9.slp",
+    "cnf_gz": "proofs/fox_frob1_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/fox_frob1_unbounded_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/fox_frob1_unbounded_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 17683
+  },
+  {
+    "id": "fox_frob2_unbounded",
+    "name": "fox_frob2",
+    "spec": "IACR FOX / IDEA-NXT GF(2^8)/(0x1E7) Itoh-Tsujii Frobenius map x -> x^4 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 8,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g9",
+      "g3",
+      "g2",
+      "g4",
+      "g7",
+      "g6",
+      "g10"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/fox_frob2_unbounded_opt11.slp",
+    "cnf_gz": "proofs/fox_frob2_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/fox_frob2_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/fox_frob2_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 83279
+  },
+  {
+    "id": "fox_frob2_d3",
+    "name": "fox_frob2",
+    "spec": "IACR FOX / IDEA-NXT GF(2^8)/(0x1E7) Itoh-Tsujii Frobenius map x -> x^4 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g11",
+      "g8",
+      "g5",
+      "g6",
+      "g7",
+      "g10",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/fox_frob2_d3_opt12.slp",
+    "cnf_gz": "proofs/fox_frob2_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/fox_frob2_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/fox_frob2_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 168361
+  },
+  {
+    "id": "fox_frob5_d3",
+    "name": "fox_frob5",
+    "spec": "IACR FOX / IDEA-NXT GF(2^8)/(0x1E7) Itoh-Tsujii Frobenius map x -> x^32 (256/256 verified)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g8",
+      "g11",
+      "g12",
+      "g5",
+      "g10",
+      "g13",
+      "g2"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/fox_frob5_d3_opt14.slp",
+    "cnf_gz": "proofs/fox_frob5_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/fox_frob5_d3_unsat_k13.lrat.xz",
+    "lrat_parts": [
+      "proofs/fox_frob5_d3_unsat_k13.lrat.xz"
+    ],
+    "lrat_steps": 479268
+  },
+  {
+    "id": "fox_frob6_d3",
+    "name": "fox_frob6",
+    "spec": "IACR FOX / IDEA-NXT GF(2^8)/(0x1E7) Itoh-Tsujii Frobenius map x -> x^64 (256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g6",
+      "g0",
+      "g10",
+      "g7",
+      "g8",
+      "g9",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/fox_frob6_d3_opt11.slp",
+    "cnf_gz": "proofs/fox_frob6_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/fox_frob6_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/fox_frob6_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 23487
+  },
+  {
+    "id": "fox_frob6_d2",
+    "name": "fox_frob6",
+    "spec": "IACR FOX / IDEA-NXT GF(2^8)/(0x1E7) Itoh-Tsujii Frobenius map x -> x^64 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g7",
+      "g2",
+      "g11",
+      "g9",
+      "g10",
+      "g8",
+      "g1"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/fox_frob6_d2_opt12.slp",
+    "cnf_gz": "proofs/fox_frob6_d2_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/fox_frob6_d2_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/fox_frob6_d2_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 50
+  },
+  {
+    "id": "fox_frob7_d2",
+    "name": "fox_frob7",
+    "spec": "IACR FOX / IDEA-NXT GF(2^8)/(0x1E7) Itoh-Tsujii Frobenius map x -> x^128 (256/256 verified)",
+    "opt_k": 9,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g3",
+      "g8",
+      "g7",
+      "g4",
+      "g1",
+      "x3",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/fox_frob7_d2_opt9.slp",
+    "cnf_gz": "proofs/fox_frob7_d2_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/fox_frob7_d2_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/fox_frob7_d2_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 20
+  },
+  {
+    "id": "fox_frob7_d3",
+    "name": "fox_frob7",
+    "spec": "IACR FOX / IDEA-NXT GF(2^8)/(0x1E7) Itoh-Tsujii Frobenius map x -> x^128 (256/256 verified)",
+    "opt_k": 9,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g3",
+      "g7",
+      "g8",
+      "g1",
+      "g0",
+      "x3",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/fox_frob7_d3_opt9.slp",
+    "cnf_gz": "proofs/fox_frob7_d3_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/fox_frob7_d3_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/fox_frob7_d3_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 2036
+  },
+  {
+    "id": "fox_frob7_unbounded",
+    "name": "fox_frob7",
+    "spec": "IACR FOX / IDEA-NXT GF(2^8)/(0x1E7) Itoh-Tsujii Frobenius map x -> x^128 (256/256 verified)",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 2,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g7",
+      "g6",
+      "g4",
+      "g2",
+      "g1",
+      "x3",
+      "g0"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/fox_frob7_unbounded_opt9.slp",
+    "cnf_gz": "proofs/fox_frob7_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/fox_frob7_unbounded_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/fox_frob7_unbounded_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 59870
+  },
+  {
+    "id": "fox_tower_t_inv_d3",
+    "name": "fox_tower_t_inv",
+    "spec": "IACR FOX / IDEA-NXT inverse tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g4",
+      "g8",
+      "g5",
+      "g9",
+      "g7",
+      "g6",
+      "x1"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/fox_tower_t_inv_d3_opt10.slp",
+    "cnf_gz": "proofs/fox_tower_t_inv_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/fox_tower_t_inv_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/fox_tower_t_inv_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 9160
+  },
+  {
+    "id": "fox_tower_t_inv_unbounded",
+    "name": "fox_tower_t_inv",
+    "spec": "IACR FOX / IDEA-NXT inverse tower-field isomorphism T^-1 (65,536/65,536 verified)",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g0",
+      "g8",
+      "g5",
+      "g7",
+      "g6",
+      "g3",
+      "x1"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/fox_tower_t_inv_unbounded_opt9.slp",
+    "cnf_gz": "proofs/fox_tower_t_inv_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/fox_tower_t_inv_unbounded_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/fox_tower_t_inv_unbounded_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 15276
+  },
+  {
+    "id": "fox_tower_t_d3",
+    "name": "fox_tower_t",
+    "spec": "IACR FOX / IDEA-NXT GF(2^8)/(0x1E7) -> GF((2^4)^2) tower-field isomorphism T (65,536/65,536 verified)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "x7",
+      "g7",
+      "g9",
+      "g5",
+      "g0",
+      "g8",
+      "g10"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/fox_tower_t_d3_opt11.slp",
+    "cnf_gz": "proofs/fox_tower_t_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/fox_tower_t_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/fox_tower_t_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 23256
+  },
+  {
+    "id": "fox_tower_t_unbounded",
+    "name": "fox_tower_t",
+    "spec": "IACR FOX / IDEA-NXT GF(2^8)/(0x1E7) -> GF((2^4)^2) tower-field isomorphism T (65,536/65,536 verified)",
+    "opt_k": 9,
+    "max_depth": null,
+    "realized_depth": 5,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "x7",
+      "g2",
+      "g5",
+      "g3",
+      "g1",
+      "g8",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/fox_tower_t_unbounded_opt9.slp",
+    "cnf_gz": "proofs/fox_tower_t_unbounded_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/fox_tower_t_unbounded_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/fox_tower_t_unbounded_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 7221
+  },
+  {
+    "id": "whirlpool_inv_xaf_d2",
+    "name": "whirlpool_inv_xaf",
+    "spec": "ISO/IEC 10118-3 NESSIE Whirlpool MDS^-1 GF(2^8) mul x0xAF mod 0x11D",
+    "opt_k": 12,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g7",
+      "g10",
+      "g11",
+      "x3",
+      "g0",
+      "g4",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/whirlpool_inv_xaf_d2_opt12.slp",
+    "cnf_gz": "proofs/whirlpool_inv_xaf_d2_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/whirlpool_inv_xaf_d2_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/whirlpool_inv_xaf_d2_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 59
+  },
+  {
+    "id": "whirlpool_inv_xaf_d3",
+    "name": "whirlpool_inv_xaf",
+    "spec": "ISO/IEC 10118-3 NESSIE Whirlpool MDS^-1 GF(2^8) mul x0xAF mod 0x11D",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g6",
+      "g10",
+      "g8",
+      "x3",
+      "g2",
+      "g3",
+      "g11"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/whirlpool_inv_xaf_d3_opt12.slp",
+    "cnf_gz": "proofs/whirlpool_inv_xaf_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/whirlpool_inv_xaf_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/whirlpool_inv_xaf_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 178586
+  }
+]
