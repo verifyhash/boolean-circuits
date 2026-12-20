@@ -1,0 +1,13 @@
+# ISO/NESSIE KHAZAD/ANUBIS H-matrix x0x03 mod 0x11D -- exact optimal 10-XOR circuit (depth <= 3, realized at depth 2)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g3, g0, g7, g8, g9, g1, g2, g6
+g0 = x0 XOR x1
+g1 = x4 XOR x5
+g2 = x5 XOR x6
+g3 = x0 XOR x7
+g4 = x2 XOR x7
+g5 = x4 XOR x7
+g6 = x6 XOR x7
+g7 = x1 XOR g4
+g8 = x3 XOR g4
+g9 = x3 XOR g5

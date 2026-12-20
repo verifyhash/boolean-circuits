@@ -1,0 +1,8 @@
+# CRYPTREC Hierocrypt-3 MDS x0x04 mod 0x163 -- exact optimal 5-XOR circuit (depth <= 2, realized at depth 2)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: x6, g3, g0, x1, x2, g1, g4, g2
+g0 = x0 XOR x7
+g1 = x3 XOR x6
+g2 = x5 XOR x7
+g3 = x6 XOR x7
+g4 = g3 XOR x4

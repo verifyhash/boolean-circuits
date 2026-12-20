@@ -1,0 +1,16 @@
+# Mentens et al. (CT-RSA 2005) AES GF((2^4)^2) p4=0x13 lam=0xD root=0x4B T (65,536/65,536 + 256/256 verified) -- exact optimal 13-XOR circuit (depth <= 3, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g12, g6, g9, g8, g11, g7, g10, g4
+g0 = x3 XOR x5
+g1 = x1 XOR x6
+g2 = x3 XOR x6
+g3 = x2 XOR x7
+g4 = x5 XOR x7
+g5 = x0 XOR g1
+g6 = x4 XOR g1
+g7 = g0 XOR g3
+g8 = g1 XOR g3
+g9 = g2 XOR g3
+g10 = x5 XOR g6
+g11 = x4 XOR g9
+g12 = g5 XOR g9

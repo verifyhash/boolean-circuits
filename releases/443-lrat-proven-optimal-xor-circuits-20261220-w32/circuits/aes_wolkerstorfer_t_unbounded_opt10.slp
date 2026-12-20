@@ -1,0 +1,13 @@
+# Wolkerstorfer-Oswald-Lamberger (CT-RSA 2002) AES GF((2^4)^2) p4=0x13 lam=0xE root=0x26 T (65,536/65,536 + 256/256 verified) -- exact optimal 10-XOR circuit (unbounded depth, realized at depth 3)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g8, g6, g3, g9, g7, g5, g2, g0
+g0 = x5 XOR x7
+g1 = x3 XOR g0
+g2 = x2 XOR g1
+g3 = x1 XOR x7
+g4 = x4 XOR x6
+g5 = g3 XOR g4
+g6 = x1 XOR x2
+g7 = x5 XOR g4
+g8 = x0 XOR g7
+g9 = x2 XOR x4

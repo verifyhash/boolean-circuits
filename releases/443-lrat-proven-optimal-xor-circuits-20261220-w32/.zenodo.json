@@ -1,0 +1,21 @@
+{
+  "title": "LRAT-Proven Exact Optimal 2-Input XOR Circuits for 32 Cryptographic 8x8 Binary Linear Layers",
+  "upload_type": "software",
+  "description": "32 provably optimal 2-input XOR (s-XOR) straight-line programs for cryptographic 8x8 binary linear layers, each verified exhaustively over all 256 inputs against its exact matrix and paired with a machine-checkable LRAT UNSAT proof certifying no (k-1)-gate circuit exists: aes_gf242_lc_l_out_d3 (14 XOR, 284,968 LRAT steps), aes_gf242_lc_t_inv_d2 (11 XOR, 24 LRAT steps), aes_gf242_lc_t_inv_d3 (11 XOR, 47,964 LRAT steps), aes_gf242_lc_t_inv_unbounded (11 XOR, 780,172 LRAT steps), aes_gf242_lc_t_unbounded (11 XOR, 212,580 LRAT steps), aes_gf242_lc_t_d3 (12 XOR, 42,657 LRAT steps), aes_mentens_l_out_inv_d3 (12 XOR, 160,285 LRAT steps), aes_mentens_l_out_d3 (12 XOR, 142,629 LRAT steps), aes_mentens_t_inv_d3 (12 XOR, 79,011 LRAT steps), aes_mentens_t_unbounded (12 XOR, 478,567 LRAT steps), aes_mentens_t_d3 (13 XOR, 236,524 LRAT steps), aes_wolkerstorfer_t_inv_unbounded (10 XOR, 20,851 LRAT steps), aes_wolkerstorfer_t_inv_d3 (13 XOR, 218,427 LRAT steps), aes_wolkerstorfer_t_d3 (10 XOR, 4,002 LRAT steps), aes_wolkerstorfer_t_unbounded (10 XOR, 101,247 LRAT steps), aes_wolkerstorfer_t_d2 (11 XOR, 19 LRAT steps), fugue_x05_d2 (10 XOR, 27 LRAT steps), fugue_x05_d3 (10 XOR, 8,153 LRAT steps), hierocrypt_x03_d3 (9 XOR, 889 LRAT steps), hierocrypt_x04_d2 (5 XOR, 193 LRAT steps), hierocrypt_x04_d3 (5 XOR, 193 LRAT steps), hierocrypt_x05_d3 (10 XOR, 9,507 LRAT steps), hierocrypt_x08_d2 (8 XOR, 4 LRAT steps), hierocrypt_x0a_d3 (11 XOR, 60,335 LRAT steps), khazad_x03_d3 (10 XOR, 2,675 LRAT steps), khazad_x04_d2 (5 XOR, 1 LRAT steps), khazad_x04_d3 (5 XOR, 228 LRAT steps), khazad_x05_d3 (10 XOR, 6,750 LRAT steps), khazad_x08_d3 (8 XOR, 4,273 LRAT steps), shark_x04_d2 (7 XOR, 1,338 LRAT steps), shark_x06_d3 (11 XOR, 47,131 LRAT steps), shark_x07_d3 (13 XOR, 579,649 LRAT steps).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.85.0",
+  "keywords": [
+    "Boolean circuits",
+    "XOR circuit optimality",
+    "LRAT UNSAT proof",
+    "cryptographic linear layers",
+    "formal verification"
+  ],
+  "access_right": "open"
+}

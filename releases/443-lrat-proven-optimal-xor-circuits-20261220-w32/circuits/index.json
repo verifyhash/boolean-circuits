@@ -1,0 +1,3779 @@
+[
+  {
+    "id": "aes_gf242_lc_l_out_d3",
+    "name": "aes_gf242_lc_l_out",
+    "spec": "FIPS 197 AES GF((2^4)^2) p4=0x13 lam=0xC root=0x40 A_AES o T^-1 (256/256 verified)",
+    "opt_k": 14,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g12",
+      "g10",
+      "g9",
+      "g13",
+      "g11",
+      "g3",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/aes_gf242_lc_l_out_d3_opt14.slp",
+    "cnf_gz": "proofs/aes_gf242_lc_l_out_d3_unsat_k13.cnf.gz",
+    "lrat_gz": "proofs/aes_gf242_lc_l_out_d3_unsat_k13.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf242_lc_l_out_d3_unsat_k13.lrat.gz"
+    ],
+    "lrat_steps": 284968
+  },
+  {
+    "id": "aes_gf242_lc_t_inv_d2",
+    "name": "aes_gf242_lc_t_inv",
+    "spec": "FIPS 197 AES GF((2^4)^2) p4=0x13 lam=0xC root=0x40 T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g6",
+      "g5",
+      "g2",
+      "g10",
+      "g9",
+      "g0",
+      "g7",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf242_lc_t_inv_d2_opt11.slp",
+    "cnf_gz": "proofs/aes_gf242_lc_t_inv_d2_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf242_lc_t_inv_d2_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf242_lc_t_inv_d2_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 24
+  },
+  {
+    "id": "aes_gf242_lc_t_inv_d3",
+    "name": "aes_gf242_lc_t_inv",
+    "spec": "FIPS 197 AES GF((2^4)^2) p4=0x13 lam=0xC root=0x40 T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g5",
+      "g7",
+      "g1",
+      "g10",
+      "g9",
+      "g2",
+      "g8",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf242_lc_t_inv_d3_opt11.slp",
+    "cnf_gz": "proofs/aes_gf242_lc_t_inv_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf242_lc_t_inv_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf242_lc_t_inv_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 47964
+  },
+  {
+    "id": "aes_gf242_lc_t_inv_unbounded",
+    "name": "aes_gf242_lc_t_inv",
+    "spec": "FIPS 197 AES GF((2^4)^2) p4=0x13 lam=0xC root=0x40 T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 5,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g10",
+      "g9",
+      "g7",
+      "g6",
+      "g5",
+      "g3",
+      "g2",
+      "g1"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf242_lc_t_inv_unbounded_opt11.slp",
+    "cnf_gz": "proofs/aes_gf242_lc_t_inv_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf242_lc_t_inv_unbounded_unsat_k10.lrat.xz.part00",
+    "lrat_parts": [
+      "proofs/aes_gf242_lc_t_inv_unbounded_unsat_k10.lrat.xz.part00",
+      "proofs/aes_gf242_lc_t_inv_unbounded_unsat_k10.lrat.xz.part01"
+    ],
+    "lrat_steps": 780172
+  },
+  {
+    "id": "aes_gf242_lc_t_unbounded",
+    "name": "aes_gf242_lc_t",
+    "spec": "FIPS 197 AES GF((2^4)^2) p4=0x13 lam=0xC root=0x40 T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 11,
+    "max_depth": null,
+    "realized_depth": 7,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g7",
+      "g5",
+      "g1",
+      "g0",
+      "g8",
+      "g4",
+      "g10",
+      "g2"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf242_lc_t_unbounded_opt11.slp",
+    "cnf_gz": "proofs/aes_gf242_lc_t_unbounded_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_gf242_lc_t_unbounded_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf242_lc_t_unbounded_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 212580
+  },
+  {
+    "id": "aes_gf242_lc_t_d3",
+    "name": "aes_gf242_lc_t",
+    "spec": "FIPS 197 AES GF((2^4)^2) p4=0x13 lam=0xC root=0x40 T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g10",
+      "g5",
+      "g1",
+      "g11",
+      "g7",
+      "g9",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_gf242_lc_t_d3_opt12.slp",
+    "cnf_gz": "proofs/aes_gf242_lc_t_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aes_gf242_lc_t_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_gf242_lc_t_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 42657
+  },
+  {
+    "id": "aes_mentens_l_out_inv_d3",
+    "name": "aes_mentens_l_out_inv",
+    "spec": "Mentens et al. (CT-RSA 2005) AES GF((2^4)^2) p4=0x13 lam=0xD root=0x4B T o A_AES^-1 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x3",
+      "g4",
+      "g8",
+      "g3",
+      "g7",
+      "g9",
+      "g11",
+      "g10"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_mentens_l_out_inv_d3_opt12.slp",
+    "cnf_gz": "proofs/aes_mentens_l_out_inv_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aes_mentens_l_out_inv_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_mentens_l_out_inv_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 160285
+  },
+  {
+    "id": "aes_mentens_l_out_d3",
+    "name": "aes_mentens_l_out",
+    "spec": "Mentens et al. (CT-RSA 2005) AES GF((2^4)^2) p4=0x13 lam=0xD root=0x4B A_AES o T^-1 (256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g6",
+      "g5",
+      "x0",
+      "g10",
+      "g7",
+      "g3",
+      "g9"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_mentens_l_out_d3_opt12.slp",
+    "cnf_gz": "proofs/aes_mentens_l_out_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aes_mentens_l_out_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_mentens_l_out_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 142629
+  },
+  {
+    "id": "aes_mentens_t_inv_d3",
+    "name": "aes_mentens_t_inv",
+    "spec": "Mentens et al. (CT-RSA 2005) AES GF((2^4)^2) p4=0x13 lam=0xD root=0x4B T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 12,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g9",
+      "g11",
+      "g10",
+      "g2",
+      "g3",
+      "g8",
+      "g7"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_mentens_t_inv_d3_opt12.slp",
+    "cnf_gz": "proofs/aes_mentens_t_inv_d3_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aes_mentens_t_inv_d3_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_mentens_t_inv_d3_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 79011
+  },
+  {
+    "id": "aes_mentens_t_unbounded",
+    "name": "aes_mentens_t",
+    "spec": "Mentens et al. (CT-RSA 2005) AES GF((2^4)^2) p4=0x13 lam=0xD root=0x4B T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 12,
+    "max_depth": null,
+    "realized_depth": 4,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g11",
+      "g3",
+      "g7",
+      "g4",
+      "g9",
+      "g10",
+      "g8",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_mentens_t_unbounded_opt12.slp",
+    "cnf_gz": "proofs/aes_mentens_t_unbounded_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aes_mentens_t_unbounded_unsat_k11.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_mentens_t_unbounded_unsat_k11.lrat.gz"
+    ],
+    "lrat_steps": 478567
+  },
+  {
+    "id": "aes_mentens_t_d3",
+    "name": "aes_mentens_t",
+    "spec": "Mentens et al. (CT-RSA 2005) AES GF((2^4)^2) p4=0x13 lam=0xD root=0x4B T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g12",
+      "g6",
+      "g9",
+      "g8",
+      "g11",
+      "g7",
+      "g10",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_mentens_t_d3_opt13.slp",
+    "cnf_gz": "proofs/aes_mentens_t_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/aes_mentens_t_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_mentens_t_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 236524
+  },
+  {
+    "id": "aes_wolkerstorfer_t_inv_unbounded",
+    "name": "aes_wolkerstorfer_t_inv",
+    "spec": "Wolkerstorfer-Oswald-Lamberger (CT-RSA 2002) AES GF((2^4)^2) p4=0x13 lam=0xE root=0x26 T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 7,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g5",
+      "g6",
+      "g9",
+      "g7",
+      "g2",
+      "g8",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_wolkerstorfer_t_inv_unbounded_opt10.slp",
+    "cnf_gz": "proofs/aes_wolkerstorfer_t_inv_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/aes_wolkerstorfer_t_inv_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_wolkerstorfer_t_inv_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 20851
+  },
+  {
+    "id": "aes_wolkerstorfer_t_inv_d3",
+    "name": "aes_wolkerstorfer_t_inv",
+    "spec": "Wolkerstorfer-Oswald-Lamberger (CT-RSA 2002) AES GF((2^4)^2) p4=0x13 lam=0xE root=0x26 T^-1 (65,536/65,536 + 256/256 verified)",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g7",
+      "g10",
+      "g9",
+      "g11",
+      "g4",
+      "g12",
+      "g8"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_wolkerstorfer_t_inv_d3_opt13.slp",
+    "cnf_gz": "proofs/aes_wolkerstorfer_t_inv_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/aes_wolkerstorfer_t_inv_d3_unsat_k12.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_wolkerstorfer_t_inv_d3_unsat_k12.lrat.gz"
+    ],
+    "lrat_steps": 218427
+  },
+  {
+    "id": "aes_wolkerstorfer_t_d3",
+    "name": "aes_wolkerstorfer_t",
+    "spec": "Wolkerstorfer-Oswald-Lamberger (CT-RSA 2002) AES GF((2^4)^2) p4=0x13 lam=0xE root=0x26 T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g9",
+      "g0",
+      "g4",
+      "g2",
+      "g6",
+      "g7",
+      "g8",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_wolkerstorfer_t_d3_opt10.slp",
+    "cnf_gz": "proofs/aes_wolkerstorfer_t_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/aes_wolkerstorfer_t_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_wolkerstorfer_t_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 4002
+  },
+  {
+    "id": "aes_wolkerstorfer_t_unbounded",
+    "name": "aes_wolkerstorfer_t",
+    "spec": "Wolkerstorfer-Oswald-Lamberger (CT-RSA 2002) AES GF((2^4)^2) p4=0x13 lam=0xE root=0x26 T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 10,
+    "max_depth": null,
+    "realized_depth": 3,
+    "scope": "unbounded depth",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g6",
+      "g3",
+      "g9",
+      "g7",
+      "g5",
+      "g2",
+      "g0"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_wolkerstorfer_t_unbounded_opt10.slp",
+    "cnf_gz": "proofs/aes_wolkerstorfer_t_unbounded_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/aes_wolkerstorfer_t_unbounded_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_wolkerstorfer_t_unbounded_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 101247
+  },
+  {
+    "id": "aes_wolkerstorfer_t_d2",
+    "name": "aes_wolkerstorfer_t",
+    "spec": "Wolkerstorfer-Oswald-Lamberger (CT-RSA 2002) AES GF((2^4)^2) p4=0x13 lam=0xE root=0x26 T (65,536/65,536 + 256/256 verified)",
+    "opt_k": 11,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g8",
+      "g1",
+      "g2",
+      "g4",
+      "g7",
+      "g10",
+      "g9",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/aes_wolkerstorfer_t_d2_opt11.slp",
+    "cnf_gz": "proofs/aes_wolkerstorfer_t_d2_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/aes_wolkerstorfer_t_d2_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/aes_wolkerstorfer_t_d2_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 19
+  },
+  {
+    "id": "fugue_x05_d2",
+    "name": "fugue_x05",
+    "spec": "NIST SHA-3 Finalist Fugue Super-Mix x0x05 mod 0x11B",
+    "opt_k": 10,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g8",
+      "g6",
+      "g5",
+      "g9",
+      "g7",
+      "g3",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/fugue_x05_d2_opt10.slp",
+    "cnf_gz": "proofs/fugue_x05_d2_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/fugue_x05_d2_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/fugue_x05_d2_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 27
+  },
+  {
+    "id": "fugue_x05_d3",
+    "name": "fugue_x05",
+    "spec": "NIST SHA-3 Finalist Fugue Super-Mix x0x05 mod 0x11B",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g6",
+      "g7",
+      "g5",
+      "g8",
+      "g9",
+      "g2",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/fugue_x05_d3_opt10.slp",
+    "cnf_gz": "proofs/fugue_x05_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/fugue_x05_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/fugue_x05_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 8153
+  },
+  {
+    "id": "hierocrypt_x03_d3",
+    "name": "hierocrypt_x03",
+    "spec": "CRYPTREC Hierocrypt-3 MDS x0x03 mod 0x163",
+    "opt_k": 9,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g6",
+      "g0",
+      "g1",
+      "g2",
+      "g8",
+      "g7",
+      "g5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x03_d3_opt9.slp",
+    "cnf_gz": "proofs/hierocrypt_x03_d3_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x03_d3_unsat_k8.lrat.gz",
+    "lrat_parts": [
+      "proofs/hierocrypt_x03_d3_unsat_k8.lrat.gz"
+    ],
+    "lrat_steps": 889
+  },
+  {
+    "id": "hierocrypt_x04_d2",
+    "name": "hierocrypt_x04",
+    "spec": "CRYPTREC Hierocrypt-3 MDS x0x04 mod 0x163",
+    "opt_k": 5,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "g3",
+      "g0",
+      "x1",
+      "x2",
+      "g1",
+      "g4",
+      "g2"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x04_d2_opt5.slp",
+    "cnf_gz": "proofs/hierocrypt_x04_d2_unsat_k4.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x04_d2_unsat_k4.lrat.gz",
+    "lrat_parts": [
+      "proofs/hierocrypt_x04_d2_unsat_k4.lrat.gz"
+    ],
+    "lrat_steps": 193
+  },
+  {
+    "id": "hierocrypt_x04_d3",
+    "name": "hierocrypt_x04",
+    "spec": "CRYPTREC Hierocrypt-3 MDS x0x04 mod 0x163",
+    "opt_k": 5,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "g3",
+      "g1",
+      "x1",
+      "x2",
+      "g0",
+      "g4",
+      "g2"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x04_d3_opt5.slp",
+    "cnf_gz": "proofs/hierocrypt_x04_d3_unsat_k4.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x04_d3_unsat_k4.lrat.gz",
+    "lrat_parts": [
+      "proofs/hierocrypt_x04_d3_unsat_k4.lrat.gz"
+    ],
+    "lrat_steps": 193
+  },
+  {
+    "id": "hierocrypt_x05_d3",
+    "name": "hierocrypt_x05",
+    "spec": "CRYPTREC Hierocrypt-3 MDS x0x05 mod 0x163",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g6",
+      "g9",
+      "g0",
+      "g1",
+      "g7",
+      "g5",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x05_d3_opt10.slp",
+    "cnf_gz": "proofs/hierocrypt_x05_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x05_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/hierocrypt_x05_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 9507
+  },
+  {
+    "id": "hierocrypt_x08_d2",
+    "name": "hierocrypt_x08",
+    "spec": "CRYPTREC Hierocrypt-3 MDS x0x08 mod 0x163",
+    "opt_k": 8,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g2",
+      "g6",
+      "g3",
+      "g0",
+      "x1",
+      "g4",
+      "g7",
+      "g5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x08_d2_opt8.slp",
+    "cnf_gz": "proofs/hierocrypt_x08_d2_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x08_d2_unsat_k7.lrat.gz",
+    "lrat_parts": [
+      "proofs/hierocrypt_x08_d2_unsat_k7.lrat.gz"
+    ],
+    "lrat_steps": 4
+  },
+  {
+    "id": "hierocrypt_x0a_d3",
+    "name": "hierocrypt_x0a",
+    "spec": "CRYPTREC Hierocrypt-3 MDS x0x0A mod 0x163",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "g8",
+      "g10",
+      "g7",
+      "g1",
+      "g9",
+      "g4",
+      "g5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/hierocrypt_x0a_d3_opt11.slp",
+    "cnf_gz": "proofs/hierocrypt_x0a_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/hierocrypt_x0a_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/hierocrypt_x0a_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 60335
+  },
+  {
+    "id": "khazad_x03_d3",
+    "name": "khazad_x03",
+    "spec": "ISO/NESSIE KHAZAD/ANUBIS H-matrix x0x03 mod 0x11D",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g0",
+      "g7",
+      "g8",
+      "g9",
+      "g1",
+      "g2",
+      "g6"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "slp_file": "circuits/khazad_x03_d3_opt10.slp",
+    "cnf_gz": "proofs/khazad_x03_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/khazad_x03_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/khazad_x03_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 2675
+  },
+  {
+    "id": "khazad_x04_d2",
+    "name": "khazad_x04",
+    "spec": "ISO/NESSIE KHAZAD/ANUBIS H-matrix x0x04 mod 0x11D",
+    "opt_k": 5,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "x7",
+      "g0",
+      "g3",
+      "g4",
+      "g1",
+      "x4",
+      "x5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/khazad_x04_d2_opt5.slp",
+    "cnf_gz": "proofs/khazad_x04_d2_unsat_k4.cnf.gz",
+    "lrat_gz": "proofs/khazad_x04_d2_unsat_k4.lrat.gz",
+    "lrat_parts": [
+      "proofs/khazad_x04_d2_unsat_k4.lrat.gz"
+    ],
+    "lrat_steps": 1
+  },
+  {
+    "id": "khazad_x04_d3",
+    "name": "khazad_x04",
+    "spec": "ISO/NESSIE KHAZAD/ANUBIS H-matrix x0x04 mod 0x11D",
+    "opt_k": 5,
+    "max_depth": 3,
+    "realized_depth": 2,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "x7",
+      "g0",
+      "g3",
+      "g4",
+      "g1",
+      "x4",
+      "x5"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/khazad_x04_d3_opt5.slp",
+    "cnf_gz": "proofs/khazad_x04_d3_unsat_k4.cnf.gz",
+    "lrat_gz": "proofs/khazad_x04_d3_unsat_k4.lrat.gz",
+    "lrat_parts": [
+      "proofs/khazad_x04_d3_unsat_k4.lrat.gz"
+    ],
+    "lrat_steps": 228
+  },
+  {
+    "id": "khazad_x05_d3",
+    "name": "khazad_x05",
+    "spec": "ISO/NESSIE KHAZAD/ANUBIS H-matrix x0x05 mod 0x11D",
+    "opt_k": 10,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g2",
+      "g5",
+      "g9",
+      "g7",
+      "g8",
+      "g1",
+      "g4"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/khazad_x05_d3_opt10.slp",
+    "cnf_gz": "proofs/khazad_x05_d3_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/khazad_x05_d3_unsat_k9.lrat.gz",
+    "lrat_parts": [
+      "proofs/khazad_x05_d3_unsat_k9.lrat.gz"
+    ],
+    "lrat_steps": 6750
+  },
+  {
+    "id": "khazad_x08_d3",
+    "name": "khazad_x08",
+    "spec": "ISO/NESSIE KHAZAD/ANUBIS H-matrix x0x08 mod 0x11D",
+    "opt_k": 8,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x5",
+      "x6",
+      "g2",
+      "g4",
+      "g7",
+      "g6",
+      "g1",
+      "x4"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/khazad_x08_d3_opt8.slp",
+    "cnf_gz": "proofs/khazad_x08_d3_unsat_k7.cnf.gz",
+    "lrat_gz": "proofs/khazad_x08_d3_unsat_k7.lrat.gz",
+    "lrat_parts": [
+      "proofs/khazad_x08_d3_unsat_k7.lrat.gz"
+    ],
+    "lrat_steps": 4273
+  },
+  {
+    "id": "shark_x04_d2",
+    "name": "shark_x04",
+    "spec": "IACR SHARK MDS x0x04 mod 0x1F5",
+    "opt_k": 7,
+    "max_depth": 2,
+    "realized_depth": 2,
+    "scope": "depth <= 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "x7",
+      "g5",
+      "g0",
+      "g6",
+      "g1",
+      "g2",
+      "g3"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "slp_file": "circuits/shark_x04_d2_opt7.slp",
+    "cnf_gz": "proofs/shark_x04_d2_unsat_k6.cnf.gz",
+    "lrat_gz": "proofs/shark_x04_d2_unsat_k6.lrat.gz",
+    "lrat_parts": [
+      "proofs/shark_x04_d2_unsat_k6.lrat.gz"
+    ],
+    "lrat_steps": 1338
+  },
+  {
+    "id": "shark_x06_d3",
+    "name": "shark_x06",
+    "spec": "IACR SHARK MDS x0x06 mod 0x1F5",
+    "opt_k": 11,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "x6",
+      "g1",
+      "g8",
+      "g7",
+      "g4",
+      "g9",
+      "g10",
+      "g2"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "slp_file": "circuits/shark_x06_d3_opt11.slp",
+    "cnf_gz": "proofs/shark_x06_d3_unsat_k10.cnf.gz",
+    "lrat_gz": "proofs/shark_x06_d3_unsat_k10.lrat.gz",
+    "lrat_parts": [
+      "proofs/shark_x06_d3_unsat_k10.lrat.gz"
+    ],
+    "lrat_steps": 47131
+  },
+  {
+    "id": "shark_x07_d3",
+    "name": "shark_x07",
+    "spec": "IACR SHARK MDS x0x07 mod 0x1F5",
+    "opt_k": 13,
+    "max_depth": 3,
+    "realized_depth": 3,
+    "scope": "depth <= 3",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g4",
+      "g7",
+      "g9",
+      "g11",
+      "g10",
+      "g12",
+      "g8",
+      "x5"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "slp_file": "circuits/shark_x07_d3_opt13.slp",
+    "cnf_gz": "proofs/shark_x07_d3_unsat_k12.cnf.gz",
+    "lrat_gz": "proofs/shark_x07_d3_unsat_k12.lrat.xz",
+    "lrat_parts": [
+      "proofs/shark_x07_d3_unsat_k12.lrat.xz"
+    ],
+    "lrat_steps": 579649
+  }
+]

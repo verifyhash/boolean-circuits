@@ -1,0 +1,10 @@
+# IACR SHARK MDS x0x04 mod 0x1F5 -- exact optimal 7-XOR circuit (depth <= 2, realized at depth 2)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g4, x7, g5, g0, g6, g1, g2, g3
+g0 = x1 XOR x7
+g1 = x3 XOR x6
+g2 = x4 XOR x6
+g3 = x5 XOR x6
+g4 = x6 XOR x7
+g5 = g4 XOR x0
+g6 = g4 XOR x2

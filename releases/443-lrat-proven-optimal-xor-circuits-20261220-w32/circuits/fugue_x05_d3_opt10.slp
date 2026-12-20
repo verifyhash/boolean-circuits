@@ -1,0 +1,13 @@
+# NIST SHA-3 Finalist Fugue Super-Mix x0x05 mod 0x11B -- exact optimal 10-XOR circuit (depth <= 3, realized at depth 2)
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g0, g6, g7, g5, g8, g9, g2, g4
+g0 = x0 XOR x6
+g1 = x1 XOR x6
+g2 = x4 XOR x6
+g3 = x2 XOR x7
+g4 = x5 XOR x7
+g5 = x3 XOR g1
+g6 = x7 XOR g1
+g7 = x0 XOR g3
+g8 = g2 XOR g3
+g9 = x3 XOR g4
