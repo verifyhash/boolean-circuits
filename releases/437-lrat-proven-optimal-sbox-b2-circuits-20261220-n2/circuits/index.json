@@ -1,0 +1,106 @@
+{
+  "basis": "B2",
+  "circuits": [
+    {
+      "id": "lblock_s6_inv_d4",
+      "name": "lblock_s6_inv",
+      "spec": "LBlock (Wu-Zhang, ACNS 2011) inverse 4-bit S-box S6^-1",
+      "n_in": 4,
+      "n_out": 4,
+      "lut": [
+        4,
+        14,
+        15,
+        12,
+        2,
+        10,
+        8,
+        11,
+        13,
+        1,
+        6,
+        0,
+        9,
+        7,
+        3,
+        5
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "output_names": [
+        "g8",
+        "g10",
+        "g1",
+        "g9"
+      ],
+      "optimal_k": 11,
+      "max_depth": 4,
+      "realized_depth": 4,
+      "scope": "depth<=4",
+      "lrat_steps": 2487094,
+      "slp_rel": "circuits/lblock_s6_inv_d4_opt11.slp",
+      "cnf_gz_rel": "proofs/lblock_s6_inv_d4_unsat_k10.cnf.gz",
+      "lrat_parts_rel": [
+        "proofs/lblock_s6_inv_d4_unsat_k10.lrat.xz.part00",
+        "proofs/lblock_s6_inv_d4_unsat_k10.lrat.xz.part01",
+        "proofs/lblock_s6_inv_d4_unsat_k10.lrat.xz.part02",
+        "proofs/lblock_s6_inv_d4_unsat_k10.lrat.xz.part03",
+        "proofs/lblock_s6_inv_d4_unsat_k10.lrat.xz.part04"
+      ]
+    },
+    {
+      "id": "lblock_s8_inv_d4",
+      "name": "lblock_s8_inv",
+      "spec": "LBlock (Wu-Zhang, ACNS 2011) inverse 4-bit S-box S8^-1",
+      "n_in": 4,
+      "n_out": 4,
+      "lut": [
+        6,
+        14,
+        12,
+        15,
+        13,
+        3,
+        7,
+        1,
+        0,
+        10,
+        11,
+        8,
+        9,
+        5,
+        2,
+        4
+      ],
+      "input_names": [
+        "x0",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "output_names": [
+        "g8",
+        "g10",
+        "g1",
+        "g6"
+      ],
+      "optimal_k": 11,
+      "max_depth": 4,
+      "realized_depth": 4,
+      "scope": "depth<=4",
+      "lrat_steps": 2267847,
+      "slp_rel": "circuits/lblock_s8_inv_d4_opt11.slp",
+      "cnf_gz_rel": "proofs/lblock_s8_inv_d4_unsat_k10.cnf.gz",
+      "lrat_parts_rel": [
+        "proofs/lblock_s8_inv_d4_unsat_k10.lrat.xz.part00",
+        "proofs/lblock_s8_inv_d4_unsat_k10.lrat.xz.part01",
+        "proofs/lblock_s8_inv_d4_unsat_k10.lrat.xz.part02",
+        "proofs/lblock_s8_inv_d4_unsat_k10.lrat.xz.part03"
+      ]
+    }
+  ]
+}
